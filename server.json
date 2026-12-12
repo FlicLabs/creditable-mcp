@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/creditable",
+  "title": "Creditable — First Check Investor Atlas & Startup Builder MCP",
+  "description": "Zero-auth startup MCP: search investor pitch routes, builder resources & validate submissions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://creditable.vc/agents",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/creditable-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/creditable-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FlicLabs/creditable-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://creditable.vc/mcp"
+    }
+  ]
+}

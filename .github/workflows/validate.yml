@@ -1,0 +1,110 @@
+name: Validate Manifests & Skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validate JSON manifests and SKILL.md frontmatter
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+          import yaml
+
+          root = pathlib.Path(".")
+
+          json_files = [
+              "server.json",
+              "glama.json",
+              ".mcp.json",
+              "mcp.json",
+              "plugin.json",
+              ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json",
+              ".cursor-plugin/plugin.json",
+              ".cursor-plugin/marketplace.json",
+              ".codex-plugin/plugin.json",
+          ]
+
+          loaded = {}
+          for rel in json_files:
+              p = root / rel
+              assert p.is_file(), f"Missing required manifest: {rel}"
+              loaded[rel] = json.loads(p.read_text(encoding="utf-8"))
+              print(f"OK JSON: {rel}")
+
+          # Validate server.json constraints (MCP Registry 2025-12-11 schema)
+          srv = loaded["server.json"]
+          assert re.match(r"^[a-zA-Z0-9.-]+/[a-zA-Z0-9._-]+$", srv["name"]), "Invalid server.json name"
+          assert 1 <= len(srv["description"]) <= 100, f"server.json description length {len(srv['description'])} > 100"
+          assert 1 <= len(srv["title"]) <= 100, f"server.json title length {len(srv['title'])} > 100"
+          assert isinstance(srv.get("icons"), list) and len(srv["icons"]) >= 1, "Missing icons in server.json"
+          assert srv["remotes"][0]["type"] == "streamable-http"
+          assert srv["remotes"][0]["url"] == "https://creditable.vc/mcp"
+
+          # Validate glama.json
+          glama = loaded["glama.json"]
+          assert glama.get("$schema") == "https://glama.ai/mcp/schemas/server.json"
+          assert isinstance(glama.get("maintainers"), list) and len(glama["maintainers"]) >= 1
+
+          # Validate Open Agent Plugins 1.0.0 schema keys (additionalProperties: false)
+          ap = loaded["plugin.json"]
+          allowed_ap = {"$schema", "name", "version", "description", "author", "homepage", "repository", "license", "keywords", "extensions"}
+          extra_ap = set(ap.keys()) - allowed_ap
+          assert not extra_ap, f"Unexpected keys in plugin.json: {extra_ap}"
+          assert ap["$schema"] == "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
+
+          # Validate Open Agent Plugins 1.0.0 mcp.json schema
+          am = loaded["mcp.json"]
+          assert am.get("$schema") == "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json"
+          assert am["mcpServers"]["creditable"]["type"] == "streamable-http"
+          assert am["mcpServers"]["creditable"]["url"] == "https://creditable.vc/mcp"
+
+          # Validate Cursor plugin manifest (additionalProperties: false on author)
+          cp = loaded[".cursor-plugin/plugin.json"]
+          assert set(cp["author"].keys()) <= {"name", "email"}
+          assert (root / cp["logo"]).is_file(), f"Missing logo: {cp['logo']}"
+
+          # Validate Claude Code plugin + marketplace consistency
+          clp = loaded[".claude-plugin/plugin.json"]
+          clm = loaded[".claude-plugin/marketplace.json"]
+          assert clp["name"] == clm["plugins"][0]["name"] == "creditable"
+          assert clp.get("privacyPolicyUrl", "").startswith("https://")
+
+          # Validate icons exist
+          assert (root / "assets/icon.png").is_file(), "Missing assets/icon.png"
+          assert (root / "assets/icon.svg").is_file(), "Missing assets/icon.svg"
+
+          # Validate SKILL.md frontmatter across skills/
+          skill_dirs = sorted(p for p in (root / "skills").iterdir() if p.is_dir())
+          assert len(skill_dirs) >= 1, "Expected at least 1 skill"
+          for sdir in skill_dirs:
+              skill_md = sdir / "SKILL.md"
+              assert skill_md.is_file(), f"Missing {skill_md}"
+              text = skill_md.read_text(encoding="utf-8")
+              m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+              assert m, f"Missing YAML frontmatter in {skill_md}"
+              fm = yaml.safe_load(m.group(1))
+              assert fm["name"] == sdir.name, f"Skill name {fm['name']} != folder {sdir.name}"
+              assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", fm["name"]), f"Invalid skill name: {fm['name']}"
+              assert 1 <= len(fm["description"]) <= 1024, f"Skill description length invalid in {skill_md}"
+              print(f"OK SKILL: {fm['name']} (desc={len(fm['description'])} chars)")
+
+          print("All manifests and skills validated cleanly.")
+          PY

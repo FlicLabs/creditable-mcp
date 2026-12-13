@@ -21,6 +21,13 @@ Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check 
 
 Applying to Creditable is free and open to any stage, sector or geography. Selected builders can discuss a funded $200/month AI plan, the private network and help with eligible credits. The proposed 7% equity partnership requires a separate agreement. [Current perks and terms](https://creditable.vc/perks) · [Hackathon interest](https://creditable.vc/hackathons)
 
+## For founders, organizers and maintainers
+
+- [Where to send a pitch deck](https://creditable.vc/where-to-send-a-pitch-deck) shows whether a firm asks for a deck, accepts a link, or has another route. The [source-linked data](https://creditable.vc/downloads/pitch-deck-routes.json) is public. Check the recipient's current requirements before sharing documents.
+- [Apply with a group](https://creditable.vc/refer) to ask for the same cohort. Each person submits a separate private application. A specific example of collaboration can help a reviewer understand how the team works. A referral is optional.
+- [See the program terms](https://creditable.vc/perks) or [check individual credit programs](https://creditable.vc/startup-credit-checker). Each provider makes its own eligibility decision.
+- [Browse build prompts](https://creditable.vc/hackathons) or [copy a listing, badge or QR code](https://creditable.vc/share) for your community. The [JSON kit](https://creditable.vc/downloads/share/listings.json) contains public links.
+
 ## Install as a Plugin or Agent Skill
 
 ### Claude Code Plugin Marketplace (MCP Server + Skill)
@@ -252,6 +259,16 @@ Only send real data with permission. This synthetic request checks the shape of 
 ```
 
 For a real application, get the founder’s approval of the exact submission, including any links, interests and shared group code. Call `submit_project` with `submission`, a fresh UUID `idempotencyKey` and `confirmSubmission: true`. Report success only on `saved: true` with a reference. For a lost response, retry with the same payload and key. An application goes only to Creditable. Each person in a group submits separately. Use the [web form](https://creditable.vc/apply) for a file upload.
+
+Only if the applicant asks, include these optional values inside the submission's `community` object.
+
+| Applicant request | What to include |
+| --- | --- |
+| “Include my invitation in my receipt.” | Set `email_invitation` to `true`. The link goes to the applicant. Creditable does not email their contacts. |
+| “Email me about AWS Activate.” | Add `credits` to `interests` and set `credit_program` to `aws`. Consult the current tool schema for other programs. Never include access keys, account IDs or redemption codes. |
+| “Let me know when an event opens.” | Add `hackathon` to `interests` only after they opt in. |
+
+Leave off unrequested options. Never infer consent from a campaign link, referral code or a previous tool call. Keep the reference and personal group links out of public directories.
 
 Event interest is optional. It does not register anyone for a competition or imply a prize. See [the Skill](./skills/creditable/SKILL.md) for handling group and referral links.
 

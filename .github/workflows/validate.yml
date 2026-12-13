@@ -21,6 +21,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check the standalone application client offline
+        working-directory: client
+        run: |
+          sha256sum --check creditable-submit.sha256
+          python3 -B tests/test_submit_client.py
+          python3 -B creditable-submit.py example.json
+
       - name: Install PyYAML
         run: 'python -m pip install --only-binary=:all: --no-deps PyYAML==6.0.4'
 

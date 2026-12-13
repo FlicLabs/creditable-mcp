@@ -1,0 +1,18 @@
+{
+  "applicant": {
+    "name": "Example Founder",
+    "email": "founder@example.invalid"
+  },
+  "project": {
+    "name": "Example project",
+    "summary": "An offline sample showing how a founder can describe a prototype."
+  },
+  "submitted_by": {
+    "type": "agent",
+    "name": "Example assistant",
+    "founder_authorized": true
+  },
+  "consent": {
+    "review_and_contact": true
+  }
+}

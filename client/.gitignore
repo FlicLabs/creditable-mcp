@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!creditable-submit.py
+!creditable-submit.sha256
+!example.json
+!tests/
+!tests/test_submit_client.py

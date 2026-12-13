@@ -1,7 +1,7 @@
 {
   "name": "creditable",
-  "version": "1.0.0",
-  "description": "Zero-auth Streamable HTTP MCP server for Creditable (creditable v1.1.0, 5 live tools): search public firm-level pitch instructions in the First Check Atlas, discover startup credit and builder resources, read Creditable's published builder program rules, validate startup intake payloads, and submit founder-authorized projects.",
+  "version": "1.2.0",
+  "description": "Find pre-seed and seed pitch routes, compare startup credits and explore builder cohorts and hackathons. Validate and submit founder-approved apps, skills or decks to Creditable. No API key required.",
   "author": {
     "name": "Creditable",
     "url": "https://creditable.vc"
@@ -11,21 +11,22 @@
   "license": "MIT",
   "keywords": [
     "mcp",
-    "mcp-server",
     "startups",
     "venture-capital",
     "fundraising",
     "startup-credits",
     "founders",
     "pre-seed",
-    "streamable-http"
+    "seed",
+    "pitch-decks",
+    "hackathons"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Creditable",
-    "shortDescription": "Search investor pitch routes, startup credits & builder tools",
-    "longDescription": "Zero-auth Streamable HTTP MCP server for Creditable (creditable v1.1.0, 5 live tools): search public firm-level pitch instructions in the First Check Atlas, discover startup credit and builder resources, read Creditable's published builder program rules, validate startup intake payloads, and submit founder-authorized projects.",
+    "shortDescription": "Find pitch routes, check credits and submit approved decks",
+    "longDescription": "Find pre-seed and seed pitch routes, compare startup credits and explore builder cohorts and hackathons. Validate and submit founder-approved apps, skills or decks to Creditable. No API key required.",
     "developerName": "Creditable",
     "category": "Productivity",
     "capabilities": [
@@ -35,9 +36,9 @@
     "supportURL": "https://creditable.vc/agents",
     "privacyPolicyURL": "https://github.com/FlicLabs/creditable-mcp/blob/main/SECURITY.md",
     "defaultPrompt": [
-      "Search Creditable's First Check Atlas for public pre-seed AI investor pitch instructions.",
-      "Find builder starting points for startup cloud credits and cofounder introductions.",
-      "Read Creditable's published builder offer rules and validate my startup intake draft without submitting."
+      "Find direct pre-seed pitch routes with original sources.",
+      "Compare free startup credit routes and explain how to apply with a peer.",
+      "Check a Creditable application draft without submitting it."
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",

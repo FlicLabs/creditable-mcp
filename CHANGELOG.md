@@ -2,6 +2,12 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## [1.2.0] - 2026-12-13
+
+- Aligned client descriptions and the Skill with the live server’s five tools and eight resource goals.
+- Added a read-only startup credits request and a synthetic validation example.
+- Documented private applications, authorized material links, separate peer submissions, cohort interest, and how to verify a receipt without duplicating the application.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added

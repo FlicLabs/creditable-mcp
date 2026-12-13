@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/creditable",
   "title": "Creditable — First Check Investor Atlas & Startup Builder MCP",
-  "description": "Zero-auth startup MCP: search investor pitch routes, builder resources & validate submissions.",
-  "version": "1.0.0",
+  "description": "Find pre-seed and seed pitch routes, check startup credits and submit approved decks to Creditable.",
+  "version": "1.2.0",
   "websiteUrl": "https://creditable.vc/agents",
   "icons": [
     {

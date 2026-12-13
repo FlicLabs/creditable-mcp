@@ -5,13 +5,13 @@
     "email": "hello@creditable.vc"
   },
   "metadata": {
-    "description": "Official Creditable Cursor plugin marketplace: Zero-auth startup MCP: search investor pitch routes, builder resources & validate submissions."
+    "description": "Official Creditable Cursor plugin marketplace. Find pre-seed and seed pitch routes, check startup credits and submit approved decks to Creditable."
   },
   "plugins": [
     {
       "name": "creditable",
       "source": ".",
-      "description": "Zero-auth Streamable HTTP MCP server for Creditable (creditable v1.1.0, 5 live tools): search public firm-level pitch instructions in the First Check Atlas, discover startup credit and builder resources, read Creditable's published builder program rules, validate startup intake payloads, and submit founder-authorized projects."
+      "description": "Find pre-seed and seed pitch routes, compare startup credits and explore builder cohorts and hackathons. Validate and submit founder-approved apps, skills or decks to Creditable. No API key required."
     }
   ]
 }

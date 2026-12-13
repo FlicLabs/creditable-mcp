@@ -13,4 +13,6 @@ Please include reproduction steps, affected endpoint or file path, and potential
 
 - **Declarative remote MCP manifests:** This repository publishes declarative manifests (`server.json`, `.mcp.json`, `mcp.json`, plugin manifests, and Markdown Agent Skills) pointing to `https://creditable.vc/mcp`.
 - **Zero-auth public MCP endpoint:** Read and tool calls on this endpoint do not require an API key or account credentials.
-- **Privacy Policy:** [https://github.com/FlicLabs/creditable-mcp/blob/main/SECURITY.md](https://github.com/FlicLabs/creditable-mcp/blob/main/SECURITY.md)
+- **Data use** — Public route searches and program lookups require no applicant data. Remote validation transmits the provided details to Creditable without saving an application. An explicitly confirmed submission is stored privately for application review and follow-up. Authorized reviewers can see the details and any materials. There is no public applicant directory.
+- **Optional introductions** — Each person submits separately. Group and referral codes help reviewers connect applications. Sharing an invitation does not grant access to a peer’s answers or decision. Only include interests the applicant requests.
+- **Applicant requests** — Keep the reference private. Contact [jack@creditable.vc](mailto:jack@creditable.vc) with the reference for corrections, access, deletion or to stop follow-up. See the [application notice](https://creditable.vc/apply#application-privacy).

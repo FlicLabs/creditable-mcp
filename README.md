@@ -2,15 +2,24 @@
 
 [![FlicLabs/creditable-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/creditable-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/creditable-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-creditable--mcp-111827)](https://skills.sh/fliclabs/creditable-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fcreditable-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=creditable) [![Validate Manifests & Skills](https://github.com/FlicLabs/creditable-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/creditable-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Zero-auth Streamable HTTP MCP server for Creditable (creditable v1.1.0, 5 live tools): search public firm-level pitch instructions in the First Check Atlas, discover startup credit and builder resources, read Creditable's published builder program rules, validate startup intake payloads, and submit founder-authorized projects.
+Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check [startup credits](https://creditable.vc/startup-credit-checker), or [apply to Creditable](https://creditable.vc/apply) with an app, agent skill, demo, repo, idea or deck. No API key or account is required. Only the `submit_project` tool saves an application, with the founder’s explicit permission.
 
 - **Remote MCP Endpoint:** `https://creditable.vc/mcp`
-- **Live Server Info:** `creditable` `v1.1.0` (5 verified live tools)
+- **Live Server Info:** `creditable` `v1.2.0` (5 verified live tools)
 - **Official MCP Registry:** `io.github.FlicLabs/creditable`
 - **Website & Documentation:** [https://creditable.vc/agents](https://creditable.vc/agents)
 - **Privacy & Security:** [https://github.com/FlicLabs/creditable-mcp/blob/main/SECURITY.md](https://github.com/FlicLabs/creditable-mcp/blob/main/SECURITY.md) · [SECURITY.md](./SECURITY.md)
 
 ---
+
+## What can a founder ask?
+
+- “Find pre-seed firms that publish a direct application route and show me the source for each.”
+- “Help me compare startup credits. Can I apply without a referral?”
+- “Show us how to [apply together](https://creditable.vc/refer) for a cohort. Keep each person’s application private.”
+- “Check my application for Creditable. Show me the draft before sending anything.”
+
+Applying to Creditable is free and open to any stage, sector or geography. Selected builders can discuss a funded $200/month AI plan, the private network and help with eligible credits. The proposed 7% equity partnership requires a separate agreement. [Current perks and terms](https://creditable.vc/perks) · [Hackathon interest](https://creditable.vc/hackathons)
 
 ## Install as a Plugin or Agent Skill
 
@@ -199,15 +208,52 @@ Add to `~/.gemini/config/mcp_config.json`:
 
 ## Verified Live MCP Tools (5 Tools)
 
-Documented directly from live `POST https://creditable.vc/mcp` JSON-RPC `tools/list` (`creditable` v1.1.0):
+The live server identifies itself as `creditable` v1.2.0. Inspect `tools/list` for current input schemas.
 
-| Tool | Parameters (`*` required) | Description |
-| --- | --- | --- |
-| `search_investor_routes` | `query`, `stage`, `channel`, `limit` | Find public firm-level pitch instructions in the First Check Atlas by investor name, keyword, historical stage or channel. Returns official sources and check dates. A historical investment… |
-| `find_builder_resources` | `goal`* | Find an appropriate starting point for meeting investors, exploring a cofounder or early-team conversation, or checking startup credits. Returns public guides and opt-in SyncedIn links. No… |
-| `read_program` | *(none)* | Read Creditable’s published builder offer and submission rules. No cash check size, duration, funding guarantee or review deadline is published. Applying creates no commitment. |
-| `validate_submission` | `submission`* | Check founder-approved project details against the existing intake schema without saving or sending an application. Does not return the applicant’s personal details. |
-| `submit_project` | `submission`*, `idempotencyKey`*, `confirmSubmission`* | Send an actual founder-approved startup submission to Creditable’s private review queue. Requires explicit confirmation, founder_authorized:true and review/contact consent. Reuse the exact… |
+| Tool | What it does |
+| --- | --- |
+| `search_investor_routes` | Finds sourced firm-level pitch routes by query, stage or channel. Historical activity does not establish current interest. |
+| `find_builder_resources` | Returns a public link for `startup_credits`, `builder_perks`, `apply_together`, `hackathons`, `submit_project`, `meet_investors`, `find_cofounder` or `join_startup`. |
+| `read_program` | Reads the published benefits, eligibility and application requirements. |
+| `validate_submission` | Checks founder-approved details without saving them as an application. |
+| `submit_project` | Saves one approved submission for private review at Creditable. Requires a UUID idempotency key and explicit confirmation. |
+
+### Try a read-only request
+
+```bash
+curl -sS https://creditable.vc/mcp \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_builder_resources","arguments":{"goal":"startup_credits"}}}'
+```
+
+### Validate without submitting
+
+Only send real data with permission. This synthetic request checks the shape of an application with an optional demo and cohort interest. It never calls the submission tool.
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/call",
+  "params": {
+    "name": "validate_submission",
+    "arguments": {
+      "submission": {
+        "applicant": { "name": "Example Founder", "email": "founder@example.invalid" },
+        "project": { "name": "Demo", "summary": "An agent skill that turns a build log into a release checklist." },
+        "materials": [{ "type": "demo", "url": "https://example.invalid/demo" }],
+        "submitted_by": { "type": "agent", "founder_authorized": true },
+        "consent": { "review_and_contact": true },
+        "community": { "interests": ["cohort"] }
+      }
+    }
+  }
+}
+```
+
+For a real application, get the founder’s approval of the exact submission, including any links, interests and shared group code. Call `submit_project` with `submission`, a fresh UUID `idempotencyKey` and `confirmSubmission: true`. Report success only on `saved: true` with a reference. For a lost response, retry with the same payload and key. An application goes only to Creditable. Each person in a group submits separately. Use the [web form](https://creditable.vc/apply) for a file upload.
+
+Event interest is optional. It does not register anyone for a competition or imply a prize. See [the Skill](./skills/creditable/SKILL.md) for handling group and referral links.
 
 ---
 
@@ -216,6 +262,9 @@ Documented directly from live `POST https://creditable.vc/mcp` JSON-RPC `tools/l
 | Standard | Live URL |
 | --- | --- |
 | Streamable HTTP MCP Endpoint | [`https://creditable.vc/mcp`](https://creditable.vc/mcp) |
+| Plain-text instructions | [agents.md](https://creditable.vc/agents.md) |
+| Server card | [mcp.json](https://creditable.vc/mcp.json) |
+| Program facts | [creditable.json](https://creditable.vc/creditable.json) |
 | OpenAPI Spec | [`https://creditable.vc/openapi.json`](https://creditable.vc/openapi.json) |
 | LLM Documentation | [`https://creditable.vc/llms.txt`](https://creditable.vc/llms.txt) |
 

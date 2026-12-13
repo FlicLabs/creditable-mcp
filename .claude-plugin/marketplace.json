@@ -7,15 +7,15 @@
     "url": "https://creditable.vc"
   },
   "metadata": {
-    "description": "Official Creditable Claude Code plugin marketplace: Zero-auth startup MCP: search investor pitch routes, builder resources & validate submissions.",
-    "version": "1.0.0"
+    "description": "Official Creditable Claude Code plugin marketplace. Find pre-seed and seed pitch routes, check startup credits and submit approved decks to Creditable.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "creditable",
       "source": "./",
-      "description": "Zero-auth Streamable HTTP MCP server for Creditable (creditable v1.1.0, 5 live tools): search public firm-level pitch instructions in the First Check Atlas, discover startup credit and builder resources, read Creditable's published builder program rules, validate startup intake payloads, and submit founder-authorized projects.",
-      "version": "1.0.0",
+      "description": "Find pre-seed and seed pitch routes, compare startup credits and explore builder cohorts and hackathons. Validate and submit founder-approved apps, skills or decks to Creditable. No API key required.",
+      "version": "1.2.0",
       "author": {
         "name": "Creditable",
         "email": "hello@creditable.vc",
@@ -27,14 +27,15 @@
       "category": "productivity",
       "keywords": [
         "mcp",
-        "mcp-server",
         "startups",
         "venture-capital",
         "fundraising",
         "startup-credits",
         "founders",
         "pre-seed",
-        "streamable-http"
+        "seed",
+        "pitch-decks",
+        "hackathons"
       ]
     }
   ]

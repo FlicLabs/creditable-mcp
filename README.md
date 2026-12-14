@@ -14,6 +14,10 @@ Run the [local research server](research/README.md) with Node.js, or use its com
 
 [Stack Credits](plugins/stack-credits/README.md) reads selected `package.json` and Python requirements files locally with Node.js. It maps 250 ecosystem-specific package names to 48 startup programs, groups duplicate services and flags billing assumptions. Use it as an independent command or Copilot skill. No account, package installation or connection to the application service is required.
 
+## Draft your application offline
+
+Write in [a short Markdown template](packs/creditable/short.md) or [a more detailed template](packs/creditable/detailed.md). The [Applier pack](packs/creditable/README.md) also lets you track character limits and start from a blank copy. To use an existing project instead, [start from a public GitHub repository, README or SKILL.md](https://creditable.vc/apply#start-project). Review and submit on the site when ready.
+
 ## Validate or submit a founder-approved application
 
 - **Remote MCP Endpoint:** `https://creditable.vc/mcp`

@@ -2,6 +2,11 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Application templates 1.0 · 2026-12-13
+
+- Added [two blank Markdown drafts](packs/creditable/README.md), an Applier-compatible manifest and offline checks for question limits, required fields and privacy.
+- Added the website shortcut for drafting from a public GitHub repository, README or SKILL.md. Final review and submission still happen on the form.
+
 ## Local research 1.0.0 · 2026-12-13
 
 - Added four local read-only tools over stdio, an offline CLI, an attributed snapshot and an English and Chinese setup guide.

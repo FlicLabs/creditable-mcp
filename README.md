@@ -10,6 +10,10 @@ Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check 
 
 Run the [local research server](research/README.md) with Node.js, or use its command-line search. It includes 165 public pitch routes, [32 firm-specific guides](https://creditable.vc/first-check/investors) and [provider mentions by investor](https://creditable.vc/startup-credits-by-investor). Its four read-only tools use an included snapshot. No API key is required and the local server has no submission tools. [中文安装说明](research/README.zh-CN.md)
 
+## Check a software project for possible credits
+
+[Stack Credits](plugins/stack-credits/README.md) reads selected `package.json` and Python requirements files locally with Node.js. It maps 250 ecosystem-specific package names to 48 startup programs, groups duplicate services and flags billing assumptions. Use it as an independent command or Copilot skill. No account, package installation or connection to the application service is required.
+
 ## Validate or submit a founder-approved application
 
 - **Remote MCP Endpoint:** `https://creditable.vc/mcp`

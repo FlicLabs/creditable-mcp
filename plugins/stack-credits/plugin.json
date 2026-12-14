@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "stack-credits",
+  "version": "1.0.0",
+  "description": "Read local package.json and Python requirements files to identify startup programs for services in a project. Check billing assumptions, access conditions and official provider links without uploading a repository.",
+  "author": {
+    "name": "Creditable",
+    "url": "https://creditable.vc"
+  },
+  "homepage": "https://github.com/FlicLabs/creditable-mcp/tree/main/plugins/stack-credits",
+  "repository": "https://github.com/FlicLabs/creditable-mcp",
+  "license": "MIT",
+  "keywords": [
+    "dependency-analysis",
+    "startup-credits",
+    "cloud-costs",
+    "python",
+    "nodejs",
+    "offline"
+  ]
+}

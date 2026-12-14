@@ -1,0 +1,14 @@
+# Inputs and interpretation
+
+Use Node.js 22 or later. No npm install is required. Read at most 24 regular UTF-8 files in the working tree, each up to 512 KiB and up to 2 MiB in total. Files are read in argument order. The command excludes links, .git, node_modules, .venv and paths outside the working directory. Do not run it with untrusted command-line text or in a project that is actively replacing its files.
+
+- **Node.** Read direct declarations in dependencies, optionalDependencies and peerDependencies in package.json. Development declarations require the extra flag. A registry alias like `"storage": "npm:@aws-sdk/client-s3@^3"` uses the real public package name. The scanner ignores URL, file and workspace specifications. It does not check the resolved version or overrides.
+- **Python.** Read common named requirements, version pins and extras in requirements.txt or names such as requirements-prod.txt. Hyphens, periods and underscores normalize alike. A marker appears as conditional evidence. The scanner does not evaluate the environment. It skips nested files, paths, options, direct URLs and unsupported continuations. It does not follow includes, evaluate hashes or resolve a dependency graph. Pass `--include-dev` for files ending in -dev, -development, -test, -tests, -lint or -docs before the .txt extension.
+- **Coverage.** An unsupported package counts as an inspected declaration without a match. Unsupported declarations and development exclusions have separate counts. A program appears once, with its evidence in input order. The example has six matched declarations across five programs because Sentry appears in both ecosystems. With development declarations it also finds Cloudflare.
+- **Limits.** The report excludes unmatched names, paths, versions and package metadata. A project with environment overrides, a gateway, or an emulator may never use a provider detected here. Names can refer to different software on a private registry. The scanner does not determine package integrity or verify eligibility. Agent hosts may process a tool call and its output.
+
+## Data
+
+The [catalog](programs.json) freezes 48 provider checklists and 250 ecosystem-specific package names on December 13, 2026. Each entry links to its official program. Creditable associated names with products by reviewing [npm](https://www.npmjs.com/) and [PyPI](https://pypi.org/) listings. A community SDK can still indicate a service worth checking. Code is MIT licensed.
+
+The [Startup Credits dataset](https://startupcredits.fyi/data/) by Startup Credits (startupcredits.fyi), December 8, 2026, helped identify provider pages. Used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Creditable selected records, checked provider pages, removed tracking and wrote the access and billing guidance. Preserve this attribution with reused data.

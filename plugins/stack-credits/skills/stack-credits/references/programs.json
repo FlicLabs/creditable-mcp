@@ -1,0 +1,892 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-13",
+  "scope": "Public program leads. A package is a clue to check the billed service, not proof of usage, spend, eligibility or approval.",
+  "sources": [
+    {
+      "name": "Creditable",
+      "url": "https://creditable.vc/downloads/startup-credit-programs.json",
+      "changes": "Selected provider records, checked package names against npm and PyPI and added billing checks."
+    },
+    {
+      "name": "Startup Credits (startupcredits.fyi)",
+      "url": "https://startupcredits.fyi/data/",
+      "snapshot": "2026-12-08",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Used to identify provider pages. Selected records, checked provider terms, removed tracking and wrote new guidance."
+    }
+  ],
+  "programs": [
+    {
+      "id": "aiven",
+      "name": "Aiven for Startups",
+      "access": "Funding required",
+      "check": "External funding through Series B",
+      "terms": "Technology startups can check their funding and affiliation for a year of data infrastructure credits.",
+      "official_url": "https://aiven.io/startups",
+      "verify_billing": "Check the billed Aiven project. A local administration tool does not prove spend.",
+      "npm": [],
+      "pypi": [
+        "aiven-client"
+      ]
+    },
+    {
+      "id": "assemblyai",
+      "name": "AssemblyAI Startup Program",
+      "access": "Multiple routes",
+      "check": "Live or launching within six months",
+      "terms": "Bootstrapped through Series A teams can apply. Some portfolios have priority review. Plan for paid usage after the first year.",
+      "official_url": "https://www.assemblyai.com/contact/startup-program",
+      "verify_billing": "Confirm which transcription models and features will be billed.",
+      "npm": [
+        "assemblyai"
+      ],
+      "pypi": [
+        "assemblyai"
+      ]
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian for Startups",
+      "access": "Affiliation required",
+      "check": "VC or partner affiliation",
+      "terms": "Compare supported cloud tools for tracking work and documenting decisions. Existing paid customers are excluded.",
+      "official_url": "https://www.atlassian.com/software/startups",
+      "verify_billing": "Confirm whether your team or a customer pays for the connected site.",
+      "npm": [
+        "@atlassian/atlassian-connect-express",
+        "@forge/api",
+        "jira.js"
+      ],
+      "pypi": [
+        "atlassian-python-api",
+        "jira"
+      ]
+    },
+    {
+      "id": "auth0",
+      "name": "Auth0 for Startups",
+      "access": "Funding required",
+      "check": "Venture backing required",
+      "terms": "Manage sign-ins for an early product. Check the funding, revenue and company age limits before applying.",
+      "official_url": "https://auth0.com/startups",
+      "verify_billing": "Check the production tenant and the number of monthly active users.",
+      "npm": [
+        "@auth0/auth0-react",
+        "@auth0/auth0-spa-js",
+        "@auth0/nextjs-auth0",
+        "auth0",
+        "express-openid-connect"
+      ],
+      "pypi": [
+        "auth0-python"
+      ]
+    },
+    {
+      "id": "aws",
+      "name": "AWS Activate",
+      "access": "Multiple routes",
+      "check": "Self-funded and provider-backed options",
+      "terms": "Compare the self-funded Founders route with the Portfolio route for provider-backed startups.",
+      "official_url": "https://aws.amazon.com/startups/credits/",
+      "verify_billing": "Confirm the billed AWS account. S3-compatible endpoints can belong to other providers.",
+      "npm": [
+        "@aws-sdk/client-bedrock-runtime",
+        "@aws-sdk/client-cloudwatch",
+        "@aws-sdk/client-cognito-identity-provider",
+        "@aws-sdk/client-dynamodb",
+        "@aws-sdk/client-ec2",
+        "@aws-sdk/client-lambda",
+        "@aws-sdk/client-rds",
+        "@aws-sdk/client-s3",
+        "@aws-sdk/client-secrets-manager",
+        "@aws-sdk/client-ses",
+        "@aws-sdk/client-sqs",
+        "@aws-sdk/client-ssm",
+        "@aws-sdk/client-sts",
+        "@aws-sdk/client-transcribe",
+        "@aws-sdk/credential-providers",
+        "@aws-sdk/lib-dynamodb",
+        "@aws-sdk/s3-request-presigner",
+        "aws-cdk-lib"
+      ],
+      "pypi": [
+        "aioboto3",
+        "aiobotocore",
+        "aws-cdk-lib",
+        "awscli",
+        "boto3",
+        "botocore",
+        "s3fs"
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten for Startups",
+      "access": "Funding required",
+      "check": "New VC-backed AI startups",
+      "terms": "Check the specific model API and training balances. The grant lasts six months. Unused credit can expire before a launch.",
+      "official_url": "https://www.baseten.co/talk-to-us/startup-program/",
+      "verify_billing": "Check where the model runs. Local builds and remote inference have different costs.",
+      "npm": [
+        "@basetenlabs/performance-client"
+      ],
+      "pypi": [
+        "baseten",
+        "truss"
+      ]
+    },
+    {
+      "id": "braintrust",
+      "name": "Braintrust for Startups",
+      "access": "Funding required",
+      "check": "New customers only",
+      "terms": "Compare and evaluate AI models. Access depends on your funding, company stage and any participating investor.",
+      "official_url": "https://www.braintrust.dev/startups",
+      "verify_billing": "Verify which project pays for evaluations and logging.",
+      "npm": [
+        "@braintrust/core",
+        "braintrust"
+      ],
+      "pypi": [
+        "braintrust"
+      ]
+    },
+    {
+      "id": "brightdata",
+      "name": "Bright Data for AI Startups",
+      "access": "Direct application",
+      "check": "AI is core to the product",
+      "terms": "Pre-seed through Series A teams can request a consultation about the public web data their AI product needs.",
+      "official_url": "https://brightdata.com/ai/ai-startups-program",
+      "verify_billing": "Confirm the underlying service and usage type. A local integration may use its own free allowance.",
+      "npm": [
+        "@brightdata/mcp"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia for Startups",
+      "access": "Direct application",
+      "check": "Paid renewal unless changed",
+      "terms": "Test speech generation and transcription with a shared monthly allowance. The plan converts to $299 a month unless you cancel or downgrade.",
+      "official_url": "https://www.cartesia.ai/startups",
+      "verify_billing": "Check the account plan, paid renewal terms and cancellation date.",
+      "npm": [
+        "@cartesia/cartesia-js"
+      ],
+      "pypi": [
+        "cartesia"
+      ]
+    },
+    {
+      "id": "chartmogul",
+      "name": "ChartMogul Startup Program",
+      "access": "Affiliation required",
+      "check": "Supported accelerator",
+      "terms": "New customers in a supported accelerator can check a discount on monthly billing for subscription analytics.",
+      "official_url": "https://chartmogul.com/startups/",
+      "verify_billing": "Check the reporting workspace and supported accelerator.",
+      "npm": [],
+      "pypi": [
+        "chartmogul"
+      ]
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk for Startups",
+      "access": "Multiple routes",
+      "check": "Up to a year from launch",
+      "terms": "New products can check an authentication discount with up to $5 million in venture funding. Partner selection is optional.",
+      "official_url": "https://clerk.com/startups",
+      "verify_billing": "Check launch date and production user counts. Development instances may have no charge.",
+      "npm": [
+        "@clerk/backend",
+        "@clerk/clerk-js",
+        "@clerk/expo",
+        "@clerk/express",
+        "@clerk/nextjs",
+        "@clerk/react",
+        "@clerk/vue"
+      ],
+      "pypi": [
+        "clerk-backend-api"
+      ]
+    },
+    {
+      "id": "clevertap",
+      "name": "CleverTap Leap",
+      "access": "Direct application",
+      "check": "New Core customer",
+      "terms": "Review mobile engagement pricing. Discounts on the plan leave overages payable.",
+      "official_url": "https://clevertap.com/leap/",
+      "verify_billing": "Check customer status and which engagement services are included.",
+      "npm": [
+        "clevertap",
+        "clevertap-react-native",
+        "clevertap-web-sdk"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare for Startups",
+      "access": "Multiple routes",
+      "check": "First-time applicants",
+      "terms": "Check first-time eligibility, your public product presence and the funding rules for each tier.",
+      "official_url": "https://www.cloudflare.com/startups/",
+      "verify_billing": "Confirm a deployed workload. Local emulation and type declarations can appear without a live account.",
+      "npm": [
+        "@cloudflare/vite-plugin",
+        "@cloudflare/workers-types",
+        "@opennextjs/cloudflare",
+        "cloudflare",
+        "wrangler"
+      ],
+      "pypi": [
+        "cloudflare"
+      ]
+    },
+    {
+      "id": "cloudinary",
+      "name": "Cloudinary for Startups",
+      "access": "Direct application",
+      "check": "Ask for a quote",
+      "terms": "Ask the provider to quote your expected image and video usage. Confirm the paid-plan discount before upgrading.",
+      "official_url": "https://cloudinary.com/solutions/cloudinary-for-startups",
+      "verify_billing": "Find the billed media account and check delivery and transformation allowances.",
+      "npm": [
+        "@cloudinary/react",
+        "@cloudinary/url-gen",
+        "cloudinary",
+        "next-cloudinary"
+      ],
+      "pypi": [
+        "cloudinary"
+      ]
+    },
+    {
+      "id": "customerio",
+      "name": "Customer.io Startup Program",
+      "access": "Multiple routes",
+      "check": "Under $10 million raised",
+      "terms": "First-time Customer.io teams can check the startup plan. Purchased contact lists are excluded.",
+      "official_url": "https://customer.io/solutions/startups",
+      "verify_billing": "Confirm who pays for campaigns, profiles and sending volume.",
+      "npm": [
+        "@customerio/cdp-analytics-node",
+        "customerio-node"
+      ],
+      "pypi": [
+        "customerio"
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks for Startups",
+      "access": "Multiple routes",
+      "check": "Direct application or referral",
+      "terms": "Startups building data and AI products can ask about Databricks and Neon credits. The provider gives limited eligibility details.",
+      "official_url": "https://www.databricks.com/product/startups",
+      "verify_billing": "Confirm the billed workspace, cloud and whether your workload qualifies.",
+      "npm": [
+        "@databricks/sql"
+      ],
+      "pypi": [
+        "databricks-connect",
+        "databricks-sdk",
+        "databricks-sql-connector"
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog for Startups",
+      "access": "Affiliation required",
+      "check": "Startup partner referral",
+      "terms": "Request a referral through a participating organization. Check your stage and previous use of Datadog before applying.",
+      "official_url": "https://www.datadoghq.com/partner/datadog-for-startups/",
+      "verify_billing": "Identify the billed organization and products such as logs, tracing and monitoring.",
+      "npm": [
+        "@datadog/browser-logs",
+        "@datadog/browser-rum",
+        "@datadog/datadog-api-client",
+        "datadog-metrics",
+        "dd-trace"
+      ],
+      "pypi": [
+        "datadog",
+        "datadog-api-client",
+        "ddtrace"
+      ]
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona Startup Grid",
+      "access": "Multiple routes",
+      "check": "Direct and partner options",
+      "terms": "Explain how the team runs agents or code in sandboxes. The startup form includes a bootstrapped option.",
+      "official_url": "https://www.daytona.io/startups",
+      "verify_billing": "Identify the workspace that pays for sandboxes and check usage limits.",
+      "npm": [
+        "@daytonaio/sdk",
+        "@daytonaio/toolbox-api-client"
+      ],
+      "pypi": [
+        "daytona"
+      ]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram Startup Program",
+      "access": "Multiple routes",
+      "check": "First-time or case-by-case review",
+      "terms": "Start with the direct application. Higher tiers can depend on usage or a partner. Check your funding and existing customer status.",
+      "official_url": "https://deepgram.com/startup-program",
+      "verify_billing": "Confirm billed speech minutes and any prior credits.",
+      "npm": [
+        "@deepgram/sdk"
+      ],
+      "pypi": [
+        "deepgram-sdk"
+      ]
+    },
+    {
+      "id": "e2b",
+      "name": "E2B for Startups",
+      "access": "Multiple routes",
+      "check": "First-time E2B users",
+      "terms": "Agent teams under three years old with less than $5 million raised can check the $20,000 offer. Some accelerators provide an additional route.",
+      "official_url": "https://e2b.dev/startups",
+      "verify_billing": "Check runtime costs, customer history and sandbox limits.",
+      "npm": [
+        "@e2b/code-interpreter",
+        "e2b"
+      ],
+      "pypi": [
+        "e2b",
+        "e2b-code-interpreter"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs Grants",
+      "access": "Direct application",
+      "check": "Fewer than 25 employees",
+      "terms": "Prepare a business email and show how a product using voice will earn revenue. Check the grant’s use and attribution rules.",
+      "official_url": "https://elevenlabs.io/startup-grants",
+      "verify_billing": "Check voice and generation usage against the grant limits.",
+      "npm": [
+        "@elevenlabs/client",
+        "@elevenlabs/elevenlabs-js",
+        "@elevenlabs/react"
+      ],
+      "pypi": [
+        "elevenlabs"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub for Startups",
+      "access": "Affiliation required",
+      "check": "Partner and outside funding",
+      "terms": "Check $10,000 of Enterprise credits for supported licenses and metered services. Previous benefits and plan history matter.",
+      "official_url": "https://github.com/enterprise/startups",
+      "verify_billing": "Check your organization plan. GitHub API use alone does not require paid Enterprise seats.",
+      "npm": [
+        "@actions/core",
+        "@actions/github",
+        "@octokit/core",
+        "@octokit/rest",
+        "octokit"
+      ],
+      "pypi": [
+        "githubkit",
+        "pygithub"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab for Startups",
+      "access": "Funding required",
+      "check": "External funding required",
+      "terms": "New pre-seed and seed customers can explore a year of Ultimate for up to 20 users. Later rounds have different terms.",
+      "official_url": "https://about.gitlab.com/solutions/startups/",
+      "verify_billing": "Confirm your GitLab subscription and deployment. API clients can connect to a self-managed instance.",
+      "npm": [
+        "@gitbeaker/rest"
+      ],
+      "pypi": [
+        "python-gitlab"
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud",
+      "access": "Multiple routes",
+      "check": "Start or Scale, depending on funding",
+      "terms": "Compare the Start and Scale tiers against your product, funding history and past Google Cloud credits.",
+      "official_url": "https://cloud.google.com/startup/benefits",
+      "verify_billing": "Check the billing project. Some Gemini and Firebase services have separate terms.",
+      "npm": [
+        "@google-cloud/bigquery",
+        "@google-cloud/firestore",
+        "@google-cloud/functions-framework",
+        "@google-cloud/pubsub",
+        "@google-cloud/storage",
+        "@google-cloud/vertexai",
+        "@google-cloud/vision",
+        "@google/genai",
+        "firebase",
+        "firebase-admin"
+      ],
+      "pypi": [
+        "firebase-admin",
+        "google-cloud-aiplatform",
+        "google-cloud-bigquery",
+        "google-cloud-firestore",
+        "google-cloud-pubsub",
+        "google-cloud-storage",
+        "google-cloud-vision",
+        "google-genai"
+      ]
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse for Startups",
+      "access": "Multiple routes",
+      "check": "Paid activation required",
+      "terms": "Instrument an AI app for up to 12 months. You pay the first invoice yourself. That payment is nonrefundable.",
+      "official_url": "https://langfuse.com/startups",
+      "verify_billing": "Confirm the cloud workspace and any required paid activation. Self-hosting has different costs.",
+      "npm": [
+        "@langfuse/client",
+        "@langfuse/otel",
+        "@langfuse/tracing",
+        "langfuse-core",
+        "langfuse-node"
+      ],
+      "pypi": [
+        "langfuse"
+      ]
+    },
+    {
+      "id": "linear",
+      "name": "Linear for Startups",
+      "access": "Affiliation required",
+      "check": "Nonpaying teams under 50",
+      "terms": "Use the official partner list to verify your investor or accelerator and ask for the workspace benefit.",
+      "official_url": "https://linear.app/startups",
+      "verify_billing": "Check workspace billing and whether the account is already paying.",
+      "npm": [
+        "@linear/sdk"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft for Startups",
+      "access": "Multiple routes",
+      "check": "Start with or without an investor code",
+      "terms": "Check Azure availability in your region and the application paths with and without an investor code.",
+      "official_url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
+      "verify_billing": "Confirm the Azure tenant and subscription. Identity packages can be used without a paid Azure workload.",
+      "npm": [
+        "@azure/ai-form-recognizer",
+        "@azure/cosmos",
+        "@azure/functions",
+        "@azure/identity",
+        "@azure/keyvault-secrets",
+        "@azure/openai",
+        "@azure/search-documents",
+        "@azure/service-bus",
+        "@azure/storage-blob"
+      ],
+      "pypi": [
+        "azure-ai-inference",
+        "azure-cosmos",
+        "azure-functions",
+        "azure-identity",
+        "azure-keyvault-secrets",
+        "azure-search-documents",
+        "azure-servicebus",
+        "azure-storage-blob"
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "Modal for Startups",
+      "access": "Multiple routes",
+      "check": "Seed to Series A or separate growth route",
+      "terms": "Check the VC partner and funding alternatives for running workloads on Modal. Ask about the applicable tier before claiming.",
+      "official_url": "https://modal.com/startups",
+      "verify_billing": "Confirm workspace billing, GPU usage and which products are included.",
+      "npm": [
+        "modal"
+      ],
+      "pypi": [
+        "modal"
+      ]
+    },
+    {
+      "id": "mongo",
+      "name": "MongoDB for Startups",
+      "access": "Direct application",
+      "check": "Check stage and prior awards",
+      "terms": "Review the Atlas database and Voyage AI benefits at your product stage.",
+      "official_url": "https://www.mongodb.com/solutions/startups",
+      "verify_billing": "Verify the database runs on Atlas. A self-hosted MongoDB or compatible database is a different expense.",
+      "npm": [
+        "@mongodb-js/zstd",
+        "mongodb",
+        "mongodb-client-encryption",
+        "mongoose"
+      ],
+      "pypi": [
+        "beanie",
+        "mongoengine",
+        "motor",
+        "pymongo"
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion for Startups",
+      "access": "Multiple routes",
+      "check": "New, nonpaying customers",
+      "terms": "Check team size, product type and partner status to compare workspace offers. Plan for seat costs after the promotion.",
+      "official_url": "https://www.notion.com/help/notion-for-startups",
+      "verify_billing": "An integration may connect to a customer workspace. Check who pays for the plan.",
+      "npm": [
+        "@notionhq/client"
+      ],
+      "pypi": [
+        "notion-client"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI for Startups",
+      "access": "Affiliation required",
+      "check": "Participating investor needed",
+      "terms": "Ask your VC about the current API program. Confirm what your company can access before budgeting for model usage.",
+      "official_url": "https://openai.com/business/why-openai/startups/",
+      "verify_billing": "Check which endpoint actually bills the API calls. Many other services accept OpenAI-compatible clients. Chat subscriptions are separate.",
+      "npm": [
+        "@ai-sdk/openai",
+        "@langchain/openai",
+        "@openai/agents",
+        "@openai/agents-openai",
+        "openai"
+      ],
+      "pypi": [
+        "langchain-openai",
+        "llama-index-llms-openai",
+        "openai",
+        "openai-agents"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter for Startups",
+      "access": "Affiliation required",
+      "check": "Approved referral and spending limit",
+      "terms": "Review the early-stage AI program. Compare the one-time model balance with the separate fee waiver and check prior spending.",
+      "official_url": "https://openrouter.ai/startups",
+      "verify_billing": "Verify the billed provider and model, any markup, and the eligible credit ceiling.",
+      "npm": [
+        "@openrouter/ai-sdk-provider",
+        "@openrouter/sdk"
+      ],
+      "pypi": [
+        "openrouter"
+      ]
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone Startup Program",
+      "access": "Direct application",
+      "check": "Fewer than 100 employees",
+      "terms": "Check usage credits and discounts for search and retrieval workloads. Compare the Standard plan with the cost of support.",
+      "official_url": "https://www.pinecone.io/startup-program/",
+      "verify_billing": "Identify the billed index, region and storage workload. Confirm which plan is covered.",
+      "npm": [
+        "@langchain/pinecone",
+        "@pinecone-database/pinecone"
+      ],
+      "pypi": [
+        "langchain-pinecone",
+        "pinecone"
+      ]
+    },
+    {
+      "id": "plivo",
+      "name": "Plivo Startup Credits",
+      "access": "Affiliation required",
+      "check": "Partner fund required on form",
+      "terms": "The form asks you to select your partner fund and describe how you’ll use voice or messaging services.",
+      "official_url": "https://www.plivo.com/startups/",
+      "verify_billing": "Check whether the partner fund appears in the application and what communication traffic is covered.",
+      "npm": [
+        "plivo"
+      ],
+      "pypi": [
+        "plivo"
+      ]
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog for Startups",
+      "access": "Direct application",
+      "check": "Under two years old",
+      "terms": "Approved teams can use up to $50,000 over 12 months. Check which products count before estimating savings.",
+      "official_url": "https://posthog.com/startups",
+      "verify_billing": "Identify the cloud workspace. Check which analytics and replay usage counts.",
+      "npm": [
+        "@posthog/react",
+        "posthog-js",
+        "posthog-node",
+        "posthog-react-native"
+      ],
+      "pypi": [
+        "posthog"
+      ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman for AI-native Startups",
+      "access": "Funding required",
+      "check": "Paid renewal unless cancelled",
+      "terms": "US and Canadian startups can check this API development offer. It switches to a paid Team plan unless cancelled.",
+      "official_url": "https://www.postman.com/postman-for-ai-native-startups/",
+      "verify_billing": "Check whether you use a paid team workspace. A local test runner may be free.",
+      "npm": [
+        "newman",
+        "postman-collection",
+        "postman-runtime"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "pulumi",
+      "name": "Pulumi for Startups",
+      "access": "Direct application",
+      "check": "Infrastructure as code",
+      "terms": "Deploy cloud resources using code. The program includes Pulumi credits and technical office hours for early teams.",
+      "official_url": "https://www.pulumi.com/pulumi-for-startups/",
+      "verify_billing": "Check whether the project uses Pulumi Cloud. The infrastructure it provisions is billed separately.",
+      "npm": [
+        "@pulumi/aws",
+        "@pulumi/azure-native",
+        "@pulumi/gcp",
+        "@pulumi/kubernetes",
+        "@pulumi/pulumi"
+      ],
+      "pypi": [
+        "pulumi",
+        "pulumi-aws",
+        "pulumi-azure-native",
+        "pulumi-gcp",
+        "pulumi-kubernetes"
+      ]
+    },
+    {
+      "id": "runpod",
+      "name": "Runpod Startup Program",
+      "access": "Multiple routes",
+      "check": "Starter, Venture and paid growth options",
+      "terms": "New startups can check Starter under $1 million raised. Venture requires a verified investor and less than $5 million raised.",
+      "official_url": "https://www.runpod.io/startup-program",
+      "verify_billing": "Check serverless and pod charges independently and confirm the eligible tier.",
+      "npm": [
+        "runpod-sdk"
+      ],
+      "pypi": [
+        "runpod"
+      ]
+    },
+    {
+      "id": "runware",
+      "name": "Runware Startup Program",
+      "access": "Direct application",
+      "check": "Live product required",
+      "terms": "Show a running product, a real user signal and an upcoming integration. Runware decides the starting amount.",
+      "official_url": "https://runware.ai/startup-program",
+      "verify_billing": "Review deployment, model selection and usage limits on the inference account.",
+      "npm": [],
+      "pypi": [
+        "runware"
+      ]
+    },
+    {
+      "id": "sanity",
+      "name": "Sanity Startup Program",
+      "access": "Affiliation required",
+      "check": "Fewer than 20 employees",
+      "terms": "Check funding under $5 million, paid status and the partner route for managing product content.",
+      "official_url": "https://www.sanity.io/startups",
+      "verify_billing": "Confirm the dataset, workspace and hosting plan. Check what the team already pays.",
+      "npm": [
+        "@sanity/client",
+        "@sanity/image-url",
+        "@sanity/vision",
+        "next-sanity",
+        "sanity"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "sarvam",
+      "name": "Sarvam Startup Program",
+      "access": "Direct application",
+      "check": "Product attribution expected",
+      "terms": "Estimate speech, translation or other API usage. Credits depend on the project. Review the branding requirement.",
+      "official_url": "https://www.sarvam.ai/startup-program",
+      "verify_billing": "Check supported models, product attribution and credit expiry.",
+      "npm": [
+        "sarvamai"
+      ],
+      "pypi": [
+        "sarvamai"
+      ]
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry for Startups",
+      "access": "Multiple routes",
+      "check": "New to paying for Sentry",
+      "terms": "Check the application for error monitoring. YC and a16z speedrun have separate offers that cannot be combined.",
+      "official_url": "https://sentry.io/for/startups/apply/",
+      "verify_billing": "Confirm the organization, current plan and whether errors, traces or replays drive cost.",
+      "npm": [
+        "@sentry/angular",
+        "@sentry/astro",
+        "@sentry/browser",
+        "@sentry/cli",
+        "@sentry/core",
+        "@sentry/nextjs",
+        "@sentry/node",
+        "@sentry/nuxt",
+        "@sentry/react",
+        "@sentry/react-native",
+        "@sentry/serverless",
+        "@sentry/sveltekit",
+        "@sentry/vite-plugin",
+        "@sentry/vue"
+      ],
+      "pypi": [
+        "sentry-sdk"
+      ]
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase through AWS Activate",
+      "access": "Affiliation required",
+      "check": "VC backing and AWS Activate",
+      "terms": "Check this database offer separately from your AWS balance. It requires venture funding, an active AWS account and the Activate route.",
+      "official_url": "https://supabase.com/go/aws-activate-offer",
+      "verify_billing": "Check hosted versus self-managed use. The program here depends on an eligible AWS Activate route.",
+      "npm": [
+        "@supabase/auth-js",
+        "@supabase/postgrest-js",
+        "@supabase/ssr",
+        "@supabase/storage-js",
+        "@supabase/supabase-js"
+      ],
+      "pypi": [
+        "supabase"
+      ]
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily for Startups",
+      "access": "Funding required",
+      "check": "Early-stage VC backing",
+      "terms": "Check the six-month web search offer for VC-backed startups. Estimate requests before converting credits to savings.",
+      "official_url": "https://www.tavily.com/startups",
+      "verify_billing": "Check which API key owner pays for search and extraction. Keep keys private.",
+      "npm": [
+        "@langchain/tavily",
+        "@tavily/ai-sdk",
+        "@tavily/core"
+      ],
+      "pypi": [
+        "langchain-tavily",
+        "tavily-python"
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI Startup Accelerator",
+      "access": "Direct application",
+      "check": "Selective funding tiers",
+      "terms": "Review the program’s funding bands and covered API services. Reserved GPU clusters are outside the credit offer.",
+      "official_url": "https://www.together.ai/startup-accelerator",
+      "verify_billing": "Confirm which API models are covered. Reserved clusters have separate terms.",
+      "npm": [
+        "@ai-sdk/togetherai",
+        "together-ai"
+      ],
+      "pypi": [
+        "langchain-together",
+        "together"
+      ]
+    },
+    {
+      "id": "unkey",
+      "name": "Unkey for Startups",
+      "access": "Affiliation required",
+      "check": "Backed by a listed partner",
+      "terms": "Check the monthly API security allowance. Startups above $5 million raised have a separate discount.",
+      "official_url": "https://www.unkey.com/startups",
+      "verify_billing": "Confirm production key volume and plan terms without sharing credentials.",
+      "npm": [
+        "@unkey/api",
+        "@unkey/ratelimit"
+      ],
+      "pypi": []
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel for Startups",
+      "access": "Affiliation required",
+      "check": "Contract and payment method",
+      "terms": "Check the new applicant terms. The offer can cover up to $30,000 under a contract. Payment and overage obligations apply.",
+      "official_url": "https://vercel.com/startups/credits",
+      "verify_billing": "Check the deployment team, usage and overages. The framework alone does not establish a Vercel bill.",
+      "npm": [
+        "@vercel/analytics",
+        "@vercel/blob",
+        "@vercel/functions",
+        "@vercel/sdk",
+        "@vercel/speed-insights",
+        "vercel"
+      ],
+      "pypi": [
+        "vercel"
+      ]
+    },
+    {
+      "id": "zilliz",
+      "name": "Zilliz for Startups",
+      "access": "Funding required",
+      "check": "Seed or later and a case study",
+      "terms": "Describe your AI search use case and check whether your company can participate in a case study. Credit tiers depend on stage.",
+      "official_url": "https://zilliz.com/zilliz-for-startups",
+      "verify_billing": "Check whether you pay for Zilliz Cloud or operate the Milvus database yourself.",
+      "npm": [
+        "@zilliz/milvus2-sdk-node"
+      ],
+      "pypi": [
+        "langchain-milvus",
+        "pymilvus"
+      ]
+    }
+  ],
+  "counts": {
+    "programs": 48,
+    "npm": 166,
+    "pypi": 84
+  }
+}

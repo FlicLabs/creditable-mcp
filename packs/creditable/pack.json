@@ -1,0 +1,24 @@
+{
+  "id": "creditable-founders",
+  "name": "Creditable founder applications",
+  "description": "Choose the short application for an idea, app, skill or deck, or prepare a longer personal application. Draft privately and review what you want to send on Creditable.",
+  "homepage": "https://github.com/FlicLabs/creditable-mcp/tree/main/packs/creditable",
+  "templates": [
+    {
+      "file": "short.md",
+      "name": "Creditable short application",
+      "version": 1,
+      "updated": "2026-12-13",
+      "formURL": "https://creditable.vc/apply",
+      "note": "First edition with optional links, support and collaboration."
+    },
+    {
+      "file": "detailed.md",
+      "name": "Creditable detailed application",
+      "version": 1,
+      "updated": "2026-12-13",
+      "formURL": "https://creditable.vc/",
+      "note": "First edition of the four-part application and optional support choices."
+    }
+  ]
+}

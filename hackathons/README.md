@@ -6,10 +6,19 @@ The tool keeps scores in memory. **Export JSON before closing or reloading.** Th
 
 ## Try a two-project panel
 
-1. Download [the practice roster](practice.json) and choose **Import JSON**. This is a fictional event with two project codes and no saved reviews.
+1. Choose **Try a practice panel**. You can also download [the practice roster](practice.json) and choose **Import JSON** in a blank copy. This is a fictional event with two project codes and no saved reviews.
 2. In **Score**, choose P01 and enter judge code J01. Rate impact 5, working demo 4, user learning 3, execution 2 and collaboration 1. Record an observation in your own words. The tool shows 70 out of 100.
 3. Save the score and export JSON. In a fresh copy, import the roster and then your score. P01 still needs two independent reviews. Importing the same file again leaves the count unchanged.
 4. Try a recusal under J02. It records a conflict without any score or explanation. Assign another judge. Start a new event in a clean window when you finish practicing.
+
+## Plan assignments before scoring
+
+1. Create an event. Enter the project count and choose **Generate codes** to assign P01 through P250 as needed. You can instead add individually chosen project codes. Keep the key to the codes private.
+2. Enter the number of available judges (3–100) and minutes per independent review (1–120). Judges get codes from J01 to J100. In **Excluded pairs**, enter a project and judge code on each line, such as `P01 J02`. Omit reasons. The planner stops if any project has fewer than three available judges.
+3. Choose **Plan assignments**. Projects with fewer available judges go first. The planner picks the three eligible judges with the lightest current workload and rotates the starting point for ties. Exclusions can cause uneven workloads. This is a suggested assignment for independently reviewed demos. It does not coordinate simultaneous live presentations or certify independence.
+4. Check every assignment. Download **Assignments CSV** for the chair, then **Export JSON** for the blank roster. Excluded pairs are not exported, but the schedule could indirectly reveal them. Give each judge only their own assignments, the empty roster and a clean tool. The scoring JSON preserves the roster and reviews, without assignments or exclusions. Check judge codes against the chair’s assignment sheet during reconciliation.
+
+For 12 projects, three reviews each and ten minutes per recorded demo, allow six hours of judge time. With four judges and no conflicts, each judge has nine reviews or 90 minutes. Add time for breaks and panel review. Export the schedule before scoring. The planner becomes unavailable once any review is recorded.
 
 ## Run a real panel
 

@@ -126,7 +126,7 @@ test("offline checksum verification and one-shot CLI work from another directory
   const bad=spawnSync(node,[entry,"read_creditable_program",'{"email":"nobody@example.invalid"}'],opts);
   assert.equal(bad.status,1);assert(!bad.stdout);assert(!bad.stderr.includes("@example.invalid"));
 });
-test("official SDK client reaches all four tools over stdio with networking blocked",{timeout:18000},async()=>{
+test("official SDK client reaches all five tools over stdio with networking blocked",{timeout:18000},async()=>{
   const client=new Client({name:"creditable-local-smoke",version:"1.0.0"});
   const transport=new StdioClientTransport({
     command:node,args:["--import",join(here,"network-block.mjs"),join(here,"server.mjs")],
@@ -146,6 +146,7 @@ test("official SDK client reaches all four tools over stdio with networking bloc
     for(const [name,input] of [
       ["find_pitch_routes",{query:"Seedcamp"}],["find_pitch_routes",{channel:"direct_message"}],["find_startup_credits",{query:"AWS"}],
       ["find_backer_mentions",{organization:"Antler",limit:2}],
+      ["find_co_investors",{backer:"Kima Ventures",repeatOnly:true}],
       ["read_creditable_program",{}],
     ]){
       const result=await client.callTool({name,arguments:input});
@@ -164,4 +165,61 @@ test("the runtime only imports local snapshots, standard modules, SDK and Zod",(
     const source=readFileSync(join(here,name),"utf8");
     assert.doesNotMatch(source,/\bfetch\s*\(|(?:https?|net|child_process|tls)["']|snapshot\.mjs|writeFile|process\.env/);
   }
+});
+
+const shared=input=>lookup("find_co_investors",input);
+test("shared funding rounds retain verified evidence, separate roles and pitch routes across all pages",()=>{
+  const response=shared({});
+  const pairs=all("find_co_investors");
+  assert.equal(pairs.length,594);assert.equal(response.distinctRounds,252);
+  assert.equal(new Set(pairs.map(t=>t.backer.id)).size,468);
+  assert.equal(new Set(pairs.map(t=>t.lead.id)).size,109);
+  assert.equal(new Set(pairs.map(t=>t.backer.id+"/"+t.lead.id)).size,pairs.length);
+  const leads=new Map(all("find_pitch_routes").map(f=>[f.id,f]));
+  let n=0;
+  for(const pair of pairs){
+    assert.notEqual(pair.backer.id,pair.lead.id);
+    assert.equal(pair.sharedRoundCount,pair.rounds.length);
+    assert.equal(pair.rounds.length,new Set(pair.rounds.map(t=>t.roundId)).size);
+    assert.deepEqual(leads.get(pair.lead.id).routes,pair.lead.routes);
+    for(const r of pair.rounds){
+      assert(["lead","co_lead"].includes(r.leadRole));
+      assert(r.roundId);assert(r.company);
+      for(const k of ["stageSource","original","leadSource","backerSource","detail"])assert.equal(new URL(r[k]).protocol,"https:");
+      n++;
+    }
+  }
+  assert.equal(n,623);assert.equal(response.matches,manifest.counts.coInvestorPairs);
+  assert.equal(n,manifest.counts.observations);
+  assert.doesNotMatch(JSON.stringify(pairs),/mailto:|\b[\w.+%-]+@[\w.-]+\.[a-z]{2,}\b/i);
+  assert(shared({offset:620}).results.length===0);
+});
+test("a repeat has to survive every filter independently of overall lead history",()=>{
+  const result=shared({backer:"Kima Ventures",repeatOnly:true});
+  assert.equal(result.matches,1);
+  assert.equal(result.results[0].lead.firm,"Seedcamp");
+  assert.equal(result.results[0].sharedRoundCount,7);
+  assert.equal(shared({backer:"kima-ventures",repeatOnly:true,company:"Plakar"}).matches,0);
+  assert.equal(shared({lead:"Seedcamp",backer:"Kima Ventures",company:"plákár"}).results[0].rounds[0].company,"Plakar");
+  const repeated=all("find_co_investors",{repeatOnly:true});
+  assert.equal(repeated.length,22);
+  for(const p of repeated)assert(p.rounds.length>=2);
+  const combo=all("find_co_investors",{historicalStage:"pre-seed",role:"co_lead",deckOnly:true});
+  assert(combo.length);
+  for(const t of combo){
+    assert(t.lead.deckFormats.length>0);
+    assert(t.rounds.every(r=>r.stage==="pre-seed"&&r.leadRole==="co_lead"));
+  }
+  const f=shared({company:"Fluencify",lead:"byFounders",backer:"Wave Ventures"}).results[0].rounds[0];
+  for(const key of ["leadSource","backerSource"])assert.equal(new URL(f[key]).hostname,"thenextweb.com");
+});
+test("the co-investor lookup accepts public terms and never accepts a deck, email or application fields",()=>{
+  for(const val of [{backer:"a@b.test"},{lead:"https://example.org"},{company:"CR-AABBCCDDEEFF"},
+    {role:"named_participant"},{company:"  "},{company:"?secret"},{stage:"pre-seed"},{offset:-1},{repeatOnly:"true"},
+    {limit:9},{confirmSubmission:true},{backer:{id:"a"}},{pdf:"file"},{receipt:"CR-AAABBBCCC111"}]){
+    assert.throws(()=>shared(val));
+  }
+  const result=JSON.parse(execFileSync(node,["--import",join(here,"network-block.mjs"),join(here,"search.mjs"),
+    "find_co_investors",'{"backer":"Kima Ventures","repeatOnly":true}'],{cwd:join(here,".."),encoding:"utf8"}));
+  assert.deepEqual(result,shared({backer:"Kima Ventures",repeatOnly:true}));
 });

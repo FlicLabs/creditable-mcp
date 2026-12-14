@@ -14,6 +14,7 @@ npm test
 node search.mjs find_pitch_routes '{"query":"Precursor Ventures"}'
 node search.mjs find_pitch_routes '{"channel":"pitch_email","guideOnly":true,"limit":3}'
 node search.mjs find_pitch_routes '{"historicalStage":"pre-seed","ledOnly":true,"guideOnly":true}'
+node search.mjs find_co_investors '{"backer":"Kima Ventures","repeatOnly":true}'
 node search.mjs find_startup_credits '{"query":"AWS"}'
 node search.mjs find_backer_mentions '{"organization":"Y Combinator","provider":"Plivo"}'
 node search.mjs read_creditable_program
@@ -35,11 +36,14 @@ node search.mjs read_creditable_program
 | 工具 | 用法 |
 | --- | --- |
 | `find_pitch_routes` | 输入机构英文名称，或用 `format` 筛选 `link`、`upload`、`email`、`video`、`form`、`optional`。用 `channel` 选择申请表 `application`、加速器项目 `accelerator_application`、邮件 `pitch_email` 或私信 `direct_message`。请查看各条记录的核对日期 `checked`，并到官网确认当前要求。 |
+| `find_co_investors` | 按已知投资方（`backer`）、领投方（`lead`）、公开披露的公司（`company`）或轮次（`historicalStage`）查询。可用 `repeatOnly` 筛选至少两轮共同投资，或用 `deckOnly` 筛选有材料说明的领投方。 |
 | `find_startup_credits` | 输入服务商或类别，查询公开项目的条件和官网。 |
 | `find_backer_mentions` | 指定 `organization`，可加 `provider`。保留服务商原文中的机构名称及批次，避免混淆同名机构。 |
 | `read_creditable_program` | 查看 Creditable 项目条款、组队方式和申请链接，无需输入参数。 |
 
-前三个工具默认每页返回 4 条，最多 8 条。使用返回的 `nextOffset` 作为下次查询的 `offset`。资料主要为英文，可直接让助手用中文解释并附上原始链接。
+前四个工具默认每页返回 4 条，最多 8 条。使用返回的 `nextOffset` 作为下次查询的 `offset`。资料主要为英文，可直接让助手用中文解释并附上原始链接。
+
+[共同投资查询](https://creditable.vc/first-check/co-investors)涵盖 252 轮融资、468 家出发机构和 109 家公开了投递方式的领投或联合领投机构。594 组关系有方向性，联合领投可能双向出现。合并数据时请按 `roundId` 去重。以 Kima Ventures 为例，开启 `repeatOnly` 后会查到 Seedcamp 及七次共同投资的资料。共同投资记录不代表可以获得引荐。
 
 例如，查询 Precursor Ventures 可以查到该机构支持的 PDF 链接类型。查询 Plivo 与 Y Combinator 会在同一条记录中显示两个不同的批次。历史领投记录不能推断当前投资偏好。服务商列出某家机构也不代表每家被投公司都能获得额度。
 

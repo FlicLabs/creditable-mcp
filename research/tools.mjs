@@ -40,6 +40,30 @@ const exactFirst=(query,key)=>((x,y)=>{
   if(!query)return 0;
   return Number(normalize(key(y))===normalize(query))-Number(normalize(key(x))===normalize(query));
 });
+const known=new Map(investors.map(f=>[f.id,f]));
+const comparisons=checked("coInvestors.json");
+function shared(a){
+  const groups=[];
+  for(const p of comparisons){
+    const {backer,leadId,rounds,compare}=p;
+    const lead=known.get(leadId);
+    if(!byName(a.backer,backer.id,backer.name)||!byName(a.lead,leadId,lead.firm))continue;
+    if(a.deckOnly&&!lead.deck)continue;
+    const matches=rounds.filter(r=>
+      (!a.historicalStage||a.historicalStage===r.stage)&&
+      (!a.role||a.role===r.leadRole)&&byName(a.company,r.company));
+    if(!matches.length||(a.repeatOnly&&matches.length<2))continue;
+    groups.push({backer,lead:{id:leadId,firm:lead.firm,routes:lead.routes,
+      ...(lead.deck?{deckFormats:lead.deck.formats}:{}),...(lead.guide?{guide:lead.guide.url}:{})},
+      sharedRoundCount:matches.length,rounds:matches,compare});
+  }
+  groups.sort((x,y)=>y.sharedRoundCount-x.sharedRoundCount||
+    y.rounds[0].announced.localeCompare(x.rounds[0].announced));
+  const count=new Set(groups.flatMap(p=>p.rounds.map(r=>r.roundId))).size;
+  return {reviewed:manifest.reviewed,roundsAsOf:manifest.roundsAsOf,
+    browse:"https://creditable.vc/first-check/co-investors",distinctRounds:count,
+    ...segment(groups,a),limits:routeScope+" Each row goes from a backer to another named lead or co-lead. Shared rounds do not establish personal introductions. Count distinct round IDs when combining results.",use:restrictions};
+}
 function pitch(a){
   const byChannel=a.channel?investors.map(f=>({...f,routes:f.routes.filter(r=>r.kind===a.channel)})):investors;
   const rows=byChannel.filter(f=>{
@@ -86,6 +110,16 @@ export const tools=[
       historicalStage:z.enum(["pre-seed","seed"]).optional().describe("Historical sample only."),
       ledOnly:z.boolean().optional().describe("Require a documented lead or co-lead role, within historicalStage when specified.")}),
     run:pitch},
+  {name:"find_co_investors",title:"Find leads with public pitch instructions on shared rounds",
+    description:"Start with a known backer, a lead or a company. Find a different investor named as lead or co-lead on the same funding round, with sources and pitch instructions. Results count separate directions and do not imply a referral.",
+    input:z.strictObject({...page,
+      backer:term.optional().describe("Public name or ID of an investor on the round. Any role."),
+      lead:term.optional().describe("Public name or ID of the lead with a pitch route."),
+      company:term.optional().describe("Name of the publicly announced company."),
+      historicalStage:z.enum(["pre-seed","seed"]).optional(),role:z.enum(["lead","co_lead"]).optional(),
+      repeatOnly:z.boolean().optional().describe("Require two or more rounds after the other filters."),
+      deckOnly:z.boolean().optional().describe("Require separate deck instructions for the lead.")}),
+    run:shared},
   {name:"find_startup_credits",title:"Compare public startup programs",
     description:"Find program terms and provider URLs by public provider name, category or access route. No account or applicant details.",
     input:z.strictObject({...page,query:term.optional(),access:z.enum(["Multiple routes","Direct application","Funding required","Affiliation required"]).optional()}),

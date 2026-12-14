@@ -2,6 +2,11 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Local research 1.2.0 · 2026-12-14
+
+- Added `find_co_investors` for 594 investor pairs across 252 public rounds. Filter by backer, lead, company, stage, role, repeat rounds and available deck instructions.
+- Added source, role, checksum and offline client tests. The remote MCP endpoints keep their existing tool sets.
+
 ## Hackathon scorecard 1.1 · 2026-12-14
 
 - Added a two-project rehearsal, numbered rosters, conflict-aware judge assignments, workload estimates and a separate assignment CSV.

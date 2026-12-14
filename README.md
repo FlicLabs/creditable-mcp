@@ -16,7 +16,7 @@ Run the [local research server](research/README.md) with Node.js, or use its com
 
 ## Draft your application offline
 
-Write in [a short Markdown template](packs/creditable/short.md) or [a more detailed template](packs/creditable/detailed.md). The [Applier pack](packs/creditable/README.md) also lets you track character limits and start from a blank copy. To use an existing project instead, [start from a public GitHub repository, README or SKILL.md](https://creditable.vc/apply#start-project). Review and submit on the site when ready.
+Write in [a short Markdown template](packs/creditable/short.md) or [a more detailed template](packs/creditable/detailed.md). The [Applier pack](packs/creditable/README.md) also lets you track character limits and start from a blank copy. To use an existing project instead, [start from a public GitHub repository, README or SKILL.md](https://creditable.vc/apply#start-project). Choose **Use GitHub or a file** on the short form to preview a completed short Markdown template or a single application JSON file on your device. Select the answers to include. Links and contact details start unchecked. Choose your interests and permission on the form. Review and submit once.
 
 ## Validate or submit a founder-approved application
 
@@ -44,6 +44,7 @@ Applying to Creditable is free and open to any stage, sector or geography. Selec
 - [Where to send a pitch deck](https://creditable.vc/where-to-send-a-pitch-deck) shows whether a firm asks for a deck, accepts a link, or has another route. The [source-linked data](https://creditable.vc/downloads/pitch-deck-routes.json) is public. Check the recipient's current requirements before sharing documents.
 - [Apply with a group](https://creditable.vc/refer) to ask for the same cohort. Each person submits a separate private application. A specific example of collaboration can help a reviewer understand how the team works. A referral is optional.
 - [See the program terms](https://creditable.vc/perks) or [check individual credit programs](https://creditable.vc/startup-credit-checker). Each provider makes its own eligibility decision.
+- [Run a hackathon judging panel offline](hackathons/README.md). The scorecard uses project and judge codes, tracks recusals and combines three independent scores per project. It makes no requests and sends no results.
 - [Browse build prompts](https://creditable.vc/hackathons) or [copy a listing, badge or QR code](https://creditable.vc/share) for your community. The [JSON kit](https://creditable.vc/downloads/share/listings.json) contains public links.
 
 ## Install as a Plugin or Agent Skill

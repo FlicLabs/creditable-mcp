@@ -2,6 +2,11 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Hackathon scorecard 1.0 · 2026-12-14
+
+- Added an offline judging tool, practice roster, scoring guide and checks for missing reviews, conflicts and duplicate scores.
+- Linked the website’s private preview for completed short Markdown drafts and application JSON. The draft does not give permission to send anything.
+
 ## Local research 1.1.0 · 2026-12-14
 
 - Filter by application, accelerator program, pitch email or direct message. Email results lead to the investor’s own instructions.

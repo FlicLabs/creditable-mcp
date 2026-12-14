@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; img-src data:">
+<title>Creditable · Private judging desk</title>
+<style>
+:root{color-scheme:light;--ink:#0d261d;--dark:#102e23;--paper:#f5f6ef;--green:#daff87;--line:#d7dfd4;--muted:#516258;--accent:#1f613f;--error:#96381b;--white:#fff;font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-width:280px}button,input,select,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{font-weight:600;font-size:.9rem;line-height:1.3;background:none;border:1px solid #b5c6b9;border-radius:9px;padding:10px 14px;min-height:40px}button:hover{background:#edf6e9}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #30975a;outline-offset:3px}input,select,textarea{width:100%;border-radius:9px;padding:10px 12px;background:#fff;border:1px solid #b9c9be;font-size:1rem;min-width:0}textarea{display:block;resize:vertical;min-height:81px}label,legend{font-size:.9rem;font-weight:650}label>*{margin-top:5px}input::placeholder,textarea::placeholder{font-weight:400;color:#647369}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.055em;line-height:1.02;font-weight:550}h1 i{font-family:Georgia,serif;font-weight:400;color:var(--green)}h2{font-size:1.55rem;letter-spacing:-.042em;font-weight:620}h3{font-size:1.06rem;letter-spacing:-.025em}small,.muted{color:var(--muted);font-size:.88rem;font-weight:420}strong{font-weight:670}.wrap{width:min(1250px,93%);margin:auto}header{color:white;background:var(--dark);padding:21px 0 42px}header p{color:#d7e3d6;max-width:690px;margin-top:14px}.flex,nav,.tools,.scoreline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.flex,.scoreline{justify-content:space-between}.word{font-size:1.5rem;letter-spacing:-.05em;font-weight:640}.lock,.tag,.mono{font:600 11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.lock{color:var(--green);display:flex;align-items:center;gap:8px}.lock:before{content:"";border-radius:100%;width:7px;height:7px;background:currentColor}.top{margin-bottom:36px;border-bottom:1px solid #385647;padding-bottom:13px}main{padding-bottom:45px}.menu{margin:24px 0 16px}nav{background:#e0e9df;border-radius:12px;padding:4px;gap:2px}nav button{border:0;white-space:nowrap}nav [aria-pressed=true]{background:white;box-shadow:0 2px 4px #153a2510}nav [aria-pressed=true]:hover{background:white}button.primary{background:var(--dark);color:white;border-color:var(--dark)}button.primary:hover{background:#224c39}.quiet{border:none;color:var(--accent);padding-inline:5px}.danger{color:var(--error)}[hidden]{display:none!important}.sheet{background:var(--white);border:1px solid var(--line);border-radius:19px;padding:clamp(17px,2.5vw,30px);min-width:0}.sheet+.sheet{margin-top:18px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,1fr);align-items:start;gap:20px}.stack{display:grid;gap:16px}.pair{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}.rosterForm{display:grid;gap:14px;align-items:end;grid-template-columns:minmax(100px,.8fr) minmax(140px,1.3fr) auto}.tag{color:var(--accent)}.summary{background:var(--green);border:0}.summary strong{font-weight:580;font-size:3.5rem;line-height:1.1;letter-spacing:-.06em}.summary p{margin-top:10px;max-width:450px}.summary small{color:var(--dark)}.section-head{margin-bottom:18px}.section-head p{margin-top:5px}.rubric{padding:15px 0 2px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:5px 15px;align-items:center}.rubric select{width:94px;font-size:1rem;font-weight:600}.rubric p{font-size:.9rem;color:var(--muted);max-width:475px}.rubric .factor{font-weight:500;color:var(--accent);white-space:nowrap}.switch{display:flex;gap:10px;align-items:flex-start;background:#f3f7f1;border-radius:11px;padding:12px}.switch input{display:inline-block;width:17px;height:17px;accent-color:var(--accent);margin:1px 0 0;flex-shrink:0}.switch small{display:block;margin-top:3px}.plain-list{padding-left:19px;display:grid;gap:10px;margin:13px 0}.plain-list li::marker{font-weight:600;color:var(--accent)}.scale{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;margin-bottom:0}.scale dt{font-family:ui-monospace,monospace;font-weight:bold}.scale dd{margin:0;color:var(--muted);font-size:.92rem}.card{padding:16px 0;border-top:1px solid var(--line)}.card:last-child{padding-bottom:0}.badge{font-size:.79rem;border-radius:6px;background:#eef2ec;padding:5px 9px;font-weight:630;display:inline-block}.ready{background:#dff8d8;color:#235136}.waiting{background:#fff0d3;color:#7c5219}.number{font-size:2rem;letter-spacing:-.05em;line-height:1.2}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:17px}.stats .sheet{margin:0;padding:18px}.stats small{display:block;margin-top:4px}.note{overflow-wrap:anywhere;white-space:pre-wrap;color:var(--muted);font-size:.94rem;margin:8px 0}.warning{color:var(--error)}.foot{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:20px;font-size:.86rem}.box{background:#edf4ed;padding:12px 16px;border-radius:9px;font-size:.93rem}details{padding:12px 0 0}summary{color:var(--accent);font-weight:580}.rule{border-top:1px solid var(--line);padding-top:13px}.revline{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.extra{margin-top:10px}.blank{padding:25px 0 6px}.message{padding:12px 18px;background:#dfefda;border-radius:11px;margin:0 0 18px;overflow-wrap:anywhere}.message:empty{display:none}.message.bad{color:#782e16;background:#ffeadb}.count{font-variant-numeric:tabular-nums}#decision{margin-top:15px}.ids{font-variant-numeric:tabular-nums;font-weight:660}.stash{margin-top:12px}meter{width:100%;height:13px;margin:11px 0 0;accent-color:var(--accent)}.mini{font-size:.82rem;min-height:32px;padding:7px 9px}
+@media(max-width:940px){.layout{grid-template-columns:1fr}.menu{align-items:flex-start}.wrap{width:min(94%,740px)}.tools{gap:7px}.summary strong{font-size:2.5rem}}
+@media(max-width:610px){.stats{grid-template-columns:1fr 1fr}.wrap{width:92%}header{padding-bottom:24px}.menu{margin-top:14px}.top{margin-bottom:24px}.word{font-size:1.3rem}nav{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}nav button{padding:8px 3px;font-size:.85rem}.pair,.rosterForm{grid-template-columns:1fr}.tools{width:100%}.tools button{padding:8px;font-size:.82rem}.rubric{gap:5px 9px}.rubric select{width:68px;padding:10px 5px}.foot{align-items:flex-start;flex-direction:column}.scoreline{gap:7px}.sheet{border-radius:14px}.revline{grid-template-columns:1fr}.lock{font-size:10px}.number{font-size:1.7rem}h2{font-size:1.37rem}}
+@media print{header,nav,.tools,.foot,#alert,button,aside,form{display:none!important}main.wrap{width:100%}.sheet{break-inside:avoid}.card{break-inside:avoid}body{font-size:11pt;background:white}.menu{height:0;margin:0}.sheet{padding:8pt}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="flex top"><div class="word">Creditable<span style="color:#dcff90">.</span></div><div class="lock">Offline · Private</div></div>
+<h1>Review the <i>work.</i></h1>
+<p>Use one file per event. Identify projects and judges by code. Export your work before closing this window. Nothing is uploaded or saved automatically.</p>
+</div></header>
+<main class="wrap">
+<div class="flex menu">
+<nav aria-label="Review steps"><button data-view="register" aria-pressed="true">1 · Roster</button><button data-view="judge" aria-pressed="false">2 · Score</button><button data-view="panel" aria-pressed="false">3 · Panel</button></nav>
+<div class="tools"><button id="import">Import JSON</button><input id="upload" type="file" accept=".json,application/json" hidden><button id="export" class="primary" disabled>Export JSON</button><button id="csv" disabled>Panel CSV</button></div>
+</div>
+<div id="alert" class="message" role="status" tabindex="-1"></div>
+<section id="register" class="layout">
+<div>
+<div class="sheet">
+<div class="section-head"><h2>Start an event</h2><p class="muted">Pick one track and a unique event code. Keep the code unchanged when combining judge files.</p></div>
+<form id="newEvent" class="stack" autocomplete="off">
+<div class="pair"><label>Event code<input id="eventId" placeholder="SF01" pattern="[A-Za-z][A-Za-z0-9\-]{1,19}" maxlength="20" required></label>
+<label>Track<select id="track" required><option value="">Choose a track</option><option value="task">Solve one task</option><option value="agent">Teach an agent</option><option value="peer">Build for a builder</option></select></label></div>
+<div><button class="primary" id="start">Create event</button></div>
+</form>
+<div id="eventState" hidden></div>
+</div>
+<div class="sheet" id="projects" hidden>
+<div class="section-head"><h2>Add projects</h2><p class="muted">Use a different code for each project. Keep names and contact details in the private application queue.</p></div>
+<form id="newProject" class="flex" autocomplete="off">
+<label style="flex:1;min-width:148px">Project code<input id="projectId" placeholder="P01" maxlength="16" pattern="[A-Za-z][A-Za-z0-9\-]{1,15}" required></label>
+<button class="primary" style="align-self:flex-end">Add project</button></form>
+<div id="rosterList" class="stash"></div>
+</div>
+</div>
+<aside>
+<div class="sheet summary"><span class="mono">Panel standard</span><p><strong>3</strong> independent scores per project</p><p>Record conflicts separately. Replace a conflicted judge with a new judge code. Keep the panel’s final decision and any investment review separate.</p></div>
+<div class="sheet"><h2>Run the panel</h2><ol class="plain-list">
+<li>Create the event and add every eligible entry. Export a clean roster before scoring.</li>
+<li>Give judges the blank roster and a unique judge code. Each judge scores independently and exports a separate JSON file.</li>
+<li>Import the clean roster, then each file here. Check ties, conflicts and missing scores before discussing results.</li></ol>
+<p class="muted">Keep codes private. Use a second window to check an export. Import never overwrites a different score.</p></div>
+</aside>
+</section>
+<section id="judge" hidden>
+<div id="judgeEmpty" class="sheet"><h2>Choose a project first</h2><p class="muted">Create a roster or import one from the organizer.</p></div>
+<div id="judgeLayout" class="layout" hidden>
+<div class="sheet">
+<div class="section-head"><span class="tag" data-event></span><h2>Independent review</h2></div>
+<form id="review" class="stack" autocomplete="off">
+<div class="pair"><label>Project<select id="project" required></select></label>
+<label>Judge code<input id="judgeId" required placeholder="J01" maxlength="16" pattern="[A-Za-z][A-Za-z0-9\-]{1,15}"></label></div>
+<label class="switch"><input type="checkbox" id="conflict"><span>I must recuse myself<small>Log the conflict without scores or a reason. Ask the organizer for a replacement.</small></span></label>
+<div id="criteria" class="stack"></div>
+<label id="evidenceLabel">Evidence behind your score<textarea id="evidence" maxlength="650" required minlength="10" placeholder="Describe one observed result and one remaining uncertainty. No names, contact details, URLs or private project data."></textarea></label>
+<div class="flex rule"><button class="primary" id="save">Save score</button><button type="button" class="quiet" id="cancel">Clear form</button></div>
+</form>
+</div>
+<aside>
+<div class="sheet summary"><div class="scoreline"><span class="mono">Weighted score</span><small id="progress">0 of 5</small></div><div><strong id="total" class="count">—</strong> / 100</div><meter id="bar" min="0" max="100" value="0"></meter><p id="math">Score each dimension from 0 to 5. Each score contributes its fraction of the weight.</p></div>
+<div class="sheet"><h2>Evidence scale</h2><dl class="scale"><dt>0</dt><dd>No evidence to assess</dd><dt>1</dt><dd>Claim only</dd><dt>2</dt><dd>Partial example</dd><dt>3</dt><dd>One convincing demonstration</dd><dt>4</dt><dd>Repeated result or clear comparison</dd><dt>5</dt><dd>Strong, repeatable evidence and limits</dd></dl></div>
+<div class="sheet"><h3>Same standard for solo builders</h3><p class="muted extra">A useful conversation, test or handoff can demonstrate collaboration. Introductions, referral count, team size and audience size earn no points.</p></div>
+</aside>
+</div>
+</section>
+<section id="panel" hidden>
+<div id="stats" class="stats"></div>
+<div class="sheet"><div class="section-head"><span class="tag" data-event></span><h2>Panel review</h2><p class="muted">Each project needs exactly three independent scores. The mean is shown to two decimals. A tie uses the exact sum. The panel verifies eligibility and decides awards.</p></div><div class="box" id="decision"></div><div id="panelList"></div></div>
+</section>
+<div class="foot"><span id="saveState" class="muted">Exported files contain private judging notes. Store them securely.</span><button class="danger mini" id="reset">Clear event</button></div>
+</main>
+<script>
+"use strict";
+const id=k=>document.getElementById(k),all=s=>[...document.querySelectorAll(s)];
+const tracks=new Map([...id("track").options].filter(o=>o.value).map(o=>[o.value,o.textContent]));
+const rubric=[
+ ["Impact",30,"Is the problem specific? What changed for a real person?"],
+ ["Working demo",25,"Can a user complete the task? Show a failure or a safe fallback."],
+ ["User learning",20,"What did the builder learn and then change after testing?"],
+ ["Execution",15,"What shipped during the event? Credit prior work. Check limits and reproducibility."],
+ ["Collaboration",10,"Look for evidence of a useful test, handoff or shared improvement. Solo work qualifies."]
+];
+const selectors=[],checkedKeys=(obj,keys)=>obj&&typeof obj==="object"&&!Array.isArray(obj)&&Object.keys(obj).length===keys.length&&keys.every(k=>Object.hasOwn(obj,k));
+const dom=(tag,txt="",cls="")=>{const el=document.createElement(tag);el.textContent=txt;el.className=cls;return el;};
+const act=(txt,fn)=>{const button=dom("button",txt,"mini");button.type="button";button.onclick=fn;return button;};
+const clean=val=>val.trim().toUpperCase();
+const blank=()=>({version:1,event:"",track:"",projects:[],reviews:[]});
+let file=blank(),dirty=false,editing="",inProgress=false,locked=false,revision=0;
+const valid=v=>typeof v==="string"&&/^[A-Z][A-Z0-9-]{1,15}$/.test(v);
+const key=r=>r.project+"|"+r.judge;
+const total=s=>s.reduce((n,v,i)=>n+v*(rubric[i][1]/5),0);
+const scores=p=>file.reviews.filter(r=>r.project===p&&!r.conflict);
+function tell(text,bad=false){
+ id("alert").textContent=text;id("alert").classList.toggle("bad",bad);
+ if(text){id("alert").focus({preventScroll:true});id("alert").scrollIntoView({block:"nearest"});}
+}
+function need(condition,reason){if(!condition)throw Error(reason);}
+function mark(){
+ dirty=true;revision++;id("saveState").textContent="Changed in memory. Export JSON before you close this window.";
+}
+function roster(candidate){
+ need(checkedKeys(candidate,["version","event","track","projects","reviews"])&&candidate.version===1,"Use a version 1 Creditable judging file.");
+ need(typeof candidate.event==="string"&&/^[A-Z][A-Z0-9-]{1,19}$/.test(candidate.event)&&tracks.has(candidate.track),"Check the event code and track.");
+ const ps=candidate.projects,rs=candidate.reviews;
+ need(Array.isArray(ps)&&ps.length<=250&&ps.every(valid)&&new Set(ps).size===ps.length,"Check the project list for an invalid code, duplicate or more than 250 entries.");
+ need(Array.isArray(rs)&&rs.length<=1500,"This file has an invalid review list.");
+ const seen=new Set(),counts=new Map(),safe=[];
+ for(const r of rs){
+  need(checkedKeys(r,["project","judge","conflict","values","note"])&&valid(r.project)&&ps.includes(r.project)&&valid(r.judge)&&typeof r.conflict==="boolean"&&Array.isArray(r.values)&&typeof r.note==="string","A review has an unknown project, format or judge code.");
+  need(!seen.has(key(r)),"A judge appears twice for one project. Nothing imported.");seen.add(key(r));
+  if(r.conflict){
+   need(!r.note&&r.values.length===0,"A recusal must have no score or note.");
+  }else{
+   need(r.values.length===5&&r.values.every(x=>Number.isInteger(x)&&x>=0&&x<=5),"All five ratings must be whole numbers from zero to five.");
+   need(r.note.trim().length>=10&&r.note.length<=650,"Add 10–650 characters of evidence.");
+   need(!/[\u0000-\u0009\u000b-\u001f\u007f]|@|https?:|www\.|(?:\d[\s().+\-]*){9,}|CR-[A-Fa-f0-9]{12}/i.test(r.note),"Remove contact details, receipt IDs, links or control characters from the evidence.");
+   counts.set(r.project,(counts.get(r.project)||0)+1);
+   need(counts.get(r.project)<=3,"Three scores already recorded for "+r.project+". Resolve the panel assignment before combining.");
+  }
+  safe.push({project:r.project,judge:r.judge,conflict:r.conflict,values:r.values,note:r.note.trim()});
+ }
+ return {version:1,event:candidate.event,track:candidate.track,projects:[...ps],reviews:safe};
+}
+function merge(a,b){
+ if(!a.event)return b;
+ need(a.event===b.event&&a.track===b.track,"Different event or track. Open a separate window.");
+ need(a.projects.length===b.projects.length&&a.projects.every(p=>b.projects.includes(p)),"Rosters differ. Check project codes against the organizer’s original roster.");
+ const map=new Map(a.reviews.map(r=>[key(r),r]));
+ for(const r of b.reviews){
+  need(!map.has(key(r))||JSON.stringify(map.get(key(r)))===JSON.stringify(r),"Different versions for "+r.project+" and "+r.judge+". Resolve with the judge before importing. No data changed.");
+  map.set(key(r),r);
+ }
+ return roster({...a,reviews:[...map.values()]});
+}
+for(const [i,[title,weight,hint]] of rubric.entries()){
+ const row=dom("div","","rubric"),copy=dom("div"),label=dom("label",title+" "),sel=dom("select");
+ label.append(dom("span",weight+"%","factor"));copy.append(label,dom("p",hint));
+ sel.required=true;sel.id="rating"+i;label.htmlFor=sel.id;
+ for(const value of ["",0,1,2,3,4,5])sel.add(new Option(value===""?"—":String(value),String(value)));
+ selectors.push(sel);row.append(copy,sel);id("criteria").append(row);
+}
+function calculate(){
+ const skip=id("conflict").checked;
+ for(const k of ["criteria","evidenceLabel"])id(k).hidden=skip;
+ for(const sel of [...selectors,id("evidence")])sel.disabled=skip;
+ const n=selectors.filter(s=>s.value!=="").length;
+ const score=skip||n!==5?null:total(selectors.map(s=>Number(s.value)));
+ id("total").textContent=score===null?"—":String(score);id("bar").value=score||0;
+ id("progress").textContent=skip?"Recusal":n+" of 5";id("save").textContent=skip?"Record recusal":editing?"Update score":"Save score";
+ id("math").textContent=skip?"This judge is excluded for this project. Assign a replacement.":"Rate all five dimensions. Multiply each rating by its weight, divide by five and add the results.";
+}
+function clearForm(){
+ editing="";inProgress=false;
+ id("review").reset();id("project").disabled=false;id("judgeId").disabled=false;calculate();
+}
+function leaveForm(){
+ if(!inProgress&&!editing)return true;
+ if(!confirm("Discard the unfinished score? Previously saved scores will stay in memory."))return false;
+ clearForm();return true;
+}
+function view(name){
+ if(locked)return;
+ if(name!=="judge"&&!leaveForm())return;
+ tell("");for(const b of all("[data-view]")){const active=name===b.dataset.view;b.setAttribute("aria-pressed",String(active));id(b.dataset.view).hidden=!active;}
+ if(name==="panel")panel();
+}
+for(const b of all("[data-view]"))b.onclick=()=>view(b.dataset.view);
+function render(){
+ const has=!!file.event;
+ id("newEvent").hidden=has;id("eventState").hidden=!has;id("projects").hidden=!has;
+ id("start").disabled=has;id("export").disabled=!has;id("csv").disabled=!file.projects.length;
+ id("judgeLayout").hidden=!file.projects.length;id("judgeEmpty").hidden=!!file.projects.length;
+ id("eventState").textContent=has?file.event+" · "+tracks.get(file.track):"";
+ for(const x of all("[data-event]"))x.textContent=id("eventState").textContent;
+ id("rosterList").replaceChildren();id("project").replaceChildren(new Option("Choose project",""));
+ for(const p of file.projects){
+  const card=dom("div","","flex card"),n=scores(p).length;
+  card.append(dom("b",p,"ids"),dom("span",n+" of 3 scores",n===3?"badge ready":"badge"));
+  if(!file.reviews.length)card.append(act("Remove",()=>{if(!confirm("Remove "+p+" from the blank roster?"))return;file.projects=file.projects.filter(v=>v!==p);mark();render();}));
+  id("rosterList").append(card);id("project").add(new Option(p,p));
+ }
+ id("newProject").hidden=!!file.reviews.length;panel();calculate();
+}
+function edit(r){
+ if(!leaveForm())return;
+ clearForm();view("judge");editing=key(r);inProgress=true;
+ id("project").value=r.project;id("judgeId").value=r.judge;
+ id("project").disabled=true;id("judgeId").disabled=true;
+ id("conflict").checked=r.conflict;
+ r.values.forEach((v,i)=>selectors[i].value=String(v));id("evidence").value=r.note;calculate();
+ tell("Editing "+r.project+" · "+r.judge+". Only correct a score with the judge’s approval.");
+}
+function panel(){
+ const groups=file.projects.map(project=>{
+  const reviews=file.reviews.filter(r=>r.project===project);
+  const marks=reviews.filter(r=>!r.conflict).map(r=>total(r.values));
+  return {project,reviews,n:marks.length,sum:marks.reduce((a,b)=>a+b,0),range:marks.length?Math.max(...marks)-Math.min(...marks):0};
+ });
+ const ready=groups.filter(g=>g.n===3),conflicts=file.reviews.filter(r=>r.conflict).length;
+ const gaps=groups.reduce((t,g)=>t+3-g.n,0),ties=ready.filter(g=>ready.some(o=>o.project!==g.project&&g.sum===o.sum));
+ const stats=id("stats");stats.replaceChildren();
+ for(const [n,text] of [[groups.length,"Projects"],[ready.length,"Complete"],[gaps,"Scores needed"],[conflicts,"Recusals"]]){
+  const card=dom("div","","sheet");card.append(dom("b",String(n),"number count"),dom("small",text));stats.append(card);
+ }
+ id("decision").textContent=!groups.length?"Add projects or import a roster.":gaps?"Scoring is incomplete. Fill every open seat with an independent review.":ties.length?"Tied scores. Compare evidence using the published tiebreak, then document a panel decision.":"Scoring is complete. Verify eligibility, resolve any concerns and document the decision outside this file.";
+ const list=id("panelList");list.replaceChildren();
+ for(const g of groups.sort((a,b)=>(gaps?0:b.sum-a.sum)||a.project.localeCompare(b.project))){
+  const line=dom("div","","flex"),card=dom("article","","card");
+  line.append(dom("h3",g.project,"ids"),dom("span",g.n+" of 3",g.n===3?"badge ready":"badge waiting"));
+  if(ties.includes(g))line.append(dom("span","Tie","badge waiting"));
+  if(g.range>=25)line.append(dom("span","Review spread","badge waiting"));
+  line.append(dom("b",g.n===3?(g.sum/3).toFixed(2)+" / 100":"Awaiting scores","count"));card.append(line);
+  if(g.n===3)card.append(dom("p",rubric.map(([name],i)=>name+" "+(g.reviews.filter(r=>!r.conflict).reduce((n,r)=>n+r.values[i],0)/3).toFixed(2)).join(" · "),"muted extra"));
+  if(g.reviews.length){
+   const d=dom("details");d.append(dom("summary","Review evidence and recusals"));
+   for(const r of g.reviews){
+    const wrapper=dom("div","","revline rule extra"),copy=dom("div");
+    copy.append(dom("b",r.judge+" · "+(r.conflict?"Recused":total(r.values)+" / 100")));
+    if(!r.conflict)copy.append(dom("p",r.note,"note"));
+    wrapper.append(copy,act("Correct",()=>edit(r)));d.append(wrapper);
+   }
+   card.append(d);
+  }
+  list.append(card);
+ }
+}
+id("newEvent").onsubmit=e=>{
+ e.preventDefault();if(file.event||locked)return;
+ try{file=roster({...blank(),event:clean(id("eventId").value),track:id("track").value});mark();render();tell("Event created. Add project codes, then export the clean roster.");id("projectId").focus();}
+ catch(err){tell(err.message,true);}
+};
+id("newProject").onsubmit=e=>{
+ e.preventDefault();if(!file.event||file.reviews.length||locked)return;
+ const p=clean(id("projectId").value);
+ try{
+  need(!file.projects.includes(p),"This project is already on the roster.");
+  file=roster({...file,projects:[...file.projects,p]});mark();render();tell("Added "+p+".");id("projectId").value="";id("projectId").focus();
+ }catch(err){tell(err.message,true);}
+};
+id("review").oninput=()=>{inProgress=true;calculate();};
+id("review").onchange=calculate;
+id("review").onsubmit=e=>{
+ e.preventDefault();if(locked)return;
+ try{
+  const conflict=id("conflict").checked,project=id("project").value,judge=clean(id("judgeId").value);
+  const r={project,judge,conflict,values:conflict?[]:selectors.map(s=>s.value===""?null:Number(s.value)),note:conflict?"":id("evidence").value.trim()};
+  const existing=file.reviews.find(row=>key(row)===key(r));
+  need(!existing||editing===key(r),"That judge has a saved review for this project. Use Correct in the panel if needed.");
+  need(!existing?.conflict||conflict,"Keep the recusal. Assign an independent judge with another code.");
+  const next=roster({...file,reviews:editing?file.reviews.map(v=>key(v)===editing?r:v):[...file.reviews,r]});
+  if(editing&&!confirm("Replace this saved review with the judge’s correction?"))return;
+  file=next;mark();clearForm();render();
+  tell((conflict?"Recusal recorded":"Review saved in memory")+" for "+project+" · "+judge+". Export JSON to keep it.");
+ }catch(err){tell(err.message,true);}
+};
+id("cancel").onclick=()=>{if(leaveForm()){clearForm();tell("");}};
+function saveBlob(text,name,type){
+ const url=URL.createObjectURL(new Blob([text],{type}));const a=dom("a");
+ a.download=name;a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+function canExport(){
+ if(!file.event||locked)return false;
+ if(inProgress||editing){tell("Save the current review or clear the form before exporting.",true);return false;}
+ return true;
+}
+id("export").onclick=()=>{
+ if(!canExport())return;
+ const judges=[...new Set(file.reviews.map(r=>r.judge))];
+ const suffix=judges.length===1?judges[0]:judges.length?"panel":"roster";
+ saveBlob(JSON.stringify(file,null,2)+"\n",file.event+"-"+suffix+".json","application/json");
+ dirty=false;id("saveState").textContent="Check your downloaded JSON file before closing. Reopen it in a fresh copy of this page to verify.";
+ tell("JSON download requested. Keep the file private.");
+};
+const cell=v=>{let s=String(v??"");if(/^[\s\u0000-\u001f]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+id("csv").onclick=()=>{
+ if(!canExport())return;
+ const lines=[["Event","Track","Project","Judge","Status",...rubric.map(r=>r[0]+" (0-5)"),"Weighted (0-100)","Reviews needed","Panel mean","Tie","Spread >=25"]];
+ const groups=file.projects.map(p=>{const rs=scores(p).map(r=>total(r.values));return {p,n:rs.length,mean:rs.length===3?rs.reduce((x,y)=>x+y,0)/3:null,wide:rs.length>1&&Math.max(...rs)-Math.min(...rs)>=25};});
+ for(const x of groups){
+  const list=file.reviews.filter(r=>r.project===x.p);if(!list.length)list.push(null);
+  for(const r of list){
+   const rated=r&&!r.conflict,tie=x.mean!==null&&groups.some(g=>g.p!==x.p&&g.mean===x.mean);
+   lines.push([file.event,tracks.get(file.track),x.p,r?.judge||"",r?r.conflict?"recused":"scored":"pending",...(rated?r.values:["","","","",""]),rated?total(r.values):"",3-x.n,x.mean?.toFixed(2)??"",tie?"yes":"",x.wide?"yes":""]);
+  }
+ }
+ saveBlob(lines.map(a=>a.map(cell).join(",")).join("\r\n")+"\r\n",file.event+"-scores.csv","text/csv;charset=utf-8");
+ tell("CSV download requested. Notes are excluded. Export JSON to preserve the complete record.");
+};
+id("import").onclick=()=>{if(!locked&&leaveForm())id("upload").click();};
+id("upload").onchange=async()=>{
+ const upload=id("upload").files[0];id("upload").value="";
+ if(!upload||locked)return;
+ const was=revision;locked=true;
+ try{
+  need(upload.size>0&&upload.size<=5000000,"Choose a JSON file smaller than 5 MB.");
+  const imported=roster(JSON.parse(await upload.text()));
+  need(was===revision&&!editing&&!inProgress,"Data changed. Please retry.");
+  const previous=file.reviews.length,had=!!file.event;
+  file=merge(file,imported);
+  const delta=file.reviews.length-previous;
+  if(had&&delta>0)mark();else if(!had){dirty=false;id("saveState").textContent="Imported a private JSON file. Export after making changes.";}
+  render();locked=false;view("panel");
+  tell((had?"Merged":"Imported")+" "+file.event+" · "+delta+" new reviews. Identical reviews count once.");
+ }catch(err){tell(err instanceof SyntaxError?"This file is not readable as JSON. No data changed.":err.message,true);}
+ finally{locked=false;}
+};
+id("reset").onclick=()=>{
+ if(locked||!confirm("Clear the roster, scores and drafts from this window? Export your JSON first."))return;
+ file=blank();dirty=false;revision++;id("newEvent").reset();id("newProject").reset();clearForm();render();view("register");
+ id("saveState").textContent="No event in this window.";tell("Cleared this window. Downloaded files stay on your device.");
+};
+window.addEventListener("beforeunload",e=>{if(dirty||inProgress){e.preventDefault();e.returnValue=true;}});
+render();
+</script></body></html>

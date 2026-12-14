@@ -1,22 +1,51 @@
 <!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 FlicLabs / Creditable
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; img-src data:">
-<title>Creditable · Private judging desk</title>
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Offline Hackathon Scorecard &amp; Judge Assignments | Creditable</title>
+<meta name="description" content="Plan assignments, collect three independent scores per project and review ties and conflicts. Free browser tool with local JSON and CSV exports.">
+<meta name="referrer" content="no-referrer">
 <style>
 :root{color-scheme:light;--ink:#0d261d;--dark:#102e23;--paper:#f5f6ef;--green:#daff87;--line:#d7dfd4;--muted:#516258;--accent:#1f613f;--error:#96381b;--white:#fff;font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
-*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-width:280px}button,input,select,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{font-weight:600;font-size:.9rem;line-height:1.3;background:none;border:1px solid #b5c6b9;border-radius:9px;padding:10px 14px;min-height:40px}button:hover{background:#edf6e9}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #30975a;outline-offset:3px}input,select,textarea{width:100%;border-radius:9px;padding:10px 12px;background:#fff;border:1px solid #b9c9be;font-size:1rem;min-width:0}textarea{display:block;resize:vertical;min-height:81px}label,legend{font-size:.9rem;font-weight:650}label>*{margin-top:5px}input::placeholder,textarea::placeholder{font-weight:400;color:#647369}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.055em;line-height:1.02;font-weight:550}h1 i{font-family:Georgia,serif;font-weight:400;color:var(--green)}h2{font-size:1.55rem;letter-spacing:-.042em;font-weight:620}h3{font-size:1.06rem;letter-spacing:-.025em}small,.muted{color:var(--muted);font-size:.88rem;font-weight:420}strong{font-weight:670}.wrap{width:min(1250px,93%);margin:auto}header{color:white;background:var(--dark);padding:21px 0 42px}header p{color:#d7e3d6;max-width:690px;margin-top:14px}.flex,nav,.tools,.scoreline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.flex,.scoreline{justify-content:space-between}.word{font-size:1.5rem;letter-spacing:-.05em;font-weight:640}.lock,.tag,.mono{font:600 11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.lock{color:var(--green);display:flex;align-items:center;gap:8px}.lock:before{content:"";border-radius:100%;width:7px;height:7px;background:currentColor}.top{margin-bottom:36px;border-bottom:1px solid #385647;padding-bottom:13px}main{padding-bottom:45px}.menu{margin:24px 0 16px}nav{background:#e0e9df;border-radius:12px;padding:4px;gap:2px}nav button{border:0;white-space:nowrap}nav [aria-pressed=true]{background:white;box-shadow:0 2px 4px #153a2510}nav [aria-pressed=true]:hover{background:white}button.primary{background:var(--dark);color:white;border-color:var(--dark)}button.primary:hover{background:#224c39}.quiet{border:none;color:var(--accent);padding-inline:5px}.danger{color:var(--error)}[hidden]{display:none!important}.sheet{background:var(--white);border:1px solid var(--line);border-radius:19px;padding:clamp(17px,2.5vw,30px);min-width:0}.sheet+.sheet{margin-top:18px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,1fr);align-items:start;gap:20px}.stack{display:grid;gap:16px}.pair{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}.rosterForm{display:grid;gap:14px;align-items:end;grid-template-columns:minmax(100px,.8fr) minmax(140px,1.3fr) auto}.tag{color:var(--accent)}.summary{background:var(--green);border:0}.summary strong{font-weight:580;font-size:3.5rem;line-height:1.1;letter-spacing:-.06em}.summary p{margin-top:10px;max-width:450px}.summary small{color:var(--dark)}.section-head{margin-bottom:18px}.section-head p{margin-top:5px}.rubric{padding:15px 0 2px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:5px 15px;align-items:center}.rubric select{width:94px;font-size:1rem;font-weight:600}.rubric p{font-size:.9rem;color:var(--muted);max-width:475px}.rubric .factor{font-weight:500;color:var(--accent);white-space:nowrap}.switch{display:flex;gap:10px;align-items:flex-start;background:#f3f7f1;border-radius:11px;padding:12px}.switch input{display:inline-block;width:17px;height:17px;accent-color:var(--accent);margin:1px 0 0;flex-shrink:0}.switch small{display:block;margin-top:3px}.plain-list{padding-left:19px;display:grid;gap:10px;margin:13px 0}.plain-list li::marker{font-weight:600;color:var(--accent)}.scale{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;margin-bottom:0}.scale dt{font-family:ui-monospace,monospace;font-weight:bold}.scale dd{margin:0;color:var(--muted);font-size:.92rem}.card{padding:16px 0;border-top:1px solid var(--line)}.card:last-child{padding-bottom:0}.badge{font-size:.79rem;border-radius:6px;background:#eef2ec;padding:5px 9px;font-weight:630;display:inline-block}.ready{background:#dff8d8;color:#235136}.waiting{background:#fff0d3;color:#7c5219}.number{font-size:2rem;letter-spacing:-.05em;line-height:1.2}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:17px}.stats .sheet{margin:0;padding:18px}.stats small{display:block;margin-top:4px}.note{overflow-wrap:anywhere;white-space:pre-wrap;color:var(--muted);font-size:.94rem;margin:8px 0}.warning{color:var(--error)}.foot{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:20px;font-size:.86rem}.box{background:#edf4ed;padding:12px 16px;border-radius:9px;font-size:.93rem}details{padding:12px 0 0}summary{color:var(--accent);font-weight:580}.rule{border-top:1px solid var(--line);padding-top:13px}.revline{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.extra{margin-top:10px}.blank{padding:25px 0 6px}.message{padding:12px 18px;background:#dfefda;border-radius:11px;margin:0 0 18px;overflow-wrap:anywhere}.message:empty{display:none}.message.bad{color:#782e16;background:#ffeadb}.count{font-variant-numeric:tabular-nums}#decision{margin-top:15px}.ids{font-variant-numeric:tabular-nums;font-weight:660}.stash{margin-top:12px}meter{width:100%;height:13px;margin:11px 0 0;accent-color:var(--accent)}.mini{font-size:.82rem;min-height:32px;padding:7px 9px}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-width:280px;overflow-wrap:anywhere}button,input,select,textarea{font:inherit;color:inherit}button,summary{cursor:pointer}button{font-weight:600;font-size:.9rem;line-height:1.3;background:none;border:1px solid #b5c6b9;border-radius:9px;padding:10px 14px;min-height:40px}button:hover{background:#edf6e9}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #30975a;outline-offset:3px}input,select,textarea{width:100%;border-radius:9px;padding:10px 12px;background:#fff;border:1px solid #b9c9be;font-size:1rem;min-width:0}textarea{display:block;resize:vertical;min-height:81px}label,legend{font-size:.9rem;font-weight:650}label>*{margin-top:5px}input::placeholder,textarea::placeholder{font-weight:400;color:#647369}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.055em;line-height:1.02;font-weight:550}h1 i{font-family:Georgia,serif;font-weight:400;color:var(--green)}h2{font-size:1.55rem;letter-spacing:-.042em;font-weight:620}h3{font-size:1.06rem;letter-spacing:-.025em}small,.muted{color:var(--muted);font-size:.88rem;font-weight:420}strong{font-weight:670}.wrap{width:min(1250px,93%);margin:auto}header{color:white;background:var(--dark);padding:21px 0 42px}header a{color:var(--green);text-underline-offset:3px}header p{color:#d7e3d6;max-width:690px;margin-top:14px}.flex,nav,.tools,.scoreline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.flex,.scoreline{justify-content:space-between}.word{font-size:1.5rem;letter-spacing:-.05em;font-weight:640}.lock,.tag,.mono{font:600 11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.lock{color:var(--green);display:flex;align-items:center;gap:8px}.lock:before{content:"";border-radius:100%;width:7px;height:7px;background:currentColor}.top{margin-bottom:36px;border-bottom:1px solid #385647;padding-bottom:13px}main{padding-bottom:45px}.menu{margin:24px 0 16px}nav{background:#e0e9df;border-radius:12px;padding:4px;gap:2px}nav button{border:0;white-space:nowrap}nav [aria-pressed=true]{background:white;box-shadow:0 2px 4px #153a2510}nav [aria-pressed=true]:hover{background:white}button.primary{background:var(--dark);color:white;border-color:var(--dark)}button.primary:hover{background:#224c39}.quiet{border:none;color:var(--accent);padding-inline:5px}.danger{color:var(--error)}[hidden]{display:none!important}.sheet{background:var(--white);border:1px solid var(--line);border-radius:19px;padding:clamp(17px,2.5vw,30px);min-width:0}.sheet+.sheet{margin-top:18px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,1fr);align-items:start;gap:20px}.stack{display:grid;gap:16px}.pair{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}.rosterForm{display:grid;gap:14px;align-items:end;grid-template-columns:minmax(100px,.8fr) minmax(140px,1.3fr) auto}.tag{color:var(--accent)}.summary{background:var(--green);border:0}.summary strong{font-weight:580;font-size:3.5rem;line-height:1.1;letter-spacing:-.06em}.summary p{margin-top:10px;max-width:450px}.summary small{color:var(--dark)}.section-head{margin-bottom:18px}.section-head p{margin-top:5px}.rubric{padding:15px 0 2px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:5px 15px;align-items:center}.rubric select{width:94px;font-size:1rem;font-weight:600}.rubric p{font-size:.9rem;color:var(--muted);max-width:475px}.rubric .factor{font-weight:500;color:var(--accent);white-space:nowrap}.switch{display:flex;gap:10px;align-items:flex-start;background:#f3f7f1;border-radius:11px;padding:12px}.switch input{display:inline-block;width:17px;height:17px;accent-color:var(--accent);margin:1px 0 0;flex-shrink:0}.switch small{display:block;margin-top:3px}.plain-list{padding-left:19px;display:grid;gap:10px;margin:13px 0}.plain-list li::marker{font-weight:600;color:var(--accent)}.scale{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;margin-bottom:0}.scale dt{font-family:ui-monospace,monospace;font-weight:bold}.scale dd{margin:0;color:var(--muted);font-size:.92rem}.card{padding:16px 0;border-top:1px solid var(--line)}.card:last-child{padding-bottom:0}.badge{font-size:.79rem;border-radius:6px;background:#eef2ec;padding:5px 9px;font-weight:630;display:inline-block}.ready{background:#dff8d8;color:#235136}.waiting{background:#fff0d3;color:#7c5219}.number{font-size:2rem;letter-spacing:-.05em;line-height:1.2}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:17px}.stats .sheet{margin:0;padding:18px}.stats small{display:block;margin-top:4px}.note{overflow-wrap:anywhere;white-space:pre-wrap;color:var(--muted);font-size:.94rem;margin:8px 0}.warning{color:var(--error)}.foot{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:20px;font-size:.86rem}.box{background:#edf4ed;padding:12px 16px;border-radius:9px;font-size:.93rem}details{padding:12px 0 0}summary{color:var(--accent);font-weight:580}.rule{border-top:1px solid var(--line);padding-top:13px}.revline{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.extra{margin-top:10px}.blank{padding:25px 0 6px}.message{padding:12px 18px;background:#dfefda;border-radius:11px;margin:0 0 18px;overflow-wrap:anywhere}.message:empty{display:none}.message.bad{color:#782e16;background:#ffeadb}.count{font-variant-numeric:tabular-nums}#decision{margin-top:15px}.ids{font-variant-numeric:tabular-nums;font-weight:660}.stash{margin-top:12px}meter{width:100%;height:13px;margin:11px 0 0;accent-color:var(--accent)}.mini{font-size:.82rem;min-height:32px;padding:7px 9px}
 @media(max-width:940px){.layout{grid-template-columns:1fr}.menu{align-items:flex-start}.wrap{width:min(94%,740px)}.tools{gap:7px}.summary strong{font-size:2.5rem}}
 @media(max-width:610px){.stats{grid-template-columns:1fr 1fr}.wrap{width:92%}header{padding-bottom:24px}.menu{margin-top:14px}.top{margin-bottom:24px}.word{font-size:1.3rem}nav{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}nav button{padding:8px 3px;font-size:.85rem}.pair,.rosterForm{grid-template-columns:1fr}.tools{width:100%}.tools button{padding:8px;font-size:.82rem}.rubric{gap:5px 9px}.rubric select{width:68px;padding:10px 5px}.foot{align-items:flex-start;flex-direction:column}.scoreline{gap:7px}.sheet{border-radius:14px}.revline{grid-template-columns:1fr}.lock{font-size:10px}.number{font-size:1.7rem}h2{font-size:1.37rem}}
 @media print{header,nav,.tools,.foot,#alert,button,aside,form{display:none!important}main.wrap{width:100%}.sheet{break-inside:avoid}.card{break-inside:avoid}body{font-size:11pt;background:white}.menu{height:0;margin:0}.sheet{padding:8pt}}
 </style></head>
-<body>
+<body spellcheck="false">
 <header><div class="wrap">
-<div class="flex top"><div class="word">Creditable<span style="color:#dcff90">.</span></div><div class="lock">Offline · Private</div></div>
-<h1>Review the <i>work.</i></h1>
-<p>Use one file per event. Identify projects and judges by code. Export your work before closing this window. Nothing is uploaded or saved automatically.</p>
+<div class="flex top"><div class="word">Creditable<span style="color:#dcff90">.</span></div><div class="lock">Local · Private</div></div>
+<h1>Hackathon <i>scorecard.</i></h1>
+<p>Plan assignments and score projects by code. Use a separate file per track. Export your work before closing this window. Nothing is uploaded or saved automatically.</p>
+<p><a href="https://creditable.vc/hackathons/organizers" target="_blank" rel="noreferrer noopener">Scoring guide &amp; printable rubric ↗</a></p>
 </div></header>
 <main class="wrap">
+<noscript><p class="box extra">Enable JavaScript to create a local roster and score projects. Nothing is submitted to a server.</p><style>nav,.tools,form{display:none!important}</style></noscript>
 <div class="flex menu">
 <nav aria-label="Review steps"><button data-view="register" aria-pressed="true">1 · Roster</button><button data-view="judge" aria-pressed="false">2 · Score</button><button data-view="panel" aria-pressed="false">3 · Panel</button></nav>
 <div class="tools"><button id="import">Import JSON</button><input id="upload" type="file" accept=".json,application/json" hidden><button id="export" class="primary" disabled>Export JSON</button><button id="csv" disabled>Panel CSV</button></div>
@@ -29,16 +58,34 @@
 <form id="newEvent" class="stack" autocomplete="off">
 <div class="pair"><label>Event code<input id="eventId" placeholder="SF01" pattern="[A-Za-z][A-Za-z0-9\-]{1,19}" maxlength="20" required></label>
 <label>Track<select id="track" required><option value="">Choose a track</option><option value="task">Solve one task</option><option value="agent">Teach an agent</option><option value="peer">Build for a builder</option></select></label></div>
-<div><button class="primary" id="start">Create event</button></div>
+<div><button class="primary" id="start">Create event</button> <button id="practice" type="button">Try a practice panel</button></div>
 </form>
 <div id="eventState" hidden></div>
 </div>
 <div class="sheet" id="projects" hidden>
 <div class="section-head"><h2>Add projects</h2><p class="muted">Use a different code for each project. Keep names and contact details in the private application queue.</p></div>
-<form id="newProject" class="flex" autocomplete="off">
+<form class="flex" id="numbered" autocomplete="off"><label style="flex:1;min-width:130px">Number of projects<input type="number" id="size" min="1" max="250" value="12" required></label>
+<button style="align-self:flex-end">Generate codes</button></form>
+<form id="newProject" class="flex extra" autocomplete="off">
 <label style="flex:1;min-width:148px">Project code<input id="projectId" placeholder="P01" maxlength="16" pattern="[A-Za-z][A-Za-z0-9\-]{1,15}" required></label>
 <button class="primary" style="align-self:flex-end">Add project</button></form>
-<div id="rosterList" class="stash"></div>
+<details id="rosterFold" open><summary id="rosterSummary">Project codes</summary><div id="rosterList" class="stash"></div></details>
+</div>
+<div class="sheet" id="assignments" hidden>
+<div class="section-head"><h2>Plan independent reviews</h2><p class="muted">Each project gets three different judges. Use J01, J02 and so on. Keep the link between codes and people offline.</p></div>
+<form id="planner" class="stack" autocomplete="off">
+<div class="pair"><label>Judges<input id="judges" type="number" min="3" max="100" required value="3"></label>
+<label>Minutes per review<input id="minutes" type="number" min="1" max="120" required value="10"></label></div>
+<label>Excluded pairs (optional)<textarea id="excluded" placeholder="P01 J03" maxlength="12000" spellcheck="false" aria-describedby="excludeHint"></textarea></label>
+<small id="excludeHint">One project and judge code per line. Skip names and reasons. Add a fourth judge if you need a replacement.</small>
+<div><button class="primary">Plan assignments</button></div>
+</form>
+<div id="assignmentResult" hidden>
+<p class="box extra" id="planSummary" role="status"></p>
+<div class="stash" id="workload"></div>
+<button id="assignmentCsv" class="extra">Assignments CSV</button>
+<p class="muted extra">For recorded demos that judges can review in parallel. Add time for setup, breaks and discussion. Check conflicts before sharing. Tell each judge only their own codes. The CSV omits excluded pairs, but assignments can reveal conflicts. Neither assignments nor exclusions are saved in scoring JSON.</p>
+</div>
 </div>
 </div>
 <aside>
@@ -93,6 +140,7 @@ const dom=(tag,txt="",cls="")=>{const el=document.createElement(tag);el.textCont
 const act=(txt,fn)=>{const button=dom("button",txt,"mini");button.type="button";button.onclick=fn;return button;};
 const clean=val=>val.trim().toUpperCase();
 const blank=()=>({version:1,event:"",track:"",projects:[],reviews:[]});
+let unsavedPlan=false;
 let file=blank(),dirty=false,editing="",inProgress=false,locked=false,revision=0;
 const valid=v=>typeof v==="string"&&/^[A-Z][A-Z0-9-]{1,15}$/.test(v);
 const key=r=>r.project+"|"+r.judge;
@@ -140,6 +188,47 @@ function merge(a,b){
  }
  return roster({...a,reviews:[...map.values()]});
 }
+// Plans contain only codes and slot numbers. Eligibility and independence are checked by the organizer.
+const judgeCode=index=>"J"+String(index+1).padStart(2,"0");
+function numbered(count){
+ need(Number.isInteger(count)&&count>=1&&count<=250,"Use 1 to 250 projects.");
+ return Array.from({length:count},(_,i)=>"P"+String(i+1).padStart(2,"0"));
+}
+function allocate(projects,judges,minutes,excluded=""){
+ need(Array.isArray(projects)&&projects.length>0&&projects.length<=250&&projects.every(valid)&&new Set(projects).size===projects.length,"Check the project list first.");
+ need(Number.isInteger(judges)&&judges>=3&&judges<=100,"Enter 3 to 100 judges.");
+ need(Number.isInteger(minutes)&&minutes>=1&&minutes<=120,"Enter 1 to 120 minutes per review.");
+ need(typeof excluded==="string"&&excluded.length<=12000,"Use up to 12,000 characters of project and judge codes.");
+ const people=Array.from({length:judges},(_,i)=>judgeCode(i));
+ const unavailable=new Map(projects.map(p=>[p,new Set()]));
+ for(const row of excluded.split(/\r?\n/)){
+  if(!row.trim())continue;
+  const [p,j,...other]=clean(row).split(/[\s,]+/);
+  need(unavailable.has(p)&&people.includes(j)&&!other.length,"Check each excluded pair. Use one project and judge code per line, such as P01 J03.");
+  unavailable.get(p).add(j);
+ }
+ const available=projects.map(project=>people.filter(j=>!unavailable.get(project).has(j)));
+ const impossible=available.findIndex(row=>row.length<3);
+ need(impossible<0,"Fewer than three eligible judges for "+projects[impossible]+". Add a replacement or check the codes.");
+ // Spread the three seats in each project across the lightest available judges,
+ // placing the most restricted projects first. The order breaks equal-load ties.
+ const assignments=people.map(judge=>({judge,projects:[]}));
+ const order=projects.map((_,i)=>i).sort((a,b)=>available[a].length-available[b].length||a-b);
+ let cursor=0;
+ for(const i of order){
+  const choices=assignments.map((item,k)=>({item,offset:(k-cursor+judges)%judges}))
+   .filter(({item})=>!unavailable.get(projects[i]).has(item.judge))
+   .sort((a,b)=>a.item.projects.length-b.item.projects.length||a.offset-b.offset);
+  for(const {item} of choices.slice(0,3))item.projects.push(projects[i]);
+  cursor=(cursor+1)%judges;
+ }
+ const loads=assignments.map(a=>a.projects.length),max=Math.max(...loads),min=Math.min(...loads);
+ return {assignments,max,min,reviews:3*projects.length,totalMinutes:3*projects.length*minutes,parallelMinutes:max*minutes};
+}
+function duration(minutes){
+ const h=Math.floor(minutes/60),r=minutes%60;
+ return h?(h+"h"+(r?" "+r+"m":"")):r+"m";
+}
 for(const [i,[title,weight,hint]] of rubric.entries()){
  const row=dom("div","","rubric"),copy=dom("div"),label=dom("label",title+" "),sel=dom("select");
  label.append(dom("span",weight+"%","factor"));copy.append(label,dom("p",hint));
@@ -168,6 +257,10 @@ function leaveForm(){
 }
 function view(name){
  if(locked)return;
+ if(name==="judge"&&!file.reviews.length&&unsavedPlan){
+  if(!confirm("The first saved score clears your assignment plan. Choose Cancel to export the assignments first, or OK to continue."))return;
+  unsavedPlan=false;
+ }
  if(name!=="judge"&&!leaveForm())return;
  tell("");for(const b of all("[data-view]")){const active=name===b.dataset.view;b.setAttribute("aria-pressed",String(active));id(b.dataset.view).hidden=!active;}
  if(name==="panel")panel();
@@ -184,13 +277,18 @@ function render(){
  for(const p of file.projects){
   const card=dom("div","","flex card"),n=scores(p).length;
   card.append(dom("b",p,"ids"),dom("span",n+" of 3 scores",n===3?"badge ready":"badge"));
-  if(!file.reviews.length)card.append(act("Remove",()=>{if(!confirm("Remove "+p+" from the blank roster?"))return;file.projects=file.projects.filter(v=>v!==p);mark();render();}));
+  if(!file.reviews.length)card.append(act("Remove",()=>{if(locked||!confirm("Remove "+p+" from the blank roster?"))return;file.projects=file.projects.filter(v=>v!==p);mark();render();}));
   id("rosterList").append(card);id("project").add(new Option(p,p));
  }
+ id("numbered").hidden=!!file.projects.length;
+ id("rosterFold").hidden=!file.projects.length;id("rosterFold").open=file.projects.length<=10;
+ id("rosterSummary").textContent=file.projects.length+" project code"+(file.projects.length===1?"":"s");
+ id("assignments").hidden=!file.projects.length||!!file.reviews.length;
+ resetAssignments(!has||!!file.reviews.length);
  id("newProject").hidden=!!file.reviews.length;panel();calculate();
 }
 function edit(r){
- if(!leaveForm())return;
+ if(locked||!leaveForm())return;
  clearForm();view("judge");editing=key(r);inProgress=true;
  id("project").value=r.project;id("judgeId").value=r.judge;
  id("project").disabled=true;id("judgeId").disabled=true;
@@ -280,6 +378,54 @@ id("export").onclick=()=>{
  tell("JSON download requested. Keep the file private.");
 };
 const cell=v=>{let s=String(v??"");if(/^[\s\u0000-\u001f]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+function resetAssignments(clear=false){
+ if(clear){id("planner").reset();unsavedPlan=false;}
+ id("assignmentResult").hidden=true;
+ id("workload").replaceChildren();
+ id("planSummary").textContent="";
+ id("assignmentCsv").onclick=null;
+}
+id("planner").oninput=()=>{unsavedPlan=true;resetAssignments();tell("");};
+id("planner").onsubmit=e=>{
+ e.preventDefault();resetAssignments();
+ if(locked||!file.projects.length||file.reviews.length)return;
+ try{
+  const minutes=id("minutes").valueAsNumber;
+  const proposal=allocate(file.projects,id("judges").valueAsNumber,minutes,id("excluded").value);
+  const rows=[["Event","Track","Judge","Review order","Project","Minutes per review"]];
+  for(const {judge,projects} of proposal.assignments){
+   const card=dom("div","","card");
+   card.append(dom("b",judge+" · "+projects.length+" reviews · "+duration(projects.length*minutes),"ids"),
+    dom("p",projects.join(" · ")||"Available as a replacement","muted extra"));
+   id("workload").append(card);
+   projects.forEach((project,i)=>rows.push([file.event,tracks.get(file.track),judge,i+1,project,minutes]));
+  }
+  id("planSummary").textContent=proposal.reviews+" reviews · "+duration(proposal.totalMinutes)+" of judge time · "+duration(proposal.parallelMinutes)+" for the busiest judge";
+  id("assignmentCsv").onclick=()=>{
+   if(locked||file.reviews.length||id("assignmentResult").hidden)return;
+   saveBlob(rows.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n",file.event+"-assignments.csv","text/csv;charset=utf-8");
+   unsavedPlan=false;tell("Assignment download requested. Export the blank roster separately before scoring.");
+  };
+  unsavedPlan=true;id("assignmentResult").hidden=false;tell("");
+  id("planSummary").scrollIntoView({block:"nearest"});
+ }catch(err){tell(err.message,true);}
+};
+id("numbered").onsubmit=e=>{
+ e.preventDefault();if(!file.event||file.projects.length||file.reviews.length||locked)return;
+ try{
+  file=roster({...file,projects:numbered(id("size").valueAsNumber)});mark();render();
+  tell("Created "+file.projects.length+" project codes. Make assignments and export the blank roster before scoring.");
+ }catch(err){tell(err.message,true);}
+};
+id("practice").onclick=()=>{
+ if(locked||file.event||inProgress||id("eventId").value||id("track").value){
+  tell("Start the practice panel in a fresh window.",true);return;
+ }
+ file=roster({...blank(),event:"PRACTICE",track:"agent",projects:numbered(2)});
+ mark();render();view("judge");
+ id("project").value="P01";id("judgeId").value="J01";inProgress=false;
+ tell("Practice only. Rate 5, 4, 3, 2 and 1 to get 70 points. Add a fictional observation, save and export JSON. Clear the event before real judging.");
+};
 id("csv").onclick=()=>{
  if(!canExport())return;
  const lines=[["Event","Track","Project","Judge","Status",...rubric.map(r=>r[0]+" (0-5)"),"Weighted (0-100)","Reviews needed","Panel mean","Tie","Spread >=25"]];
@@ -294,10 +440,14 @@ id("csv").onclick=()=>{
  saveBlob(lines.map(a=>a.map(cell).join(",")).join("\r\n")+"\r\n",file.event+"-scores.csv","text/csv;charset=utf-8");
  tell("CSV download requested. Notes are excluded. Export JSON to preserve the complete record.");
 };
-id("import").onclick=()=>{if(!locked&&leaveForm())id("upload").click();};
+id("import").onclick=()=>{
+ if(locked||!leaveForm())return;
+ if(unsavedPlan&&!confirm("Importing scores may remove an unsaved plan. Continue?"))return;
+ id("upload").click();
+};
 id("upload").onchange=async()=>{
  const upload=id("upload").files[0];id("upload").value="";
- if(!upload||locked)return;
+ if(!upload||locked||!leaveForm())return;
  const was=revision;locked=true;
  try{
   need(upload.size>0&&upload.size<=5000000,"Choose a JSON file smaller than 5 MB.");
@@ -314,9 +464,9 @@ id("upload").onchange=async()=>{
 };
 id("reset").onclick=()=>{
  if(locked||!confirm("Clear the roster, scores and drafts from this window? Export your JSON first."))return;
- file=blank();dirty=false;revision++;id("newEvent").reset();id("newProject").reset();clearForm();render();view("register");
+ file=blank();dirty=false;revision++;id("newEvent").reset();id("newProject").reset();id("numbered").reset();clearForm();render();view("register");
  id("saveState").textContent="No event in this window.";tell("Cleared this window. Downloaded files stay on your device.");
 };
-window.addEventListener("beforeunload",e=>{if(dirty||inProgress){e.preventDefault();e.returnValue=true;}});
+window.addEventListener("beforeunload",e=>{if(dirty||inProgress||unsavedPlan){e.preventDefault();e.returnValue=true;}});
 render();
 </script></body></html>

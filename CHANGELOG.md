@@ -2,6 +2,11 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Hackathon scorecard 1.1 · 2026-12-14
+
+- Added a two-project rehearsal, numbered rosters, conflict-aware judge assignments, workload estimates and a separate assignment CSV.
+- Preserved the version 1 score file and kept exclusions and assignment plans out of it. The organizer checks conflicts and verifies the completed schedule.
+
 ## Hackathon scorecard 1.0 · 2026-12-14
 
 - Added an offline judging tool, practice roster, scoring guide and checks for missing reviews, conflicts and duplicate scores.

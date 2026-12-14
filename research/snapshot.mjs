@@ -48,7 +48,30 @@ function verifyShape(data){
   }
   const ids=new Set(backers.programs.map(t=>t.id));
   for(const org of backers.organizations)for(const q of org.options)assert(ids.has(q.id));
+  const firmIndex=new Map(investors.map(f=>[f.id,f]));
+  const seenPairs=new Set(),backerSet=new Set(),leadSet=new Set(),distinct=new Set();
+  let observations=0,repeatedPairs=0;
+  for(const pair of data.coInvestors){
+    const {backer,leadId,rounds}=pair,lead=firmIndex.get(leadId);
+    assert(lead?.routes?.length&&backer.id!==leadId&&rounds.length>0);
+    assert(/^[a-z0-9._-]+$/i.test(backer.id)&&backer.name);
+    assert(!seenPairs.has(backer.id+"/"+leadId));
+    seenPairs.add(backer.id+"/"+leadId);leadSet.add(leadId);backerSet.add(backer.id);
+    assert.equal(rounds.length,new Set(rounds.map(r=>r.roundId)).size);
+    if(rounds.length>1)repeatedPairs++;
+    for(const r of rounds){
+      assert(r.company&&r.roundId&&["lead","co_lead"].includes(r.leadRole));
+      assert(["lead","co_lead","named_participant"].includes(r.backerRole));
+      assert(["seed","pre-seed"].includes(r.stage));
+      assert(/^\d{4}-\d{2}-\d{2}$/.test(r.announced));
+      for(const key of ["backerSource","leadSource","stageSource","original","detail"])assert(r[key]?.startsWith("https://"));
+      observations++;distinct.add(r.roundId);
+    }
+  }
+  assert(seenPairs.size>0);
   return {
+    coInvestorPairs:seenPairs.size,startingInvestors:backerSet.size,leadsWithPitchRoutes:leadSet.size,
+    sharedRounds:distinct.size,observations,repeatedPairs,
     investors:investors.length,routes:investors.reduce((n,r)=>n+r.routes.length,0),
     deckInstructions:investors.filter(i=>i.deck).length,guides:investors.filter(i=>i.guide).length,
     programs:programs.length,organizations:backers.organizations.length,providerPrograms:backers.programs.length,
@@ -60,7 +83,7 @@ async function refresh(){
   assert(intake.founder_permission_required&&intake.materials_optional&&intake.application_fee_usd===0);
   assert(offer.proposed_equity_percent===7&&offer.funded_ai_plan_usd_per_month===200);
   const sources={
-    program:origin+"/creditable.json",routes:origin+"/mcp/discovery",atlas:r.investor_data_json,guides:r.investor_guides_json,
+    program:origin+"/creditable.json",routes:origin+"/mcp/discovery",atlas:r.investor_data_json,coInvestors:r.co_investors_json,guides:r.investor_guides_json,
     decks:r.pitch_deck_routes_json,programs:r.startup_credit_programs_json,backers:r.startup_credits_by_investor_json
   };
   const atlas=await request(sources.atlas);
@@ -141,12 +164,25 @@ async function refresh(){
     groups:"Each founder applies separately. A concrete example of collaboration can help a reviewer understand how the team works. Solo applications are welcome.",
     prize:r.hackathon_prize,registrationOpen:r.hackathon_registration_open,
   };
-  const data={investors,programs:credits.programs,backers,program};
+  const shared=await request(sources.coInvestors);
+  assert.equal(shared.snapshot,atlas.snapshot);assert.equal(shared.edition,atlas.edition);
+  const investorIndex=new Map(investors.map(f=>[f.id,f]));
+  const coInvestors=shared.pairs.map(({backer,lead,rounds,compare,sharedRoundCount})=>{
+    const firm=investorIndex.get(lead.id);
+    assert(firm&&firm.firm===lead.name);
+    assert.equal(rounds.length,sharedRoundCount);
+    // Reuse the independently checked route once. A landing page can link out to a vendor's form.
+    for(const r of lead.routes)assert(firm.routes.some(t=>t.kind===r.kind&&t.source===r.source&&t.checked===r.checked));
+    return {backer,leadId:lead.id,rounds,compare};
+  });
+  const data={investors,programs:credits.programs,backers,program,coInvestors};
   const counts=verifyShape(data);
+  for(const [key,name] of Object.entries({coInvestorPairs:"pairs",startingInvestors:"backers",leadsWithPitchRoutes:"leads",
+    sharedRounds:"rounds",observations:"events",repeatedPairs:"repeats"}))assert.equal(counts[key],shared.counts[name]);
   assert.equal(counts.guides,guides.length);
   assert.equal(counts.deckInstructions,decks.routes.length);
   assert.equal(counts.organizationProgramPairs,map.counts.relationships);
-  const manifest={version:1,reviewed,roundsAsOf:atlas.snapshot,deckReview:decks.reviewed,
+  const manifest={version:2,reviewed,roundsAsOf:atlas.snapshot,deckReview:decks.reviewed,
     programReview:credits.reviewed,backerReview:map.checked,sources,counts,hashes:{}};
   await mkdir(dir,{recursive:true});
   for(const [key,v] of Object.entries(data)){
@@ -160,7 +196,7 @@ async function refresh(){
 async function verify(){
   const manifest=JSON.parse(await readFile(new URL("manifest.json",dir),"utf8"));
   const data={};
-  for(const name of ["investors","programs","backers","program"]){
+  for(const name of ["investors","programs","backers","program","coInvestors"]){
     const file=name+".json",buf=await readFile(new URL(file,dir));
     assert.equal(digest(buf),manifest.hashes[file],file);
     data[name]=JSON.parse(buf);

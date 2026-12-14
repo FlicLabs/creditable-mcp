@@ -2,7 +2,7 @@
 
 Find the exact way to approach a firm before you prepare a deck. Compare programs that mention your investor or accelerator. The server runs over standard input and output (stdio) and reads the [included snapshot](data/manifest.json). It makes no network requests at search time. A host application may still send your prompts to a model or retain history. Use only public search terms.
 
-[中文说明](README.zh-CN.md) · [Investor guides](https://creditable.vc/first-check/investors) · [Credits by backer](https://creditable.vc/startup-credits-by-investor)
+[中文说明](README.zh-CN.md) · [Investor guides](https://creditable.vc/first-check/investors) · [Co-investors](https://creditable.vc/first-check/co-investors) · [Credits by backer](https://creditable.vc/startup-credits-by-investor)
 
 ## Try a search
 
@@ -17,6 +17,8 @@ node search.mjs find_pitch_routes '{"query":"Seedcamp"}'
 node search.mjs find_pitch_routes '{"channel":"pitch_email","guideOnly":true,"limit":3}'
 node search.mjs find_pitch_routes '{"format":"optional","limit":3}'
 node search.mjs find_pitch_routes '{"historicalStage":"pre-seed","ledOnly":true,"guideOnly":true}'
+node search.mjs find_co_investors '{"backer":"Kima Ventures","repeatOnly":true}'
+node search.mjs find_co_investors '{"historicalStage":"pre-seed","deckOnly":true,"role":"co_lead","limit":3}'
 node search.mjs find_startup_credits '{"access":"Direct application","limit":3}'
 node search.mjs find_backer_mentions '{"organization":"Y Combinator","provider":"Plivo"}'
 node search.mjs read_creditable_program
@@ -39,22 +41,29 @@ Put the absolute path of the downloaded `research/server.mjs` file into your cli
 }
 ```
 
-Enable only this server for local research. It has four read-only tools. It cannot match people privately, accept files, apply, send email, or redeem provider offers. The separately installed [hosted connector](../README.md) offers a different tool set.
+Enable only this server for local research. It has five read-only tools. It cannot match people privately, accept files, apply, send email, or redeem provider offers. The separately installed [hosted connector](../README.md) offers a different tool set.
 
 | Tool | Inputs | Example result |
 | --- | --- | --- |
 | `find_pitch_routes` | Optional `query`, `channel`, `format`, `historicalStage`, `ledOnly`, `guideOnly` | Official form or contact instructions, source dates, and historical evidence when available |
+| `find_co_investors` | Optional `backer`, `lead`, `company`, `role`, `historicalStage`, `repeatOnly`, `deckOnly` | Pairs on the same round with dates, named roles, sources and lead pitch instructions |
 | `find_startup_credits` | Optional `query` and `access` | Provider page, access route and points to check |
 | `find_backer_mentions` | Required `organization`, optional `provider` | Public provider references, names as published and verification links |
 | `read_creditable_program` | Empty object | Free application, group and event links, 7% equity proposal and separate signed agreement |
 
-All three searches support `offset` and `limit` (default 4, maximum 8). Continue with the returned `nextOffset`. Query using names or terms in the public materials, mostly English. Names are case and accent insensitive. Search the topic separately from the firm for broad queries.
+All four searches support `offset` and `limit` (default 4, maximum 8). Continue with the returned `nextOffset`. Query using names or terms in the public materials, mostly English. Names are case and accent insensitive. Search the topic separately from the firm for broad queries.
 
 - The `channel` filter selects the published method for getting in touch. It covers 144 applications (`application`), 12 programs (`accelerator_application`), 39 email instructions (`pitch_email`) and one direct message (`direct_message`). Email results link to the firm's own instructions. A filter for `format` narrows the results further to specific evidence about materials.
 - Use the `checked` date on each route, guide or deck record to judge its age. Verify the current deadline before applying.
 - The format choices are `link`, `upload`, `optional`, `form`, `email` and `video`. They reflect documented options in the deck directory. A missing format may simply be unreviewed.
 - Historical stage accepts `pre-seed` or `seed`. A lead is explicitly named as lead or co-lead in a source. Filtering by stage and role uses the same round. Results still include context for both stages. Confirm current investment criteria directly.
 - Program access accepts `Multiple routes`, `Direct application`, `Funding required` or `Affiliation required`. The 61 general programs and the 45 programs with published organization references overlap. Avoid adding their counts or advertised amounts.
+
+## Looking for a second investor
+
+Start with the name of an investor in an announced round. Searching for Kima Ventures with `repeatOnly` returns Seedcamp across seven common rounds. Add `company: "Plakar"` and remove `repeatOnly` to inspect that announcement on its own. A company or stage filter applies before checking for a repeat.
+
+The sample has 468 starting investors linked to 109 leads with pitch instructions. There are 594 directed pairs in 252 distinct rounds. A lead and a co-lead can appear in both directions. `distinctRounds` counts each round once across *all* matching pages. Use `roundId` to combine searches. The optional `role` is the second investor's reported role, either `lead` or `co_lead`. The evidence cannot tell you who can arrange an introduction.
 
 ## Coverage, attribution and updates
 

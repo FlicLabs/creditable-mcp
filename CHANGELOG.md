@@ -2,6 +2,12 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Local research 1.1.0 · 2026-12-14
+
+- Filter by application, accelerator program, pitch email or direct message. Email results lead to the investor’s own instructions.
+- Added 31 pitch routes, 17 deck checklists and 14 investor guides. The snapshot now covers 196 routes across 195 investors.
+- Preserved the review date on each guide and checklist. Included published criteria where available.
+
 ## Application templates 1.0 · 2026-12-13
 
 - Added [two blank Markdown drafts](packs/creditable/README.md), an Applier-compatible manifest and offline checks for question limits, required fields and privacy.

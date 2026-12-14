@@ -8,7 +8,7 @@ Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check 
 
 ## Search offline
 
-Run the [local research server](research/README.md) with Node.js, or use its command-line search. It includes 165 public pitch routes, [32 firm-specific guides](https://creditable.vc/first-check/investors) and [provider mentions by investor](https://creditable.vc/startup-credits-by-investor). Its four read-only tools use an included snapshot. No API key is required and the local server has no submission tools. [中文安装说明](research/README.zh-CN.md)
+Run the [local research server](research/README.md) with Node.js, or use its command-line search. It includes 196 public pitch routes, [46 firm-specific guides](https://creditable.vc/first-check/investors) and [provider mentions by investor](https://creditable.vc/startup-credits-by-investor). Its four read-only tools use an included snapshot. No API key is required and the local server has no submission tools. [中文安装说明](research/README.zh-CN.md)
 
 ## Check a software project for possible credits
 
@@ -40,7 +40,7 @@ Applying to Creditable is free and open to any stage, sector or geography. Selec
 
 ## For founders, organizers and maintainers
 
-- [Find lead investors](https://creditable.vc/first-check/lead-investors) distinguishes explicit lead and co-lead roles from other named participants across a sample of 1,001 public rounds. The [directory file](https://creditable.vc/first-check/download/investor-roles-2026-12-13.json) covers 1,333 firms and fund vehicles. [Read the methodology](https://creditable.vc/first-check/methodology) before comparing counts.
+- [Find lead investors](https://creditable.vc/first-check/lead-investors) distinguishes explicit lead and co-lead roles from other named participants across a sample of 1,001 public rounds. The [directory file](https://creditable.vc/first-check/download/investor-roles-2026-12-14.json) covers 1,333 firms and fund vehicles. [Read the methodology](https://creditable.vc/first-check/methodology) before comparing counts.
 - [Where to send a pitch deck](https://creditable.vc/where-to-send-a-pitch-deck) shows whether a firm asks for a deck, accepts a link, or has another route. The [source-linked data](https://creditable.vc/downloads/pitch-deck-routes.json) is public. Check the recipient's current requirements before sharing documents.
 - [Apply with a group](https://creditable.vc/refer) to ask for the same cohort. Each person submits a separate private application. A specific example of collaboration can help a reviewer understand how the team works. A referral is optional.
 - [See the program terms](https://creditable.vc/perks) or [check individual credit programs](https://creditable.vc/startup-credit-checker). Each provider makes its own eligibility decision.

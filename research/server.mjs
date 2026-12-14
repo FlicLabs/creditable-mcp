@@ -2,7 +2,7 @@ import {McpServer} from "@modelcontextprotocol/sdk/server/mcp.js";
 import {StdioServerTransport} from "@modelcontextprotocol/sdk/server/stdio.js";
 import {tools,lookup} from "./tools.mjs";
 
-const server=new McpServer({name:"creditable-local-research",version:"1.0.0"});
+const server=new McpServer({name:"creditable-local-research",version:"1.1.0"});
 for(const t of tools){
   server.registerTool(t.name,{
     title:t.title,description:t.description,inputSchema:t.input,

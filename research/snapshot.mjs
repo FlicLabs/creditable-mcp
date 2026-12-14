@@ -44,7 +44,7 @@ function verifyShape(data){
   }
   for(const i of investors){
     assert(i.routes.length>0&&i.firm);
-    for(const r of i.routes)assert(r.source.startsWith("https://")&&r.open.startsWith("https://")&&/^\d{4}-\d{2}-\d{2}$/.test(r.checked));
+    for(const r of i.routes)assert(["application","accelerator_application","pitch_email","direct_message"].includes(r.kind)&&r.source.startsWith("https://")&&r.open.startsWith("https://")&&/^\d{4}-\d{2}-\d{2}$/.test(r.checked));
   }
   const ids=new Set(backers.programs.map(t=>t.id));
   for(const org of backers.organizations)for(const q of org.options)assert(ids.has(q.id));
@@ -69,25 +69,36 @@ async function refresh(){
   const credits=await request(sources.programs);
   const map=await request(sources.backers);
   const rows=[];
-  for(let offset=0;offset<5000;){
-    const args={view:"routes",limit:8,offset};
-    const call=await request(sources.routes,{jsonrpc:"2.0",method:"tools/call",id:offset+1,
-      params:{name:"search_investor_routes",arguments:args}});
-    assert(call.result&&!call.result.isError);
-    const page=call.result.structuredContent;
-    rows.push(...page.results);
-    if(page.nextOffset==null){assert.equal(rows.length,page.matches);break}
-    assert.equal(page.nextOffset,rows.length);assert(page.nextOffset>offset);offset=page.nextOffset;
+  // Fetch each channel directly. Its human-readable label is not a reliable
+  // classifier and an email route can lead to instructions on a web page.
+  const {result:all}=await request(sources.routes,{jsonrpc:"2.0",method:"tools/call",id:1,
+    params:{name:"search_investor_routes",arguments:{view:"routes",limit:1}}});
+  assert(all&&!all.isError);
+  for(const kind of ["application","accelerator_application","pitch_email","direct_message"]){
+    const start=rows.length;
+    for(let offset=0;offset<5000;){
+      const args={view:"routes",channel:kind,limit:8,offset};
+      const call=await request(sources.routes,{jsonrpc:"2.0",method:"tools/call",id:offset+1,
+        params:{name:"search_investor_routes",arguments:args}});
+      assert(call.result&&!call.result.isError);
+      const page=call.result.structuredContent;
+      rows.push(...page.results.map(r=>({...r,kind})));
+      if(page.nextOffset==null){assert.equal(rows.length-start,page.matches);break}
+      assert.equal(page.nextOffset,rows.length-start);assert(page.nextOffset>offset);offset=page.nextOffset;
+    }
   }
+  assert.equal(rows.length,all.structuredContent.matches);
+  assert.equal(rows.length,new Set(rows.map(r=>[r.id,r.channel,r.destination].join("|"))).size);
   assert(rows.length>0&&rows.length<5000);
   const idx=new Map();
   for(const t of rows){
-    const {id,firm,channel,source,checked,destination}=t;
+    const {id,firm,kind,channel,source,checked,destination}=t;
     const entry=idx.get(id)??{id,firm,routes:[]};
-    const email=destination.startsWith("mailto:");
+    const email=kind==="pitch_email";
     const profile=guides.find(g=>g.id===id);
     const open=email||id==="market-one-capital"?(profile?.officialInstructions??source):destination;
-    const route={channel,via:email?"email instructions":"application instructions",open,source,checked};
+    const via={pitch_email:"email instructions",application:"application instructions",accelerator_application:"program instructions",direct_message:"direct message instructions"}[kind];
+    const route={kind,channel,via,open,source,checked};
     if(t.scope)route.scope=noAddresses(t.scope);
     entry.routes.push(route);
     idx.set(id,entry);
@@ -109,12 +120,12 @@ async function refresh(){
       rec.evidence=origin+"/first-check/lead-investors?firmId="+encodeURIComponent(id)+"#results";
     }
     const deck=decks.routes.find(d=>d.id===id);
-    if(deck)rec.deck={formats:deck.tags,focus:deck.focus,prepare:deck.prepare,source:deck.source,...(deck.file?{file:deck.file}:{})};
+    if(deck)rec.deck={checked:deck.reviewed??decks.reviewed,...(deck.criteria?{criteria:deck.criteria}:{}),formats:deck.tags,focus:deck.focus,prepare:deck.prepare,source:deck.source,...(deck.file?{file:deck.file}:{})};
     const g=guides.find(t=>t.id===id);
     if(g){
       assert(routes.some(t=>t.open===g.officialInstructions),id);
       rec.guide={name:g.routeName,url:g.guide,fit:g.fit,prepare:g.prepare,advice:g.creditableAdvice,
-        sources:[g.officialInstructions,...g.otherSources],checked:reviewed};
+        sources:[g.officialInstructions,...g.otherSources],checked:g.reviewed??reviewed};
     }
   }
   const investors=[...idx.values()].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);

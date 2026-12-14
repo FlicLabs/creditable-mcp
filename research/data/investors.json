@@ -4,6 +4,7 @@
     "firm": "1818 Venture Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Book a ten-minute pitch",
         "via": "application instructions",
         "open": "https://form.fillout.com/t/dddPv76SdQus",
@@ -32,6 +33,7 @@
     "firm": "4UVC",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.4uvc.com/apply",
@@ -41,6 +43,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -55,10 +58,61 @@
     }
   },
   {
+    "id": "645-ventures",
+    "firm": "645 Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://645ventures.com/",
+        "source": "https://645ventures.com/",
+        "checked": "2026-12-14",
+        "scope": "645 Ventures asks about what the founders have built and the strongest evidence of demand. Open “Get in touch” and look for Founder Submission. Prepare a short product description, a traction example and a deck file for the upload field."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Agency AI",
+          "announced": "2024-08-28",
+          "role": "co_lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/agency-ai-raises-2-6m-in-pre-seed-funding-to-revolutionize-ai-agent-development-302233294.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/agency-ai-raises-2-6m-in-pre-seed-funding-to-revolutionize-ai-agent-development-302233294.html"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "AaDya Security (now Judy Security)",
+          "announced": "2020-09-15",
+          "role": "named_participant",
+          "roleSource": "https://www.judysecurity.ai/news/detroit-based-judy-formerly-aadya-security-launches-the-first-all-in-one-cybersecurity-platform-marzo4-and-closes-2-7m-in-seed-round",
+          "stageSource": "https://www.judysecurity.ai/news/detroit-based-judy-formerly-aadya-security-launches-the-first-all-in-one-cybersecurity-platform-marzo4-and-closes-2-7m-in-seed-round"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=645-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/appGb8jJGlicUkjgn/pagSRwwW1RXpwNtZr/form",
+      "formats": [
+        "upload"
+      ],
+      "focus": "645 Ventures asks about what the founders have built and the strongest evidence of demand.",
+      "prepare": "Open “Get in touch” and look for Founder Submission. Prepare a short product description, a traction example and a deck file for the upload field.",
+      "source": "https://645ventures.com/"
+    }
+  },
+  {
     "id": "726-capital",
     "firm": "726 Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://726capital.com/pitch",
@@ -68,6 +122,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -82,6 +137,7 @@
     "firm": "Abyro Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.abyrocapital.com/pitch-us",
@@ -91,6 +147,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -104,6 +161,7 @@
     "firm": "Accelerace Invest II",
     "routes": [
       {
+        "kind": "application",
         "channel": "Send a deck to Accelerace Invest II",
         "via": "application instructions",
         "open": "https://accelerace.io/submit-deck/",
@@ -127,6 +185,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=accelerace-invest-ii#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://accelerace.io/funding/",
       "formats": [
         "upload"
       ],
@@ -159,6 +219,7 @@
     "firm": "Ada Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Ada Ventures",
         "via": "application instructions",
         "open": "https://www.adaventures.com/send-us-your-pitch",
@@ -193,6 +254,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ada-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -214,10 +276,51 @@
     }
   },
   {
+    "id": "afore-capital",
+    "firm": "Afore Capital",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.afore.vc/afore-alpha",
+        "source": "https://www.afore.vc/afore-alpha",
+        "checked": "2026-12-14",
+        "scope": "Afore accepts direct applications for pre-seed checks in software. Its residency is a separate option. Open the pre-seed checks link and select that option on the form. Afore strongly recommends a deck URL that anyone with the link can view. Use a copy cleared for that level of access."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 2,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Agency AI",
+          "announced": "2024-08-28",
+          "role": "co_lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/agency-ai-raises-2-6m-in-pre-seed-funding-to-revolutionize-ai-agent-development-302233294.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/agency-ai-raises-2-6m-in-pre-seed-funding-to-revolutionize-ai-agent-development-302233294.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=afore-capital#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/apprAAsE4JhFBd8nL/pagQ6YvjLzhmbBGML/form",
+      "formats": [
+        "link",
+        "optional"
+      ],
+      "focus": "Afore accepts direct applications for pre-seed checks in software. Its residency is a separate option.",
+      "prepare": "Open the pre-seed checks link and select that option on the form. Afore strongly recommends a deck URL that anyone with the link can view. Use a copy cleared for that level of access.",
+      "source": "https://www.afore.vc/afore-alpha"
+    }
+  },
+  {
     "id": "ain-ventures",
     "firm": "AIN Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.ainventures.com/pitch",
@@ -246,8 +349,9 @@
     "firm": "Alliance Venture",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email instructions",
-        "via": "application instructions",
+        "via": "email instructions",
         "open": "https://alliance.vc/contact/",
         "source": "https://alliance.vc/contact/",
         "checked": "2026-12-13",
@@ -297,6 +401,7 @@
     "firm": "ALT Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://altventures.ca/pitch-us/",
@@ -325,6 +430,7 @@
     "firm": "Alumni Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://share.hsforms.com/16RoLg-3bRq6CUfYvohN8Qg131p1",
@@ -364,6 +470,7 @@
     "firm": "Amadeus Capital Partners",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit an investment proposal to Amadeus",
         "via": "application instructions",
         "open": "https://www.amadeuscapital.com/submit-a-proposal/",
@@ -415,8 +522,9 @@
     "firm": "Andreessen Horowitz",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Apply to the a16z speedrun residency",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://speedrun.a16z.com/apply",
         "source": "https://speedrun.a16z.com/apply",
         "checked": "2026-11-20",
@@ -466,6 +574,7 @@
     "firm": "Anges Québec",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://angesquebec.com/en/present-project",
@@ -505,6 +614,7 @@
     "firm": "The Anthology Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://menlovc.com/anthology-fund-application/",
@@ -533,6 +643,7 @@
     "firm": "Antler",
     "routes": [
       {
+        "kind": "application",
         "channel": "Choose an Antler location",
         "via": "application instructions",
         "open": "https://www.antler.co/pitch",
@@ -556,6 +667,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=antler#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "optional"
@@ -586,6 +698,7 @@
     "firm": "Arāya Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://airtable.com/appig9dfaVY4inUvw/pagT6NVSWYlpwrcbF/form",
@@ -614,6 +727,7 @@
     "firm": "Archangel Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://archangel.fund/pitch",
@@ -623,6 +737,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -636,6 +751,7 @@
     "firm": "Ascension",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.ascension.vc/founders/",
@@ -670,6 +786,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ascension#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://tally.so/r/mYkPX6",
       "formats": [
         "form"
       ],
@@ -683,6 +801,7 @@
     "firm": "Auxxo",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://auxxo.de/get-funded/",
@@ -692,6 +811,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "upload"
@@ -702,10 +822,51 @@
     }
   },
   {
+    "id": "axeleo-capital",
+    "firm": "Axeleo Capital",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://axeleocapital.com/",
+        "source": "https://axeleocapital.com/",
+        "checked": "2026-12-14",
+        "scope": "Axeleo Capital publishes separate routes for founders, limited partners and ecosystem contacts. Review the Digital and Greentech strategies. Use the Founders email link at the bottom of the site and state which strategy fits the company."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Kestra",
+          "announced": "2023-10-05",
+          "role": "co_lead",
+          "roleSource": "https://kestra.io/blogs/2023-10-05-announcing-kestra-funding-to-build-the-universal-open-source-orchestrator",
+          "stageSource": "https://kestra.io/blogs/2024-09-23-kestra-raises-8m-seed"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "oculai",
+          "announced": "2023-03-14",
+          "role": "named_participant",
+          "roleSource": "https://www.htgf.de/en/seed-financing-oculai/",
+          "stageSource": "https://www.htgf.de/en/seed-financing-oculai/"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=axeleo-capital#results"
+  },
+  {
     "id": "badideas-fund",
     "firm": "BADideas.fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Send your deck to BADideas.fund",
         "via": "application instructions",
         "open": "https://badideas.fund/#send",
@@ -729,6 +890,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=badideas-fund#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -748,6 +910,7 @@
     "firm": "Beta Boom",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.betaboom.com/apply",
@@ -776,8 +939,9 @@
     "firm": "Bethnal Green Ventures",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Program application",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://www.bethnalgreenventures.com/apply",
         "source": "https://www.bethnalgreenventures.com/apply",
         "checked": "2026-12-13",
@@ -797,13 +961,25 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=bethnal-green-ventures#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=bethnal-green-ventures#results",
+    "guide": {
+      "name": "Bethnal Green Ventures",
+      "url": "https://creditable.vc/first-check/investors/bethnal-green-ventures",
+      "fit": "Bethnal Green Ventures backs early-stage technology designed to improve social or environmental outcomes. Its programme combines online work with sessions in London.",
+      "prepare": "Review the current window and attendance requirements. You can apply before incorporating, but BGV requires UK incorporation to invest and asks founders to have the right to work in the UK. Use the programme application, separate from the newsletter.",
+      "advice": "Choose one outcome the people you serve would notice. Describe your starting measure, how you will check it again and whether the people paying for the service are also the people who benefit.",
+      "sources": [
+        "https://www.bethnalgreenventures.com/apply"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "bigspace-investments",
     "firm": "BigSpace Investments",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://bigspaceinvestments.com/pitch-us/",
@@ -813,6 +989,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "upload"
@@ -832,6 +1009,7 @@
     "firm": "BlackSheep Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://blacksheep.ventures/contact#dealflow",
@@ -841,6 +1019,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -860,10 +1039,63 @@
     }
   },
   {
+    "id": "boldstart-ventures",
+    "firm": "boldstart ventures",
+    "routes": [
+      {
+        "kind": "direct_message",
+        "channel": "Direct message instructions",
+        "via": "direct message instructions",
+        "open": "https://boldstart.vc/contact-us/",
+        "source": "https://boldstart.vc/contact-us/",
+        "checked": "2026-12-14",
+        "scope": "The firm wants to hear from people at the idea stage. Choose “DM us on X” on the firm’s contact page. Introduce the idea briefly. This route requires an X account and may depend on message permissions."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Liveblocks",
+          "announced": "2021-09-16",
+          "role": "co_lead",
+          "roleSource": "https://liveblocks.io/blog/liveblocks-raises-%241.4M",
+          "stageSource": "https://liveblocks.io/blog/liveblocks-raises-%241.4M"
+        }
+      },
+      "seed": {
+        "count": 10,
+        "ledOrCoLed": 8,
+        "example": {
+          "company": "Tessl",
+          "announced": "2024-11-14",
+          "role": "co_lead",
+          "roleSource": "https://www.prweb.com/releases/tessl-raises-125m-to-build-ai-native-software-development-302305976.html",
+          "stageSource": "https://www.prweb.com/releases/tessl-raises-125m-to-build-ai-native-software-development-302305976.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=boldstart-ventures#results",
+    "guide": {
+      "name": "boldstart ventures",
+      "url": "https://creditable.vc/first-check/investors/boldstart-ventures",
+      "fit": "boldstart invites technical founders to share an idea at inception. Its site highlights cybersecurity, AI infrastructure, physical AI and agents.",
+      "prepare": "Choose “DM us on X” on the firm’s contact page. You need an account that can message the firm. Keep confidential details out of public posts.",
+      "advice": "In the first two lines, name the task you tried to automate and the point at which existing tools failed. Add a short, shareable example of what your approach does differently.",
+      "sources": [
+        "https://boldstart.vc/contact-us/",
+        "https://boldstart.vc/"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
     "id": "bonfire-ventures",
     "firm": "Bonfire Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.bonfirevc.com/",
@@ -892,6 +1124,7 @@
     "firm": "BonVenture",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.bonventure.de/contact/?pitch=",
@@ -915,6 +1148,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=bonventure#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.bonventure.de/founders/",
       "formats": [
         "form"
       ],
@@ -928,6 +1163,7 @@
     "firm": "Brighteye Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.brighteyevc.com/",
@@ -951,6 +1187,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=brighteye-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -964,8 +1201,9 @@
     "firm": "BSV Ventures",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Program application",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://bsv.ventures/application.html",
         "source": "https://bsv.ventures/application.html",
         "checked": "2026-12-13",
@@ -987,6 +1225,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=bsv-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://bsv.ventures/",
       "formats": [
         "optional"
       ],
@@ -1000,6 +1240,7 @@
     "firm": "byFounders",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://pitch.byfounders.vc/",
@@ -1023,6 +1264,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=byfounders#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "video"
@@ -1057,6 +1299,7 @@
     "firm": "caesar.",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.caesar.vc/approach/",
@@ -1091,6 +1334,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=caesar#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -1104,8 +1348,9 @@
     "firm": "CapitalT",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email instructions",
-        "via": "application instructions",
+        "via": "email instructions",
         "open": "https://www.capitaltvc.com/contact",
         "source": "https://www.capitaltvc.com/contact",
         "checked": "2026-12-13",
@@ -1127,6 +1372,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=capital-t#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.capitaltvc.com/",
       "formats": [
         "email",
         "form"
@@ -1141,6 +1388,7 @@
     "firm": "Cash Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Read Cash Capital’s pitch instructions",
         "via": "email instructions",
         "open": "https://cashcapital.vc/pitch-us/",
@@ -1150,6 +1398,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email",
         "link"
@@ -1164,6 +1413,7 @@
     "firm": "Character Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://contact.character.vc/",
@@ -1187,6 +1437,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=character-capital#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "optional"
@@ -1201,6 +1452,7 @@
     "firm": "Cherry Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.cherry.vc/contact",
@@ -1251,6 +1503,7 @@
     "firm": "Chingona Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.chingona.ventures/apply",
@@ -1286,10 +1539,51 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=chingona-ventures#results"
   },
   {
+    "id": "collide-capital",
+    "firm": "Collide Capital",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://collidecap.com/",
+        "source": "https://collidecap.com/",
+        "checked": "2026-12-14",
+        "scope": "Collide considers pre-seed through Series A, including enterprise software, supply chains and consumer technology. Use the Founder Pitch Form linked here. It asks about revenue, previous funding and the amount being raised. It has both a deck link and an attachment field. Skip the older Typeform shortcut on the site."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Beltic",
+          "announced": "2026-09-30",
+          "role": "lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/beltic-emerges-from-stealth-to-secure-autonomous-agent-transactions-at-scale-302893772.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/beltic-emerges-from-stealth-to-secure-autonomous-agent-transactions-at-scale-302893772.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=collide-capital#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/appVhr8gVLLbvFxjL/pagcZvSIfH3kiRyTZ/form",
+      "formats": [
+        "link",
+        "upload"
+      ],
+      "focus": "Collide considers pre-seed through Series A, including enterprise software, supply chains and consumer technology.",
+      "prepare": "Use the Founder Pitch Form linked here. It asks about revenue, previous funding and the amount being raised. It has both a deck link and an attachment field. Skip the older Typeform shortcut on the site.",
+      "source": "https://collidecap.com/"
+    }
+  },
+  {
     "id": "compound-foundry",
     "firm": "Compound Foundry",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.compoundfoundry.com/pitch",
@@ -1304,6 +1598,7 @@
     "firm": "Cottonwood Technology Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Check Cottonwood’s founder instructions",
         "via": "application instructions",
         "open": "https://www.cottonwood.vc/contact/",
@@ -1318,6 +1613,7 @@
     "firm": "Criteria Venture Tech",
     "routes": [
       {
+        "kind": "application",
         "channel": "Send a deck to Criteria Venture Tech",
         "via": "application instructions",
         "open": "https://www.criteriaventuretech.com/contact",
@@ -1341,6 +1637,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=criteria-venture-tech#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -1355,6 +1652,7 @@
     "firm": "Crowberry Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.crowberrycapital.com/",
@@ -1379,10 +1677,172 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=crowberry-capital#results"
   },
   {
+    "id": "curiosity-vc",
+    "firm": "Curiosity VC",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.curiosityvc.com/",
+        "source": "https://www.curiosityvc.com/",
+        "checked": "2026-12-14",
+        "scope": "Early-stage business software using AI or machine learning, with headquarters in the Nordics, Baltics or Benelux. Curiosity looks for a launched product and positive customer feedback. Use “send us your pitch deck”. Google asks for sign-in before showing the form. Confirm the file rules there."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 9,
+        "ledOrCoLed": 6,
+        "example": {
+          "company": "Duqu",
+          "announced": "2026-09-24",
+          "role": "lead",
+          "roleSource": "https://www.curiosityvc.com/post/curiosity-leads-15million-pre-seed-round-in-ai-native-sme-credit-provider-duqu",
+          "stageSource": "https://www.curiosityvc.com/post/curiosity-leads-15million-pre-seed-round-in-ai-native-sme-credit-provider-duqu"
+        }
+      },
+      "seed": {
+        "count": 2,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Altura",
+          "announced": "2024-03-19",
+          "role": "lead",
+          "roleSource": "https://www.curiosityvc.com/post/curiosity-leads-3-million-euro-seed-round-in-bid-management-software-provider-altura",
+          "stageSource": "https://www.curiosityvc.com/post/curiosity-leads-3-million-euro-seed-round-in-bid-management-software-provider-altura"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=curiosity-vc#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "form"
+      ],
+      "focus": "Early-stage business software using AI or machine learning, with headquarters in the Nordics, Baltics or Benelux. Curiosity looks for a launched product and positive customer feedback.",
+      "prepare": "Use “send us your pitch deck”. Google asks for sign-in before showing the form. Confirm the file rules there.",
+      "source": "https://www.curiosityvc.com/"
+    },
+    "guide": {
+      "name": "Curiosity VC",
+      "url": "https://creditable.vc/first-check/investors/curiosity-vc",
+      "fit": "Curiosity looks for AI or machine learning in B2B software with headquarters in the Nordics, Baltics or Benelux. It wants to see a product in use and encouraging customer response.",
+      "prepare": "Choose “send us your pitch deck”. Google requires sign-in before displaying the questions. Check the form for format and size rules before preparing a final file.",
+      "advice": "Show one customer workflow before and after adoption. Give the baseline, the measured improvement, the number of repeat users and a case where a human still checks the output.",
+      "sources": [
+        "https://www.curiosityvc.com/"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
+    "id": "d11z-ventures",
+    "firm": "D11Z Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://d11z.com/pitch/",
+        "source": "https://d11z.com/pitch/",
+        "checked": "2026-12-14",
+        "scope": "D11Z. Ventures asks about European presence, stage and investment focus. Upload a pitch deck, have founder LinkedIn URLs ready and review the permission to assess the project and contact you before sending."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 3,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "CERPRO (now Drevise)",
+          "announced": "2025-11-12",
+          "role": "named_participant",
+          "roleSource": "https://www.startbase.de/news/cerpro-sichert-sich-2-mio-e-pre-seed/",
+          "stageSource": "https://neon.law/news/neon-advises-seed-speed-on-pre-seed-financing-round-of-cerpro"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "akirolabs",
+          "announced": "2024-01-29",
+          "role": "co_lead",
+          "roleSource": "https://www.htgf.de/en/htgf-seed-akirolabs/",
+          "stageSource": "https://www.htgf.de/en/htgf-seed-akirolabs/"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=d11z-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "upload"
+      ],
+      "focus": "D11Z. Ventures asks about European presence, stage and investment focus.",
+      "prepare": "Upload a pitch deck, have founder LinkedIn URLs ready and review the permission to assess the project and contact you before sending.",
+      "source": "https://d11z.com/pitch/"
+    },
+    "guide": {
+      "name": "D11Z. Ventures",
+      "url": "https://creditable.vc/first-check/investors/d11z-ventures",
+      "fit": "D11Z. Ventures focuses on early-stage software. Its pitch form asks about a company’s presence in Europe, fundraising stage and area of work.",
+      "prepare": "Choose the options that describe your actual presence and stage. Upload a deck, add relevant founder LinkedIn profiles and read the permission to review your submission and contact you.",
+      "advice": "Give a buyer or pilot example and say where the team is based. Explain a technical constraint the team resolved and how it changed deployment time or customer results.",
+      "sources": [
+        "https://d11z.com/pitch/",
+        "https://d11z.com/"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
+    "id": "daphni",
+    "firm": "Daphni",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.daphni.com/",
+        "source": "https://www.daphni.com/",
+        "checked": "2026-12-14",
+        "scope": "Founders approaching daphni for investment. Use “Pitch us!” to open the application in a browser. The form offers English and French. Automated fetches can fail."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "KERYS Software",
+          "announced": "2025-07-01",
+          "role": "named_participant",
+          "roleSource": "https://seedcamp.com/views/kerys-software-raises-e6-2-million-in-pre-seed-funding-for-its-virtualisation-solution/",
+          "stageSource": "https://seedcamp.com/views/kerys-software-raises-e6-2-million-in-pre-seed-funding-for-its-virtualisation-solution/"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Certo",
+          "announced": "2026-05-26",
+          "role": "lead",
+          "roleSource": "https://bebeez.eu/wp-content/uploads/2026/05/Certo-Press-Release.pdf",
+          "stageSource": "https://bebeez.eu/wp-content/uploads/2026/05/Certo-Press-Release.pdf"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=daphni#results"
+  },
+  {
     "id": "davidovs-venture-collective",
     "firm": "Davidovs Venture Collective",
     "routes": [
       {
+        "kind": "application",
         "channel": "Open DVC’s founder pitch page",
         "via": "application instructions",
         "open": "https://dvc.ai/",
@@ -1397,6 +1857,7 @@
     "firm": "Draper Associates",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.draper.vc/contact?autoclick=intro",
@@ -1420,6 +1881,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=draper-associates#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1439,6 +1901,7 @@
     "firm": "EA Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://eaventures.eu/#popup:stepform",
@@ -1448,6 +1911,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1461,6 +1925,7 @@
     "firm": "Early Game Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Email a deck to Early Game Ventures",
         "via": "email instructions",
         "open": "https://earlygame.vc/contact",
@@ -1484,6 +1949,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=early-game-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -1497,6 +1963,7 @@
     "firm": "Earth VC",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.earth.vc/contact/pitch",
@@ -1506,6 +1973,8 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.earth.vc/",
       "formats": [
         "link"
       ],
@@ -1519,6 +1988,7 @@
     "firm": "Elbow Beach",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.elbowbeach.com/pitch-us",
@@ -1533,6 +2003,7 @@
     "firm": "Eleven Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://elevenventures.typeform.com/to/RJi5iv",
@@ -1561,6 +2032,7 @@
     "firm": "ellipsis Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://ellipsis-venture.com/submit",
@@ -1584,6 +2056,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ellipsis-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1601,12 +2074,101 @@
     }
   },
   {
+    "id": "emergence-capital",
+    "firm": "Emergence Capital",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.emcap.com/pitch-emergence",
+        "source": "https://www.emcap.com/pitch-emergence",
+        "checked": "2026-12-14",
+        "scope": "Emergence asks which of its investment themes fits the company. The round selector includes teams that are not yet raising. Prepare a LinkedIn URL, website and one or two sentences about your company. Add a deck as a PDF or slides up to 10 MB, or paste a DocSend, Google Drive or Notion link."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 6,
+        "ledOrCoLed": 5,
+        "example": {
+          "company": "EverSettled",
+          "announced": "2026-07-16",
+          "role": "lead",
+          "roleSource": "https://www.emcap.com/thoughts/ai-native-support-for-one-of-lifes-hardest-processes",
+          "stageSource": "https://www.emcap.com/thoughts/ai-native-support-for-one-of-lifes-hardest-processes"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=emergence-capital#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "upload",
+        "link"
+      ],
+      "focus": "Emergence asks which of its investment themes fits the company. The round selector includes teams that are not yet raising.",
+      "prepare": "Prepare a LinkedIn URL, website and one or two sentences about your company. Add a deck as a PDF or slides up to 10 MB, or paste a DocSend, Google Drive or Notion link.",
+      "source": "https://www.emcap.com/pitch-emergence",
+      "file": {
+        "extensions": [
+          "pdf",
+          "ppt",
+          "pptx",
+          "key"
+        ],
+        "maxMB": 10
+      }
+    },
+    "guide": {
+      "name": "Emergence Capital",
+      "url": "https://creditable.vc/first-check/investors/emergence-capital",
+      "fit": "Emergence asks founders to pick an investment theme and a fundraising stage. You can also choose the option for teams that are not raising yet.",
+      "prepare": "Write a one- or two-sentence company description. Have the founder’s LinkedIn URL, company website and location handy. The form takes a PDF or slides up to 10 MB or a link from DocSend, Google Drive or Notion.",
+      "advice": "Name the person who uses your product, the task they complete and the evidence they have made it part of their work. For a link, test access in a signed-out browser first.",
+      "sources": [
+        "https://www.emcap.com/pitch-emergence"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
+    "id": "entrada-ventures",
+    "firm": "Entrada Ventures",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://www.entradaventures.com/contact",
+        "source": "https://www.entradaventures.com/contact",
+        "checked": "2026-12-14",
+        "scope": "Entrada prefers an introduction and also invites a short founder note. Use the email listed under “For entrepreneurs”. Send a brief, non-confidential description of the business or technology and explain why Entrada fits. The general inbox ignores pitches and decks."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "PseudolithIC",
+          "announced": "2025-01-27",
+          "role": "lead",
+          "roleSource": "https://www.pseudolithic.com/news/pseudolithic-inc.-raises-%246m-in-seed-funding",
+          "stageSource": "https://www.pseudolithic.com/news/pseudolithic-inc.-raises-%246m-in-seed-funding"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=entrada-ventures#results"
+  },
+  {
     "id": "entrepreneurs-first",
     "firm": "Entrepreneurs First",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Entrepreneurs First programme applications",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://apply.joinef.com/",
         "source": "https://apply.joinef.com/",
         "checked": "2026-11-10",
@@ -1619,6 +2181,7 @@
     "firm": "Episode 1 Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.episode1.com/submit-deck-form",
@@ -1653,6 +2216,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=episode-one#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1683,6 +2247,7 @@
     "firm": "Expon Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.exponcapital.com/pitch-us",
@@ -1692,6 +2257,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -1705,6 +2271,7 @@
     "firm": "Extantia Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.extantia.com/pitch",
@@ -1733,6 +2300,7 @@
     "firm": "Faber",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://faber.vc/connect/",
@@ -1757,10 +2325,63 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=faber#results"
   },
   {
+    "id": "firstminute-capital",
+    "firm": "firstminute capital",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.firstminute.capital/",
+        "source": "https://www.firstminute.capital/",
+        "checked": "2026-12-14",
+        "scope": "firstminute capital describes a focus on European founders at inception. Look for “let’s meet!” and open the inbound deal form. Its opening screen estimates at least seven minutes."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 3,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "Reimagine Robotics",
+          "announced": "2026-08-03",
+          "role": "named_participant",
+          "roleSource": "https://www.businesswire.com/news/home/20260803688779/en/Reimagine-Robotics-Goes-Public-With-Robots-That-Learn-on-the-Job",
+          "stageSource": "https://www.businesswire.com/news/home/20260803688779/en/Reimagine-Robotics-Goes-Public-With-Robots-That-Learn-on-the-Job"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Unleash",
+          "announced": "2021-09-03",
+          "role": "co_lead",
+          "roleSource": "https://nfrontventures.com/news/unleash-secures-usd2-5m",
+          "stageSource": "https://nfrontventures.com/news/unleash-secures-usd2-5m"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=firstminute-capital#results",
+    "guide": {
+      "name": "firstminute capital",
+      "url": "https://creditable.vc/first-check/investors/firstminute-capital",
+      "fit": "firstminute capital describes its focus as European founders at inception. The firm links a dedicated inbound investment questionnaire from its home page.",
+      "prepare": "Choose “let’s meet!” and check the form title before starting. Typeform estimates at least seven minutes. The welcome page does not specify a deck format.",
+      "advice": "Explain how you came across the problem unusually early. Include what you learned from a prospective customer and one change you made to your prototype as a result.",
+      "sources": [
+        "https://www.firstminute.capital/",
+        "https://form.typeform.com/to/pCFphSxu"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
     "id": "firstpick",
     "firm": "FIRSTPICK",
     "routes": [
       {
+        "kind": "application",
         "channel": "Apply for FIRSTPICK funding",
         "via": "application instructions",
         "open": "https://firstpick.vc/apply/",
@@ -1795,6 +2416,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=firstpick#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1830,6 +2452,7 @@
     "firm": "Focal",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://focal.vc/pitch-us/",
@@ -1853,6 +2476,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=focal-vc#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email",
         "optional"
@@ -1873,6 +2497,7 @@
     "firm": "Force Over Mass Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://forms.zohopublic.eu/FOMCAP/form/ConnectwithForceOverMassCapital/formperma/uQLNtes46o84LoeDt8M42m92ZnDZN8d8YWq1JypDTMw",
@@ -1882,6 +2507,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -1901,6 +2527,7 @@
     "firm": "Foreground Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://foreground.vc/contact/",
@@ -1910,6 +2537,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -1919,12 +2547,42 @@
     }
   },
   {
+    "id": "forerunner",
+    "firm": "Forerunner",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://www.forerunnerventures.com/",
+        "source": "https://www.forerunnerventures.com/",
+        "checked": "2026-12-14",
+        "scope": "Forerunner describes its focus on AI products for people. Use the “Send us your pitch” email link near the end of the home page. Check that you selected the pitch address before sending."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 2,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Marklo",
+          "announced": "2026-10-14",
+          "role": "lead",
+          "roleSource": "https://www.globenewswire.com/news-release/2026/10/14/3380664/0/en/marklo-raises-5m-to-launch-the-agentic-marketing-platform-for-modern-commerce.html",
+          "stageSource": "https://www.globenewswire.com/news-release/2026/10/14/3380664/0/en/marklo-raises-5m-to-launch-the-agentic-marketing-platform-for-modern-commerce.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=forerunner#results"
+  },
+  {
     "id": "forum-ventures",
     "firm": "Forum Ventures",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Pitch Forum Ventures",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://www.forumvc.com/pitch-us",
         "source": "https://www.forumvc.com/accelerator",
         "checked": "2026-11-11",
@@ -1951,6 +2609,7 @@
     "firm": "Front Row Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://airtable.com/apppSZ3qNzveDw6Jg/pagZIUEEiWo0PpDnt/form",
@@ -1974,6 +2633,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=front-row-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "optional",
         "form"
@@ -1988,6 +2648,7 @@
     "firm": "Fuel Venture Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://fuelventurecapital.com/pitch-us",
@@ -2002,6 +2663,7 @@
     "firm": "Fuel Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Fuel Ventures",
         "via": "application instructions",
         "open": "https://www.fuel.ventures/submit-pitch",
@@ -2053,6 +2715,7 @@
     "firm": "Ga^3in VC",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://gain.ventures/startups/apply/",
@@ -2062,6 +2725,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -2080,6 +2744,7 @@
     "firm": "Galaxy Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.galaxy.com/contact-ventures",
@@ -2108,6 +2773,7 @@
     "firm": "Geek Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://form.typeform.com/to/YnYtiJ2k",
@@ -2136,6 +2802,7 @@
     "firm": "GO Ventures Holding",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.goven.vc/",
@@ -2150,6 +2817,7 @@
     "firm": "Graham & Walker",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://airtable.com/appP0ofkJVQE0IxEr/pagUG8EnhaqCbepKV/form",
@@ -2159,6 +2827,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -2172,6 +2841,7 @@
     "firm": "Graphite Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.graphitevc.com/connect-share-your-pitch/",
@@ -2223,6 +2893,7 @@
     "firm": "Greencode Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Greencode Ventures",
         "via": "application instructions",
         "open": "https://iczjjgi55ox.typeform.com/to/oRfR8q8K",
@@ -2247,10 +2918,94 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=greencode-ventures#results"
   },
   {
+    "id": "greensky-ventures",
+    "firm": "GreenSky Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://greensky.vc/apply/",
+        "source": "https://greensky.vc/apply/",
+        "checked": "2026-12-14",
+        "scope": "GreenSky Ventures asks about the team, customer problem and commercial progress. Describe traction or evidence of product-market fit. The instructions mention a deck, and the required upload specifically asks for a PDF executive summary. Include that summary in the PDF."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "Bot Food",
+          "announced": "2026-10-29",
+          "role": "named_participant",
+          "roleSource": "https://betakit.com/bot-food-secures-1-5-million-to-give-ai-users-more-control-over-their-data/",
+          "stageSource": "https://betakit.com/bot-food-secures-1-5-million-to-give-ai-users-more-control-over-their-data/"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "GridBank",
+          "announced": "2026-04-07",
+          "role": "co_lead",
+          "roleSource": "https://www.newswire.ca/news-releases/gridbank-closes-oversubscribed-6m-seed-round-to-build-the-global-transaction-network-for-real-world-data-827311926.html",
+          "stageSource": "https://www.newswire.ca/news-releases/gridbank-closes-oversubscribed-6m-seed-round-to-build-the-global-transaction-network-for-real-world-data-827311926.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=greensky-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "upload"
+      ],
+      "focus": "GreenSky Ventures asks about the team, customer problem and commercial progress.",
+      "prepare": "Describe traction or evidence of product-market fit. The instructions mention a deck, and the required upload specifically asks for a PDF executive summary. Include that summary in the PDF.",
+      "source": "https://greensky.vc/apply/",
+      "file": {
+        "extensions": [
+          "pdf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "greylock",
+    "firm": "Greylock",
+    "routes": [
+      {
+        "kind": "accelerator_application",
+        "channel": "Program application",
+        "via": "program instructions",
+        "open": "https://greylock.com/edge/",
+        "source": "https://greylock.com/edge/",
+        "checked": "2026-12-14",
+        "scope": "Greylock Edge is a rolling three-month company-building program for founders from before an idea through seed. Choose “Apply now” to open the eight-step application. It starts with name and email. Financing is optional, and applying does not commit you to a round."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Trace",
+          "announced": "2021-03-23",
+          "role": "co_lead",
+          "roleSource": "https://techcrunch.com/2021/03/23/trace-announces-8m-seed-to-help-companies-coordinate-budgets/",
+          "stageSource": "https://techcrunch.com/2021/03/23/trace-announces-8m-seed-to-help-companies-coordinate-budgets/"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=greylock#results"
+  },
+  {
     "id": "hadley-point-capital",
     "firm": "Hadley Point Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://hadleycap.com/apply",
@@ -2260,6 +3015,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -2274,6 +3030,7 @@
     "firm": "Halfmeyer Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://halfmeyer.tech/pitch",
@@ -2283,6 +3040,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -2297,6 +3055,7 @@
     "firm": "Heavybit",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://heavybit.typeform.com/to/tP7Lh7",
@@ -2347,8 +3106,9 @@
     "firm": "Hexa",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Apply to Hexa Sprint",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://apply.hexa.com/apply/sprint",
         "source": "https://www.hexa.com/sprint",
         "checked": "2026-11-11",
@@ -2381,6 +3141,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=hexa#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "optional"
@@ -2401,8 +3162,9 @@
     "firm": "HF0",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "HF0 residency application",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://www.hf0.com/apply",
         "source": "https://www.hf0.com/",
         "checked": "2026-11-10",
@@ -2415,6 +3177,7 @@
     "firm": "High-Tech Gründerfonds",
     "routes": [
       {
+        "kind": "application",
         "channel": "Upload a pitch deck to HTGF",
         "via": "application instructions",
         "open": "https://www.htgf.de/en/pitch-deck-upload/",
@@ -2449,6 +3212,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=htgf#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.htgf.de/en/",
       "formats": [
         "upload"
       ],
@@ -2476,6 +3241,7 @@
     "firm": "Hustle Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://hustlefund.typeform.com/to/UGTnIt",
@@ -2515,6 +3281,7 @@
     "firm": "IBB Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch IBB Ventures",
         "via": "application instructions",
         "open": "https://www.ibbventures.de/en/apply",
@@ -2547,13 +3314,37 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ibb-ventures#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ibb-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://form.typeform.com/to/gj24LdmY",
+      "formats": [
+        "upload",
+        "optional"
+      ],
+      "focus": "Startups based in Berlin or with most of their business activity there.",
+      "prepare": "Use the funding survey. It offers a deck upload at the end, along with contact fields. You can review the questions before submitting.",
+      "source": "https://www.ibbventures.de/en/apply"
+    },
+    "guide": {
+      "name": "IBB Ventures",
+      "url": "https://creditable.vc/first-check/investors/ibb-ventures",
+      "fit": "IBB Ventures considers startups based in Berlin or with most business activity there. Its application page welcomes founders without an introduction.",
+      "prepare": "Complete the eligibility survey. It asks for contact information and offers a pitch deck upload at the end. You can review the questions before deciding whether to submit.",
+      "advice": "State which activities take place in Berlin and how you expect them to change after the round. Distinguish an existing operating team from a future hiring plan.",
+      "sources": [
+        "https://www.ibbventures.de/en/apply",
+        "https://form.typeform.com/to/gj24LdmY"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "icebreaker-vc",
     "firm": "Icebreaker.vc",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.icebreaker.vc/apply",
@@ -2577,6 +3368,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=icebreaker-vc#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "upload"
@@ -2593,10 +3385,40 @@
     }
   },
   {
+    "id": "impellent-ventures",
+    "firm": "Impellent Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://impellent.vc/",
+        "source": "https://impellent.vc/",
+        "checked": "2026-12-14",
+        "scope": "Impellent Ventures invests at pre-seed and seed. Use “Press start” on the home page to open the deal form and introduce yourself and your startup. The newsletter is separate."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Evergrowth",
+          "announced": "2024-02-22",
+          "role": "co_lead",
+          "roleSource": "https://practica.vc/en/news/evergrowth-an-ai-powered-account-based-sales-platform-secures-eur2-million-in-pre-seed-funding-round",
+          "stageSource": "https://practica.vc/en/news/evergrowth-an-ai-powered-account-based-sales-platform-secures-eur2-million-in-pre-seed-funding-round"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=impellent-ventures#results"
+  },
+  {
     "id": "inmotion-ventures",
     "firm": "InMotion Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://inmotionventures.typeform.com/to/juKdK6AF",
@@ -2625,6 +3447,7 @@
     "firm": "InReach Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.inreachventures.com/get-funded/",
@@ -2634,6 +3457,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -2647,6 +3471,7 @@
     "firm": "Insurtech Gateway",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Insurtech Gateway",
         "via": "application instructions",
         "open": "https://form.typeform.com/to/zH6ps8?typeform-source=insurtech-gateway.typeform.com",
@@ -2670,6 +3495,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=insurtech-gateway#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "optional",
@@ -2685,6 +3511,7 @@
     "firm": "Inventure",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Inventure",
         "via": "application instructions",
         "open": "https://form.typeform.com/to/Ub44x6s5",
@@ -2717,13 +3544,27 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=inventure#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=inventure#results",
+    "guide": {
+      "name": "Inventure",
+      "url": "https://creditable.vc/first-check/investors/inventure",
+      "fit": "Inventure is a generalist investor with a focus on the Nordic and Baltic countries. The firm’s contact page leads to a short pitch questionnaire.",
+      "prepare": "Use “Use our contact form” above the office addresses. Check that the form invites you to pitch the Inventure team. Its welcome screen estimates three minutes.",
+      "advice": "Name the first market where you tested demand. Explain what one customer did, which detail is specific to that market and how you will test whether customers elsewhere have the same need.",
+      "sources": [
+        "https://form.typeform.com/to/Ub44x6s5",
+        "https://www.inventure.vc/contact",
+        "https://www.inventure.vc/"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "iron-wolf-capital",
     "firm": "Iron Wolf Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit a pitch to Iron Wolf Capital",
         "via": "application instructions",
         "open": "https://forms.fillout.com/t/81kWz5KrqQus",
@@ -2752,6 +3593,7 @@
     "firm": "January Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Open January’s founder pitch page",
         "via": "application instructions",
         "open": "https://www.january.ventures/contact-us",
@@ -2780,6 +3622,7 @@
     "firm": "Julian Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.julian.capital/#submit-deck",
@@ -2794,6 +3637,7 @@
     "firm": "Keen Venture Partners",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.keenventurepartners.com/contact",
@@ -2818,10 +3662,62 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=keen-venture-partners#results"
   },
   {
+    "id": "khosla-ventures",
+    "firm": "Khosla Ventures",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://www.khoslaventures.com/contact",
+        "source": "https://www.khoslaventures.com/contact",
+        "checked": "2026-12-14",
+        "scope": "Khosla Ventures describes its earliest investments as pre-seed through Series A. Read the investment areas and portfolio first. The “For Founders” section points you to the thesis. Reach out through “Direct Contact” on that page. The media address serves a separate purpose."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Trove AI (formerly Mako)",
+          "announced": "2024-09-24",
+          "role": "lead",
+          "roleSource": "https://www.trove.ai/blog/announcing-our-pre-seed-led-by-khosla-ventures",
+          "stageSource": "https://www.trove.ai/blog/announcing-our-pre-seed-led-by-khosla-ventures"
+        }
+      },
+      "seed": {
+        "count": 4,
+        "ledOrCoLed": 3,
+        "example": {
+          "company": "Sabi",
+          "announced": "2026-10-09",
+          "role": "lead",
+          "roleSource": "https://www.globenewswire.com/news-release/2026/10/09/3378310/0/en/sabi-raises-50-million-seed-round-led-by-khosla-ventures-to-put-a-brain-ai-interface-inside-a-baseball-cap.html",
+          "stageSource": "https://www.globenewswire.com/news-release/2026/10/09/3378310/0/en/sabi-raises-50-million-seed-round-led-by-khosla-ventures-to-put-a-brain-ai-interface-inside-a-baseball-cap.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=khosla-ventures#results",
+    "guide": {
+      "name": "Khosla Ventures",
+      "url": "https://creditable.vc/first-check/investors/khosla-ventures",
+      "fit": "Khosla Ventures lists pre-seed through Series A on its founder contact page. The firm asks founders to review its investment areas and portfolio first.",
+      "prepare": "Use the founder section to check fit, then use “Direct Contact” on the same page. The firm lists separate media contacts and does not specify an attachment format here.",
+      "advice": "Identify the difficult technical assumption behind your business. Describe an experiment that could prove it wrong, what you measured and the next question a round of funding would let you answer.",
+      "sources": [
+        "https://www.khoslaventures.com/contact"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
     "id": "lanai-partners",
     "firm": "Lanai Partners",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://p883f0h525p.typeform.com/to/khcKBEq9",
@@ -2831,6 +3727,8 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://lanai.vc/",
       "formats": [
         "form"
       ],
@@ -2844,6 +3742,7 @@
     "firm": "Lead Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://leadcapital.eu/#pitch",
@@ -2858,6 +3757,7 @@
     "firm": "Liberty Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://libertyventures.decilehub.com/submit_your_company",
@@ -2867,6 +3767,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -2885,6 +3786,7 @@
     "firm": "Lighthouse Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://lhv.vc/apply-now/",
@@ -2908,6 +3810,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=lighthouse-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -2924,6 +3827,7 @@
     "firm": "LiveOak Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://liveoak.vc/connect/",
@@ -2952,6 +3856,7 @@
     "firm": "LOI Venture",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.loi.vc/pitch/",
@@ -2975,6 +3880,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=loi-venture#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://zen.gp/investor/loi-venture/apply",
       "formats": [
         "form"
       ],
@@ -2988,6 +3895,7 @@
     "firm": "Love x Money Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.lovexmoney.com/",
@@ -2997,6 +3905,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -3010,6 +3919,7 @@
     "firm": "Luminar Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.luminarventures.com/pitch",
@@ -3033,6 +3943,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=luminar-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "video"
@@ -3047,6 +3958,7 @@
     "firm": "M25",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.m25vc.com/pitch",
@@ -3061,6 +3973,7 @@
     "firm": "MaC Venture Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://macventurecapital.com/contact/",
@@ -3095,6 +4008,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=mac-venture-capital#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "upload"
@@ -3118,6 +4032,7 @@
     "firm": "Maple Bridge Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.maplebridge.vc/pitch",
@@ -3127,6 +4042,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "link"
@@ -3148,6 +4064,7 @@
     "firm": "Marathon Venture Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Email Marathon’s founder team",
         "via": "email instructions",
         "open": "https://marathon.vc/contact",
@@ -3195,10 +4112,40 @@
     }
   },
   {
+    "id": "markd",
+    "firm": "Markd",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.markd.vc/",
+        "source": "https://www.markd.vc/",
+        "checked": "2026-12-14",
+        "scope": "Markd focuses on insurance. Its funding form is for founders who are raising now. Follow “Let’s talk” to the founder questionnaire. Read the opening directions if you have another type of inquiry."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Indemn",
+          "announced": "2024-01-31",
+          "role": "lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/indemn-the-first-ai-powered-conversational-insurance-platform-secures-1-9-million-in-funding-to-transform-how-people-learn-about-and-buy-coverage-with-ai-agents-302048455.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/indemn-the-first-ai-powered-conversational-insurance-platform-secures-1-9-million-in-funding-to-transform-how-people-learn-about-and-buy-coverage-with-ai-agents-302048455.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=markd#results"
+  },
+  {
     "id": "market-one-capital",
     "firm": "Market One Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Send a pitch to Market One Capital",
         "via": "application instructions",
         "open": "https://www.moc.vc/",
@@ -3249,6 +4196,7 @@
     "firm": "MaRS Investment Accelerator Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://marsiaf.com/iaf-application/",
@@ -3283,6 +4231,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=mars-investment-accelerator-fund#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://marsiaf.com/",
       "formats": [
         "link"
       ],
@@ -3308,6 +4258,7 @@
     "firm": "Maven11 Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://maven11.com/founder-pitch",
@@ -3331,6 +4282,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=maven-11#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://maven11.com/founders",
       "formats": [
         "link"
       ],
@@ -3340,10 +4293,73 @@
     }
   },
   {
+    "id": "menlo-ventures",
+    "firm": "Menlo Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://menlovc.com/anthology-fund-application/",
+        "source": "https://menlovc.com/anthology-fund-application/",
+        "checked": "2026-12-14",
+        "scope": "Menlo Ventures and Anthropic run the Anthology Fund for AI startups. The application describes a seed and Series A focus. Use the Anthology application for this program only. Prepare a one-sentence description, a paragraph and the first founder’s details. Separate fields accept a deck or one-pager link and a demo video URL. The fund overview also describes later stages, so confirm fit if you are beyond Series A."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 2,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "BrainGrid",
+          "announced": "2026-03-24",
+          "role": "lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/braingrid-raises-1m-pre-seed-led-by-menlo-ventures-to-build-the-ai-product-planner-for-non-technical-founders-302722951.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/braingrid-raises-1m-pre-seed-led-by-menlo-ventures-to-build-the-ai-product-planner-for-non-technical-founders-302722951.html"
+        }
+      },
+      "seed": {
+        "count": 3,
+        "ledOrCoLed": 3,
+        "example": {
+          "company": "All Hands AI (now OpenHands)",
+          "announced": "2024-09-05",
+          "role": "lead",
+          "roleSource": "https://www.openhands.dev/blog/press-release-all-hands-announces-5m-to-scale-ai-agent-for-software-development",
+          "stageSource": "https://www.openhands.dev/blog/press-release-all-hands-announces-5m-to-scale-ai-agent-for-software-development"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=menlo-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://menlovc.com/menlo-anthology-fund/",
+      "formats": [
+        "link"
+      ],
+      "focus": "Menlo Ventures and Anthropic run the Anthology Fund for AI startups. The application describes a seed and Series A focus.",
+      "prepare": "Use the Anthology application for this program only. Prepare a one-sentence description, a paragraph and the first founder’s details. Separate fields accept a deck or one-pager link and a demo video URL. The fund overview also describes later stages, so confirm fit if you are beyond Series A.",
+      "source": "https://menlovc.com/anthology-fund-application/"
+    },
+    "guide": {
+      "name": "Menlo Ventures’ Anthology Fund",
+      "url": "https://creditable.vc/first-check/investors/menlo-ventures",
+      "fit": "Menlo Ventures and Anthropic invite AI startups to apply to the Anthology Fund. The form highlights seed and Series A. The fund overview mentions later stages too. Confirm eligibility before using it for a later round.",
+      "prepare": "Prepare a one-sentence summary and a longer description, plus contact details for the first founder. Use separate fields for a deck or one-pager URL and a demo video. The examples below cover Menlo as a firm, across programs.",
+      "advice": "Walk through one real task. Explain what happens when the model gets it wrong, what the customer pays for and what makes your product valuable if the underlying model changes.",
+      "sources": [
+        "https://menlovc.com/anthology-fund-application/",
+        "https://menlovc.com/menlo-anthology-fund/"
+      ],
+      "checked": "2026-12-14"
+    }
+  },
+  {
     "id": "moxxie-ventures",
     "firm": "Moxxie Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Founder inquiry email",
         "via": "email instructions",
         "open": "https://www.moxxie.vc/",
@@ -3372,6 +4388,7 @@
     "firm": "N49P",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://n49p.com/apply",
@@ -3406,6 +4423,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=n49p#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -3426,10 +4444,66 @@
     }
   },
   {
+    "id": "neoteq-ventures",
+    "firm": "neoteq ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.neoteq.de/en/pitchdeck",
+        "source": "https://www.neoteq.de/en/pitchdeck",
+        "checked": "2026-12-14",
+        "scope": "Founders sharing a company with neoteq ventures. Complete the company and contact details, including a one-sentence pitch. The embedded form takes a PDF up to 20 MB. If it fails to display, open the pitch form link on that same page."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Tomorrow Things",
+          "announced": "2024-03-13",
+          "role": "co_lead",
+          "roleSource": "https://www.htgf.de/en/htgf-seed-tomorrow-things-2/",
+          "stageSource": "https://robincap.com/portfolio"
+        }
+      },
+      "seed": {
+        "count": 2,
+        "ledOrCoLed": 2,
+        "example": {
+          "company": "ENTRYZERO",
+          "announced": "2026-06-26",
+          "role": "lead",
+          "roleSource": "https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-bochum-based-cybersecurity-start-up-entryzero-on-its-seed-financing-round.html",
+          "stageSource": "https://www.heuking.de/en/news-events/latest-news/article/heuking-advises-bochum-based-cybersecurity-start-up-entryzero-on-its-seed-financing-round.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=neoteq-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "upload"
+      ],
+      "focus": "Founders sharing a company with neoteq ventures.",
+      "prepare": "Complete the company and contact details, including a one-sentence pitch. The embedded form takes a PDF up to 20 MB. If it fails to display, open the pitch form link on that same page.",
+      "source": "https://www.neoteq.de/en/pitchdeck",
+      "file": {
+        "extensions": [
+          "pdf"
+        ],
+        "maxMB": 20
+      }
+    }
+  },
+  {
     "id": "neuhauss-capital",
     "firm": "Neuhauss Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://neuhauss-capital.de/en/submit-pitch/",
@@ -3439,6 +4513,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -3452,6 +4527,7 @@
     "firm": "New North Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch New North Ventures",
         "via": "application instructions",
         "open": "https://newnorthvc.com/pitch-us",
@@ -3466,6 +4542,7 @@
     "firm": "New Stack Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.newstack.com/",
@@ -3489,6 +4566,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=new-stack-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -3502,6 +4580,7 @@
     "firm": "New York Venture Partners",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.nyvp.com/pitch-us",
@@ -3511,6 +4590,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -3524,6 +4604,7 @@
     "firm": "node.vc",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit a pitch to node.vc",
         "via": "application instructions",
         "open": "https://www.node.vc/submit-pitch",
@@ -3558,6 +4639,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=node-vc#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -3578,10 +4660,40 @@
     }
   },
   {
+    "id": "oca-ventures",
+    "firm": "OCA Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.ocaventures.com/pitch-us/",
+        "source": "https://www.ocaventures.com/pitch-us/",
+        "checked": "2026-12-14",
+        "scope": "OCA Ventures invites companies to introduce themselves through a dedicated pitch page. Start the embedded Typeform. If the questionnaire does not load, use the direct form from that page."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Atalan Tech",
+          "announced": "2023-10-05",
+          "role": "co_lead",
+          "roleSource": "https://www.prweb.com/releases/atalan-tech-secures-financing-to-transform-healthcare-with-ai-powered-clinician-well-being-solutions-301947754.html",
+          "stageSource": "https://www.prweb.com/releases/atalan-tech-secures-financing-to-transform-healthcare-with-ai-powered-clinician-well-being-solutions-301947754.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=oca-ventures#results"
+  },
+  {
     "id": "octopus-ventures",
     "firm": "Octopus Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pre-seed pitch form",
         "via": "application instructions",
         "open": "https://octopusgroup.typeform.eu/to/ICfz0x2o",
@@ -3590,6 +4702,7 @@
         "scope": "First-round, angel and pre-seed applications use this form."
       },
       {
+        "kind": "application",
         "channel": "Seed and beyond pitch form",
         "via": "application instructions",
         "open": "https://octopusgroup.typeform.eu/to/LUCrBYCi",
@@ -3625,10 +4738,92 @@
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=octopus-ventures#results"
   },
   {
+    "id": "openspace-capital",
+    "firm": "Openspace Capital",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://www.openspacecapital.com/contact-us",
+        "source": "https://www.openspacecapital.com/contact-us",
+        "checked": "2026-12-14",
+        "scope": "Openspace Capital focuses on Southeast Asia. Use the address under “Pitch” and attach a PDF version of the deck. The careers and press inboxes serve different purposes."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Staera Semiconductor",
+          "announced": "2026-11-10",
+          "role": "lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/staera-semiconductor-emerges-from-stealth-with-us4-6-million-to-build-light-into-the-chip-and-break-ais-data-bottleneck-302934648.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/staera-semiconductor-emerges-from-stealth-with-us4-6-million-to-build-light-into-the-chip-and-break-ais-data-bottleneck-302934648.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=openspace-capital#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "email"
+      ],
+      "focus": "Openspace Capital focuses on Southeast Asia.",
+      "prepare": "Use the address under “Pitch” and attach a PDF version of the deck. The careers and press inboxes serve different purposes.",
+      "source": "https://www.openspacecapital.com/contact-us",
+      "file": {
+        "extensions": [
+          "pdf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "oregon-venture-fund",
+    "firm": "Oregon Venture Fund",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.oregonventurefund.com/entrepreneurs",
+        "source": "https://www.oregonventurefund.com/entrepreneurs",
+        "checked": "2026-12-14",
+        "scope": "Oregon Venture Fund looks for a founder or key executive living in Oregon or southern Washington. Read the visibility warning before using “Share Your Pitch Deck”. The fund says the business can be viewed by others on Gust. Use a shareable version or ask about confidentiality through the email alternative. Gust may require verification."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Sila",
+          "announced": "2020-04-08",
+          "role": "co_lead",
+          "roleSource": "https://www.prnewswire.com/news-releases/sila-announces-7-7m-seed-funding-round-to-break-open-the-financial-system-and-make-ach-payments-programmable-301037170.html",
+          "stageSource": "https://www.prnewswire.com/news-releases/sila-announces-7-7m-seed-funding-round-to-break-open-the-financial-system-and-make-ach-payments-programmable-301037170.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=oregon-venture-fund#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "form"
+      ],
+      "focus": "Oregon Venture Fund looks for a founder or key executive living in Oregon or southern Washington.",
+      "prepare": "Read the visibility warning before using “Share Your Pitch Deck”. The fund says the business can be viewed by others on Gust. Use a shareable version or ask about confidentiality through the email alternative. Gust may require verification.",
+      "source": "https://www.oregonventurefund.com/entrepreneurs"
+    }
+  },
+  {
     "id": "origo-vcs",
     "firm": "Origo VCs",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Read Origo’s pitch instructions",
         "via": "email instructions",
         "open": "https://origovc.com/contact/",
@@ -3638,6 +4833,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email",
         "optional"
@@ -3652,6 +4848,7 @@
     "firm": "Outlast Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://airtable.com/appJ77xIdd80ucYx0/pagr18UkxWZH5Ga95/form",
@@ -3686,12 +4883,27 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=outlast-fund#results",
     "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/appJ77xIdd80ucYx0/pagr18UkxWZH5Ga95/form",
       "formats": [
-        "form"
+        "link",
+        "upload"
       ],
       "focus": "Pre-seed and seed teams with a Baltic or Nordic founder, a prototype or product and early feedback.",
-      "prepare": "Keep the deck to ten slides or fewer. Show what you built, traction, why the team is qualified and what the raise will fund.",
+      "prepare": "Use a link or upload up to ten slides. Show the product, traction, team and use of funds. Check the sector exclusions and the guidance for software founders in the pitch form.",
       "source": "https://www.outlastfund.com/"
+    },
+    "guide": {
+      "name": "Outlast Fund",
+      "url": "https://creditable.vc/first-check/investors/outlast-fund",
+      "fit": "Outlast looks for pre-seed and seed teams with a Nordic or Baltic founder, a working product or prototype and early feedback. Its intake form lists sector exclusions and asks pre-seed software teams for commercial traction.",
+      "prepare": "Prepare at most ten slides. You can upload the deck or enter a link. The form asks for net revenue or monthly recurring revenue in euros, the raise and earlier funding. Check the exclusions at the top first.",
+      "advice": "Show the first version of the product and one customer action that led you to change it. Separate paid usage from trials and put dates on both figures.",
+      "sources": [
+        "https://airtable.com/appJ77xIdd80ucYx0/pagr18UkxWZH5Ga95/form",
+        "https://www.outlastfund.com/"
+      ],
+      "checked": "2026-12-14"
     }
   },
   {
@@ -3699,6 +4911,7 @@
     "firm": "Overline",
     "routes": [
       {
+        "kind": "application",
         "channel": "Share your pitch with Overline",
         "via": "application instructions",
         "open": "https://overline.vc/pitch",
@@ -3727,6 +4940,7 @@
     "firm": "Panache Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit a deck to Panache Ventures",
         "via": "application instructions",
         "open": "https://www.panache.vc/pitch-us",
@@ -3761,6 +4975,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=panache-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.panache.vc/",
       "formats": [
         "form"
       ],
@@ -3782,10 +4998,40 @@
     }
   },
   {
+    "id": "pantera-capital",
+    "firm": "Pantera Capital",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://panteracapital.com/contact/",
+        "source": "https://panteracapital.com/contact/",
+        "checked": "2026-12-14",
+        "scope": "Pantera Capital provides a dedicated address for people seeking funding. Look under “Funding Inquiries” for the pitch address. Avoid the separate contacts for investing in funds, press or security issues."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Orthogonal",
+          "announced": "2026-06-25",
+          "role": "lead",
+          "roleSource": "https://www.newswire.ca/news-releases/orthogonal-raises-4-3m-seed-for-ai-agent-service-discovery-orchestration-and-payments-across-the-internet-822267904.html",
+          "stageSource": "https://www.newswire.ca/news-releases/orthogonal-raises-4-3m-seed-for-ai-agent-service-discovery-orchestration-and-payments-across-the-internet-822267904.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=pantera-capital#results"
+  },
+  {
     "id": "passion-capital",
     "firm": "Passion Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://passioncapital.com/about/",
@@ -3836,6 +5082,7 @@
     "firm": "PAX",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://tool.paxmv.vc/submission",
@@ -3850,6 +5097,7 @@
     "firm": "Peak",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Peak",
         "via": "application instructions",
         "open": "https://peakcapitalvc.typeform.com/to/vpSqSCPb",
@@ -3884,6 +5132,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=peak#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "link",
@@ -3915,8 +5164,9 @@
     "firm": "Pear VC",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "PearX Winter 2027 application",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://pear.vc/pearx-application/",
         "source": "https://pear.vc/pearx-application/",
         "checked": "2026-11-10",
@@ -3965,6 +5215,7 @@
     "firm": "Pitchdrive",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://pitch.pitchdrive.com/",
@@ -3988,6 +5239,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=pitchdrive#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.pitchdrive.com/signup",
       "formats": [
         "optional"
       ],
@@ -4001,6 +5254,7 @@
     "firm": "Playfair Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.playfair.vc/pitch-us.php",
@@ -4035,6 +5289,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=playfair#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -4053,6 +5308,7 @@
     "firm": "Precursor Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Send Precursor Ventures a deck link",
         "via": "application instructions",
         "open": "https://precursorvc.com/startup.html",
@@ -4087,6 +5343,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=precursor-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://precursorvc.com/",
       "formats": [
         "link"
       ],
@@ -4112,8 +5370,9 @@
     "firm": "Project A Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email instructions",
-        "via": "application instructions",
+        "via": "email instructions",
         "open": "https://www.project-a.vc/contact",
         "source": "https://www.project-a.vc/contact",
         "checked": "2026-12-13",
@@ -4162,6 +5421,7 @@
     "firm": "Redbud VC",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://redbud.vc/pitch",
@@ -4190,6 +5450,7 @@
     "firm": "Rethink Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://cyc8akazma3.typeform.com/to/dUoI5afN",
@@ -4224,6 +5485,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=rethink-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "optional"
@@ -4238,6 +5500,7 @@
     "firm": "Roadster Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://roadstercapital.com/pitch",
@@ -4247,6 +5510,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "link"
@@ -4272,6 +5536,7 @@
     "firm": "RTP Global",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://rtp.vc/faq",
@@ -4322,6 +5587,7 @@
     "firm": "Runa Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://runacap.com/contact/",
@@ -4356,6 +5622,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=runa-capital#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -4365,10 +5632,101 @@
     }
   },
   {
+    "id": "s28-capital",
+    "firm": "S28 Capital",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://www.s28capital.com/",
+        "source": "https://www.s28capital.com/",
+        "checked": "2026-12-14",
+        "scope": "S28 Capital publishes an application address for entrepreneurs. Choose the Apply email link in the site navigation. Confirm the recipient in your mail app before sharing a short introduction."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "RudderStack",
+          "announced": "2020-10-18",
+          "role": "named_participant",
+          "roleSource": "https://thebrandhopper.com/featured-startups/rudderstack-founders-business-model-funding-competitors/",
+          "stageSource": "https://larskamp.medium.com/the-battle-for-the-customer-data-platform-publishing-my-rudderstack-deal-memo-f6c6b561caaa"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Clerk",
+          "announced": "2021-07-01",
+          "role": "lead",
+          "roleSource": "https://clerk.com/blog/clerk-raises-for-next-gen-auth",
+          "stageSource": "https://clerk.com/blog/clerk-raises-for-next-gen-auth"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=s28-capital#results"
+  },
+  {
+    "id": "salesforce-ventures",
+    "firm": "Salesforce Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://salesforceventures.com/",
+        "source": "https://salesforceventures.com/",
+        "checked": "2026-12-14",
+        "scope": "Salesforce Ventures welcomes investment inquiries from founders at different stages. Choose “Contact Us” to open Investment Inquiry. Select a theme, give a short company description and attach supporting material. The form lists pitch decks among the examples."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Graze",
+          "announced": "2025-04-16",
+          "role": "co_lead",
+          "roleSource": "https://www.globenewswire.com/news-release/2025/04/16/3062809/0/en/Graze-Raises-1M-to-Take-Back-Social-Media-from-Algorithmic-Control.html",
+          "stageSource": "https://www.globenewswire.com/news-release/2025/04/16/3062809/0/en/Graze-Raises-1M-to-Take-Back-Social-Media-from-Algorithmic-Control.html"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "CodeSee",
+          "announced": "2021-09-30",
+          "role": "named_participant",
+          "roleSource": "https://www.globenewswire.com/news-release/2021/09/30/2306263/0/en/CodeSee-Secures-3M-in-Seed-Funding-Co-Led-By-Boldstart-Ventures-and-Uncork-Capital-to-Help-Developers-Master-the-Understanding-of-Code.html",
+          "stageSource": "https://www.globenewswire.com/news-release/2021/09/30/2306263/0/en/CodeSee-Secures-3M-in-Seed-Funding-Co-Led-By-Boldstart-Ventures-and-Uncork-Capital-to-Help-Developers-Master-the-Understanding-of-Code.html"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=salesforce-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/app5kO0WaTWMJG0n7/pagIcieB3DVsIxyxp/form",
+      "formats": [
+        "upload"
+      ],
+      "focus": "Salesforce Ventures welcomes investment inquiries from founders at different stages.",
+      "prepare": "Choose “Contact Us” to open Investment Inquiry. Select a theme, give a short company description and attach supporting material. The form lists pitch decks among the examples.",
+      "source": "https://salesforceventures.com/"
+    }
+  },
+  {
     "id": "samudra-pacific",
     "firm": "Samudra Pacific Capital Partners",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://tally.so/r/kdod96",
@@ -4378,6 +5736,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -4393,10 +5752,50 @@
     }
   },
   {
+    "id": "satgana",
+    "firm": "Satgana",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://satgana.com/",
+        "source": "https://satgana.com/",
+        "checked": "2026-12-14",
+        "scope": "Satgana invests in climate and environmental technology in Europe and Africa. Select “Tell us about your startup”. Prepare a one-sentence description, registration country and target market. The form accepts a deck link or an attachment. Review its data terms before sending."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Estuaire",
+          "announced": "2024-06-25",
+          "role": "lead",
+          "roleSource": "https://www.safran-group.com/pressroom/estuaire-raises-eu22m-seed-round-reduce-climate-impact-aviation-2024-06-25",
+          "stageSource": "https://www.safran-group.com/pressroom/estuaire-raises-eu22m-seed-round-reduce-climate-impact-aviation-2024-06-25"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=satgana#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "link",
+        "upload"
+      ],
+      "focus": "Satgana invests in climate and environmental technology in Europe and Africa.",
+      "prepare": "Select “Tell us about your startup”. Prepare a one-sentence description, registration country and target market. The form accepts a deck link or an attachment. Review its data terms before sending.",
+      "source": "https://satgana.com/"
+    }
+  },
+  {
     "id": "scion-ventures",
     "firm": "Scion Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://scion-ventures.co/#pitch",
@@ -4411,6 +5810,7 @@
     "firm": "Seed Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.seedcapital.dk/our-focus",
@@ -4434,6 +5834,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=seed-capital-denmark#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.seedcapital.dk/",
       "formats": [
         "email"
       ],
@@ -4447,6 +5849,7 @@
     "firm": "seed + speed Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://seedandspeed.com/submit-pitch-deck",
@@ -4470,6 +5873,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=seed-speed-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -4483,6 +5887,7 @@
     "firm": "Seedcamp",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch Seedcamp",
         "via": "application instructions",
         "open": "https://seedcamp.com/out/f7-startup-details-core",
@@ -4530,12 +5935,52 @@
     }
   },
   {
+    "id": "senovo",
+    "firm": "Senovo",
+    "routes": [
+      {
+        "kind": "pitch_email",
+        "channel": "Pitch email instructions",
+        "via": "email instructions",
+        "open": "https://senovo.vc/",
+        "source": "https://senovo.vc/",
+        "checked": "2026-12-14",
+        "scope": "Senovo focuses on European B2B software at seed and Series A. Senovo invites decks directly. Follow “our team” below that invitation, pick a relevant team member and check their published contact details before sharing a deck."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 2,
+        "ledOrCoLed": 2,
+        "example": {
+          "company": "Lyntics",
+          "announced": "2022-05-17",
+          "role": "co_lead",
+          "roleSource": "https://www.ventechvc.com/stories/data-literacy-platform-lyntics-launches-with-3-2m-eur-seed-financing",
+          "stageSource": "https://www.ventechvc.com/stories/data-literacy-platform-lyntics-launches-with-3-2m-eur-seed-financing"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=senovo#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://senovo.vc/team/",
+      "formats": [
+        "email"
+      ],
+      "focus": "Senovo focuses on European B2B software at seed and Series A.",
+      "prepare": "Senovo invites decks directly. Follow “our team” below that invitation, pick a relevant team member and check their published contact details before sharing a deck.",
+      "source": "https://senovo.vc/"
+    }
+  },
+  {
     "id": "seraphim-space",
     "firm": "Seraphim Space",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Apply to Seraphim Academy",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://www.f6s.com/seraphim-academy-26-27/apply",
         "source": "https://academy.seraphim.vc/",
         "checked": "2026-11-11",
@@ -4568,6 +6013,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=seraphim-space#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload",
         "video"
@@ -4585,6 +6031,7 @@
     "firm": "SFC Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://portal.sfccapital.com/register/startup",
@@ -4608,6 +6055,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=sfc-capital#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -4627,8 +6075,9 @@
     "firm": "Skyfall Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email instructions",
-        "via": "application instructions",
+        "via": "email instructions",
         "open": "https://www.skyfall.vc/contact",
         "source": "https://www.skyfall.vc/contact",
         "checked": "2026-12-13",
@@ -4661,6 +6110,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=skyfall-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -4674,6 +6124,7 @@
     "firm": "South Loop Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.southloop.vc/contact",
@@ -4708,6 +6159,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=south-loop-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -4721,6 +6173,7 @@
     "firm": "Speedinvest",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://www.speedinvest.com/connect",
@@ -4760,6 +6213,7 @@
     "firm": "Sprout.vc",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Read Sprout’s pitch instructions",
         "via": "email instructions",
         "open": "https://sproutfund.vc/",
@@ -4794,6 +6248,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=sprout-vc#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -4807,6 +6262,7 @@
     "firm": "Startuplab",
     "routes": [
       {
+        "kind": "application",
         "channel": "Apply for Startuplab funding",
         "via": "application instructions",
         "open": "https://www.startuplab.no/apply/funding",
@@ -4835,6 +6291,7 @@
     "firm": "Step Fund",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit a pitch to Step Fund",
         "via": "application instructions",
         "open": "https://stepventure.eu/#pitchTop",
@@ -4858,6 +6315,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=step-fund#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -4871,6 +6329,7 @@
     "firm": "Suffolk Technologies",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://suffolktech.com/",
@@ -4894,6 +6353,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=suffolk-technologies#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -4914,6 +6374,7 @@
     "firm": "Superangel",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch Superangel",
         "via": "email instructions",
         "open": "https://superangel.io/",
@@ -4946,13 +6407,25 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=superangel#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=superangel#results",
+    "guide": {
+      "name": "Superangel",
+      "url": "https://creditable.vc/first-check/investors/superangel",
+      "fit": "Superangel looks for European deep tech companies. It highlights first checks at pre-seed and seed and invites inquiries through Series A.",
+      "prepare": "Use the email in the “Raising?” section for founders. The adjacent venture partner address is for people who want to back other companies.",
+      "advice": "Summarize one technical result, how it was tested and the remaining cost or performance gap. Name the customer or type of operator who can validate the next version.",
+      "sources": [
+        "https://superangel.io/"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "superseed",
     "firm": "SuperSeed",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://beacon.superseed.com/",
@@ -4962,6 +6435,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "upload"
@@ -4979,10 +6453,56 @@
     }
   },
   {
+    "id": "supply-change-capital",
+    "firm": "Supply Change Capital",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://supplychange.fund/",
+        "source": "https://supplychange.fund/",
+        "checked": "2026-12-14",
+        "scope": "Supply Change Capital invests in early-stage technology across the food supply chain. Choose Submit to open the intake form. Attach the required PDF deck and prepare the round size, timing, lead status and runway. A separate link field is available in addition to the PDF."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Kodiact",
+          "announced": "2026-11-02",
+          "role": "lead",
+          "roleSource": "https://www.kodiact.com/pre-seed-funding-announcement/",
+          "stageSource": "https://www.kodiact.com/pre-seed-funding-announcement/"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=supply-change-capital#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "criteria": "https://airtable.com/shr2lTUpKOh33cajh",
+      "formats": [
+        "upload",
+        "link"
+      ],
+      "focus": "Supply Change Capital invests in early-stage technology across the food supply chain.",
+      "prepare": "Choose Submit to open the intake form. Attach the required PDF deck and prepare the round size, timing, lead status and runway. A separate link field is available in addition to the PDF.",
+      "source": "https://supplychange.fund/",
+      "file": {
+        "extensions": [
+          "pdf"
+        ]
+      }
+    }
+  },
+  {
     "id": "sure-valley-ventures",
     "firm": "Sure Valley Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.svv.ai/pitch",
@@ -5006,6 +6526,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=sure-valley-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -5031,6 +6552,7 @@
     "firm": "Technologiegründerfonds Sachsen",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Discuss a project with TGFS",
         "via": "email instructions",
         "open": "https://www.cfh.de/tgfs-kontakt/",
@@ -5059,8 +6581,9 @@
     "firm": "Techstars",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Techstars accelerator application",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://apply.techstars.com/",
         "source": "https://www.techstars.com/application-preview",
         "checked": "2026-11-10",
@@ -5073,6 +6596,7 @@
     "firm": "Terminus VC",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://terminus.vc/",
@@ -5082,6 +6606,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email"
       ],
@@ -5095,6 +6620,7 @@
     "firm": "TK Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://tally.so/r/PdVEed",
@@ -5104,6 +6630,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link"
       ],
@@ -5113,10 +6640,51 @@
     }
   },
   {
+    "id": "toyota-ventures",
+    "firm": "Toyota Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://toyota.ventures/submit-pitch.html",
+        "source": "https://toyota.ventures/submit-pitch.html",
+        "checked": "2026-12-14",
+        "scope": "Toyota Ventures asks each startup to pitch once. Coordinate with cofounders and check for an earlier submission before starting the embedded Typeform. The team says it cannot respond to every pitch."
+      }
+    ],
+    "history": {
+      "pre-seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Tangent Robotics",
+          "announced": "2026-09-30",
+          "role": "co_lead",
+          "roleSource": "https://www.tangentrobotics.ai/pre-seed-funding-round-led-by-fly-ventures-and-toyota-ventures/",
+          "stageSource": "https://www.tangentrobotics.ai/pre-seed-funding-round-led-by-fly-ventures-and-toyota-ventures/"
+        }
+      },
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 0,
+        "example": {
+          "company": "AMI Labs",
+          "announced": "2026-03-09",
+          "role": "named_participant",
+          "roleSource": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+          "stageSource": "https://www.linkedin.com/posts/yann-lecun_unveiling-our-new-startup-advanced-machine-activity-7437016101080883200-0Mr9"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=toyota-ventures#results"
+  },
+  {
     "id": "trind-ventures",
     "firm": "Trind Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://trind.vc/contact",
@@ -5140,6 +6708,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=trind-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://trind.vc/toolbox",
       "formats": [
         "form"
       ],
@@ -5165,6 +6735,7 @@
     "firm": "True Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.trueventures.com/pitch",
@@ -5193,6 +6764,7 @@
     "firm": "Twin Path Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.twinpath.vc/contact",
@@ -5216,6 +6788,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=twin-path-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://www.twinpath.vc/",
       "formats": [
         "upload"
       ],
@@ -5244,6 +6818,7 @@
     "firm": "Two Bear Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.twobearcapital.com/pitch-us/",
@@ -5258,6 +6833,7 @@
     "firm": "Two Small Fish Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://twosmallfish.vc/contact-us",
@@ -5286,6 +6862,7 @@
     "firm": "Ugly Duckling Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Submit a deck to Ugly Duckling Ventures",
         "via": "application instructions",
         "open": "https://www.uglyduckling.ventures/founders",
@@ -5295,6 +6872,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -5314,6 +6892,7 @@
     "firm": "Ulu Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://uluventures.com/become-an-ulupreneur/",
@@ -5337,6 +6916,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ulu-ventures#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "form"
       ],
@@ -5350,6 +6930,7 @@
     "firm": "Uncork Capital",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Email a pitch to Uncork Capital",
         "via": "email instructions",
         "open": "https://uncorkcapital.com/",
@@ -5382,13 +6963,27 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=uncork-capital#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=uncork-capital#results",
+    "guide": {
+      "name": "Uncork Capital",
+      "url": "https://creditable.vc/first-check/investors/uncork-capital",
+      "fit": "Uncork often leads seed rounds. It describes a focus on companies headquartered in North America, including companies with engineering or product teams elsewhere.",
+      "prepare": "Find “Pitch submissions” on Uncork’s site. Review the investment approach and current fund notes. A pitch email is separate from the newsletter and portfolio jobs.",
+      "advice": "State how much you are raising, whether you need a lead and which customer result the round should make possible. If your team is distributed, distinguish headquarters from engineering locations.",
+      "sources": [
+        "https://uncorkcapital.com/",
+        "https://uncorkcapital.com/approach",
+        "https://uncorkcapital.com/blog/uncork-capital-closes-300m-to-support-early-stage-founders-e1015b772be1"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "untapped-ventures",
     "firm": "Untapped Ventures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://form.typeform.com/to/MMSzqFqs",
@@ -5417,6 +7012,7 @@
     "firm": "UVC Partners",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Email UVC Partners (General Inquiries)",
         "via": "email instructions",
         "open": "https://www.uvcpartners.com/contact",
@@ -5449,13 +7045,26 @@
         }
       }
     },
-    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=uvc-partners#results"
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=uvc-partners#results",
+    "guide": {
+      "name": "UVC Partners",
+      "url": "https://creditable.vc/first-check/investors/uvc-partners",
+      "fit": "UVC invests in European technology companies and publishes distinct early-stage and growth strategies. Its investment announcement explains the difference between the funds.",
+      "prepare": "Find the email under “General Inquiries” on the contact page. It is the firm’s published pitch address. The “Stay informed” form is for updates.",
+      "advice": "For an enterprise product, describe the trial, the person who signs the contract and the hurdle to a larger deployment. For a technical project, give a test result and what remains to commercialize it.",
+      "sources": [
+        "https://www.uvcpartners.com/contact",
+        "https://www.uvcpartners.com/blog/uvc-partners-expands-new-fund-to-eu400-million-adding-growth-capital"
+      ],
+      "checked": "2026-12-14"
+    }
   },
   {
     "id": "vamosventures",
     "firm": "VamosVentures",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://share.hsforms.com/1YKz093QcQK2Ur7bQ5PdBkw3x04l",
@@ -5470,6 +7079,7 @@
     "firm": "Vendep Capital",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.vendep.com/pitch",
@@ -5504,6 +7114,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=vendep-capital#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "upload"
       ],
@@ -5524,10 +7135,40 @@
     }
   },
   {
+    "id": "ventech",
+    "firm": "Ventech",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://ventechvc.com/",
+        "source": "https://ventechvc.com/",
+        "checked": "2026-12-14",
+        "scope": "Founders approaching Ventech for investment. Choose “Get funded” and press Start to introduce your project. The form directs fundraising advisers to a separate questionnaire."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 3,
+        "ledOrCoLed": 2,
+        "example": {
+          "company": "Bounti",
+          "announced": "2026-03-19",
+          "role": "lead",
+          "roleSource": "https://www.ibbventures.de/en/news/bounti-seed-round",
+          "stageSource": "https://www.ibbventures.de/en/news/bounti-seed-round"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=ventech#results"
+  },
+  {
     "id": "ventioneers",
     "firm": "Ventioneers",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.ventioneers.com/pitch-us/",
@@ -5537,6 +7178,7 @@
       }
     ],
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "link",
         "optional"
@@ -5551,8 +7193,9 @@
     "firm": "Village Global",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email instructions",
-        "via": "application instructions",
+        "via": "email instructions",
         "open": "https://www.villageglobal.com/contact-us",
         "source": "https://www.villageglobal.com/contact-us",
         "checked": "2026-12-13",
@@ -5585,6 +7228,7 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=village-global#results",
     "deck": {
+      "checked": "2026-12-13",
       "formats": [
         "email",
         "optional"
@@ -5606,10 +7250,49 @@
     }
   },
   {
+    "id": "wireframe-ventures",
+    "firm": "Wireframe Ventures",
+    "routes": [
+      {
+        "kind": "application",
+        "channel": "Pitch instructions",
+        "via": "application instructions",
+        "open": "https://www.wireframevc.com/general/contact-us",
+        "source": "https://www.wireframevc.com/general/contact-us",
+        "checked": "2026-12-14",
+        "scope": "Pre-seed or seed companies working in climate, biology or health. Use the investment inquiry form. Have the website, company overview, headquarters, prior funding, target amount and investor deck attachment ready."
+      }
+    ],
+    "history": {
+      "seed": {
+        "count": 1,
+        "ledOrCoLed": 1,
+        "example": {
+          "company": "Argon AI",
+          "announced": "2025-07-02",
+          "role": "co_lead",
+          "roleSource": "https://argon-ai.com/blog/argon-ai-seed-round",
+          "stageSource": "https://argon-ai.com/blog/argon-ai-seed-round"
+        }
+      }
+    },
+    "evidence": "https://creditable.vc/first-check/lead-investors?firmId=wireframe-ventures#results",
+    "deck": {
+      "checked": "2026-12-14",
+      "formats": [
+        "upload"
+      ],
+      "focus": "Pre-seed or seed companies working in climate, biology or health.",
+      "prepare": "Use the investment inquiry form. Have the website, company overview, headquarters, prior funding, target amount and investor deck attachment ready.",
+      "source": "https://www.wireframevc.com/general/contact-us"
+    }
+  },
+  {
     "id": "xange",
     "firm": "XAnge",
     "routes": [
       {
+        "kind": "application",
         "channel": "Application",
         "via": "application instructions",
         "open": "https://www.xange.vc/send-your-pitch",
@@ -5649,6 +7332,7 @@
     "firm": "xdeck",
     "routes": [
       {
+        "kind": "application",
         "channel": "Pitch instructions",
         "via": "application instructions",
         "open": "https://xdeck.de/contact.html",
@@ -5683,6 +7367,8 @@
     },
     "evidence": "https://creditable.vc/first-check/lead-investors?firmId=xdeck#results",
     "deck": {
+      "checked": "2026-12-13",
+      "criteria": "https://xdeck.de/approach.html",
       "formats": [
         "optional",
         "upload"
@@ -5697,8 +7383,9 @@
     "firm": "Y Combinator",
     "routes": [
       {
+        "kind": "accelerator_application",
         "channel": "Apply to a Y Combinator batch",
-        "via": "application instructions",
+        "via": "program instructions",
         "open": "https://www.ycombinator.com/apply",
         "source": "https://www.ycombinator.com/apply",
         "checked": "2026-11-20",
@@ -5711,6 +7398,7 @@
     "firm": "Young Founders Fund",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://youngfounders.fund/apply",
@@ -5725,6 +7413,7 @@
     "firm": "ZeroIdea Ventures",
     "routes": [
       {
+        "kind": "pitch_email",
         "channel": "Pitch email",
         "via": "email instructions",
         "open": "https://www.zeroidea.vc/",

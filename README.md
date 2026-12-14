@@ -6,6 +6,10 @@ Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check 
 
 [Open in Claude](https://claude.ai/directory/creditable) for read-only research. The [Discovery connection](https://creditable.vc/agents#discovery) offers three tools at `https://creditable.vc/mcp/discovery`. It has no application, messaging or private file access. Keep decks and personal details out of research queries. See the [Discovery privacy policy](https://creditable.vc/agents#discovery-privacy).
 
+## Search offline
+
+Run the [local research server](research/README.md) with Node.js, or use its command-line search. It includes 165 public pitch routes, [32 firm-specific guides](https://creditable.vc/first-check/investors) and [provider mentions by investor](https://creditable.vc/startup-credits-by-investor). Its four read-only tools use an included snapshot. No API key is required and the local server has no submission tools. [中文安装说明](research/README.zh-CN.md)
+
 ## Validate or submit a founder-approved application
 
 - **Remote MCP Endpoint:** `https://creditable.vc/mcp`

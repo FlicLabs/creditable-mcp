@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-13",
+  "roundsAsOf": "2026-11-11",
+  "deckReview": "2026-12-13",
+  "programReview": "2026-12-13",
+  "backerReview": "2026-12-13",
+  "sources": {
+    "program": "https://creditable.vc/creditable.json",
+    "routes": "https://creditable.vc/mcp/discovery",
+    "atlas": "https://creditable.vc/first-check/download/investor-roles-2026-12-13.json",
+    "guides": "https://creditable.vc/downloads/investor-pitch-guides.json",
+    "decks": "https://creditable.vc/downloads/pitch-deck-routes.json",
+    "programs": "https://creditable.vc/downloads/startup-credit-programs.json",
+    "backers": "https://creditable.vc/downloads/startup-credits-by-investor.json"
+  },
+  "counts": {
+    "investors": 164,
+    "routes": 165,
+    "deckInstructions": 89,
+    "guides": 32,
+    "programs": 61,
+    "organizations": 859,
+    "providerPrograms": 45,
+    "organizationProgramPairs": 1206
+  },
+  "hashes": {
+    "investors.json": "c6f72b1a4dc5bd0715526ea6f2e6d57eced030fff5d3def8c8ec7821ac3079e8",
+    "programs.json": "b4f7b50cda98f3a27f04fa523bc6f81a3b5e010667c92ab6a71451e3a7c48590",
+    "backers.json": "79aa9ab26531b3a42301e798b2e0a08fe441e3866970d05353770a966b7ebe1f",
+    "program.json": "418767addbd335fd3d7abe8e361816e362014292765d3f6df467f0c3ae4719f3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "event": "PRACTICE",
+  "track": "agent",
+  "projects": [
+    "P01",
+    "P02"
+  ],
+  "reviews": []
+}

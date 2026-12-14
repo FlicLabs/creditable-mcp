@@ -1,0 +1,4 @@
+*.json
+!practice.json
+*.csv
+*.zip

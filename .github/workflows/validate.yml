@@ -26,6 +26,9 @@ jobs:
       - run: npm ci --ignore-scripts --no-fund --no-audit
       - run: npm run verify
       - run: npm test
+      - name: Check the offline hackathon scorecard and practice roster
+        working-directory: .
+        run: node --test hackathons/scorecard.test.mjs
       - name: Check offline application templates
         working-directory: .
         run: node --test packs/pack.test.mjs

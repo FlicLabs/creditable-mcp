@@ -1,0 +1,31 @@
+{
+  "apply": "https://creditable.vc/apply",
+  "terms": "https://creditable.vc/perks",
+  "cohorts": "https://creditable.vc/refer",
+  "hackathons": "https://creditable.vc/hackathons",
+  "agentInstructions": "https://creditable.vc/agents",
+  "feeUSD": 0,
+  "minimum": [
+    "Applicant name",
+    "Email",
+    "Project name or working title",
+    "Summary (10–8000 characters)",
+    "Permission to review and contact"
+  ],
+  "materialsOptional": true,
+  "eligibility": "Any stage, sector or geography. Pre-seed and seed founders welcome.",
+  "partnership": "The optional 7% equity partnership requires a separate signed agreement. It includes a funded $200/month AI plan, private builder network and help with eligible credits. Providers decide awards. No guaranteed cash or credits.",
+  "groups": "Each founder applies separately. A concrete example of collaboration can help a reviewer understand how the team works. Solo applications are welcome.",
+  "prize": {
+    "offer": "Existing Creditable builder partnership",
+    "equity_percent": 7,
+    "signed_agreement_required": true,
+    "cash_prize": false,
+    "plan_usd_per_month": 200,
+    "network": true,
+    "provider_credit_help": true,
+    "provider_decides_awards": true,
+    "status": "Interest open. Participation is optional. Full rules and dates pending."
+  },
+  "registrationOpen": false
+}

@@ -2,6 +2,12 @@
 
 All notable changes to `FlicLabs/creditable-mcp` are documented in this file.
 
+## Local research 1.0.0 · 2026-12-13
+
+- Added four local read-only tools over stdio, an offline CLI, an attributed snapshot and an English and Chinese setup guide.
+- Included the reproducible public-data refresh script, offline checksum verification and a client smoke test with networking blocked.
+- The hosted five-tool server remains at version 1.2.0. Discovery retains its three read-only tools.
+
 ## [1.2.0] - 2026-12-13
 
 - Aligned client descriptions and the Skill with the live server’s five tools and eight resource goals.

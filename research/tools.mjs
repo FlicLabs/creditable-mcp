@@ -41,7 +41,9 @@ const exactFirst=(query,key)=>((x,y)=>{
   return Number(normalize(key(y))===normalize(query))-Number(normalize(key(x))===normalize(query));
 });
 function pitch(a){
-  const rows=investors.filter(f=>{
+  const byChannel=a.channel?investors.map(f=>({...f,routes:f.routes.filter(r=>r.kind===a.channel)})):investors;
+  const rows=byChannel.filter(f=>{
+    if(!f.routes.length)return false;
     if(a.guideOnly&&!f.guide)return false;
     if(a.format&&!f.deck?.formats.includes(a.format))return false;
     if(a.historicalStage&&!f.history?.[a.historicalStage])return false;
@@ -76,8 +78,9 @@ function mentions(a){
 }
 export const tools=[
   {name:"find_pitch_routes",title:"Find official pitch instructions",
-    description:"Look up public pitch steps by firm, topic or accepted format. Optional stage and lead filters refer to historical rounds only. Read guide sources before acting. No applicant information.",
+    description:"Look up public pitch steps by firm, topic, channel or accepted format. Optional stage and lead filters refer to historical rounds only. Read guide sources before acting. No applicant information.",
     input:z.strictObject({...page,query:term.optional().describe("Public firm name, program or topic."),
+      channel:z.enum(["application","accelerator_application","pitch_email","direct_message"]).optional().describe("Published contact method. If present only matching routes are returned."),
       format:z.enum(["link","upload","optional","form","email","video"]).optional().describe("Documented deck option."),
       guideOnly:z.boolean().optional().describe("Require a detailed Creditable guide."),
       historicalStage:z.enum(["pre-seed","seed"]).optional().describe("Historical sample only."),

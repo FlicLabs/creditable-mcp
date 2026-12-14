@@ -14,6 +14,7 @@ npm ci --ignore-scripts --no-audit --no-fund
 npm run verify
 npm test
 node search.mjs find_pitch_routes '{"query":"Seedcamp"}'
+node search.mjs find_pitch_routes '{"channel":"pitch_email","guideOnly":true,"limit":3}'
 node search.mjs find_pitch_routes '{"format":"optional","limit":3}'
 node search.mjs find_pitch_routes '{"historicalStage":"pre-seed","ledOnly":true,"guideOnly":true}'
 node search.mjs find_startup_credits '{"access":"Direct application","limit":3}'
@@ -42,20 +43,22 @@ Enable only this server for local research. It has four read-only tools. It cann
 
 | Tool | Inputs | Example result |
 | --- | --- | --- |
-| `find_pitch_routes` | Optional `query`, `format`, `historicalStage`, `ledOnly`, `guideOnly` | Official form or contact instructions, source dates, and historical evidence when available |
+| `find_pitch_routes` | Optional `query`, `channel`, `format`, `historicalStage`, `ledOnly`, `guideOnly` | Official form or contact instructions, source dates, and historical evidence when available |
 | `find_startup_credits` | Optional `query` and `access` | Provider page, access route and points to check |
 | `find_backer_mentions` | Required `organization`, optional `provider` | Public provider references, names as published and verification links |
 | `read_creditable_program` | Empty object | Free application, group and event links, 7% equity proposal and separate signed agreement |
 
 All three searches support `offset` and `limit` (default 4, maximum 8). Continue with the returned `nextOffset`. Query using names or terms in the public materials, mostly English. Names are case and accent insensitive. Search the topic separately from the firm for broad queries.
 
+- The `channel` filter selects the published method for getting in touch. It covers 144 applications (`application`), 12 programs (`accelerator_application`), 39 email instructions (`pitch_email`) and one direct message (`direct_message`). Email results link to the firm's own instructions. A filter for `format` narrows the results further to specific evidence about materials.
+- Use the `checked` date on each route, guide or deck record to judge its age. Verify the current deadline before applying.
 - The format choices are `link`, `upload`, `optional`, `form`, `email` and `video`. They reflect documented options in the deck directory. A missing format may simply be unreviewed.
 - Historical stage accepts `pre-seed` or `seed`. A lead is explicitly named as lead or co-lead in a source. Filtering by stage and role uses the same round. Results still include context for both stages. Confirm current investment criteria directly.
 - Program access accepts `Multiple routes`, `Direct application`, `Funding required` or `Affiliation required`. The 61 general programs and the 45 programs with published organization references overlap. Avoid adding their counts or advertised amounts.
 
 ## Coverage, attribution and updates
 
-The December 13, 2026 snapshot includes 165 public pitch routes across 164 investors, 89 deck checklists, 32 detailed guides, 61 startup programs and 1,206 provider references to 859 organizations. The historical rounds are from the November 11, 2026 [Atlas](https://creditable.vc/first-check/methodology) sample. Pitch instructions have separate dates. The generator keeps a source page for email routes, omits addresses, and includes one historical example per available stage. It does not infer a relationship between the listing and Creditable.
+The December 14, 2026 snapshot includes 196 public pitch routes across 195 investors, 106 deck checklists, 46 detailed guides, 61 startup programs and 1,206 provider references to 859 organizations. The historical rounds are from the November 11, 2026 [Atlas](https://creditable.vc/first-check/methodology) sample. Pitch instructions have separate dates. The generator keeps a source page for email routes, omits addresses, and includes one historical example per available stage. It does not infer a relationship between the listing and Creditable.
 
 Creditable compiled the [public records](data/manifest.json) from official application pages, announcements and provider materials. [Startup Credits](https://startupcredits.fyi/data/) helped identify provider pages, using its December 8, 2026 data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected programs, checked the linked sources, organized access conditions and wrote our own notes. Each provider controls its own terms. The repository’s MIT license covers the code. Preserve the source attribution when reusing data.
 

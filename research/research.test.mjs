@@ -25,19 +25,19 @@ function all(name,args={}){
 }
 test("all investor and credit pages have stable nonoverlapping pagination",()=>{
   const rows=all("find_pitch_routes");
-  assert.equal(rows.length,164);assert.equal(new Set(rows.map(t=>t.id)).size,rows.length);
-  assert.equal(rows.flatMap(t=>t.routes).length,165);
+  assert.equal(rows.length,195);assert.equal(new Set(rows.map(t=>t.id)).size,rows.length);
+  assert.equal(rows.flatMap(t=>t.routes).length,196);
   assert.equal(rows.find(t=>t.id==="octopus-ventures").routes.length,2);
-  assert.equal(rows.filter(r=>r.deck).length,89);
-  assert.equal(rows.filter(r=>r.guide).length,32);
+  assert.equal(rows.filter(r=>r.deck).length,106);
+  assert.equal(rows.filter(r=>r.guide).length,46);
   assert.equal(all("find_startup_credits").length,61);
   assert.equal(pitch({offset:2000}).results.length,0);
   assert.equal(pitch({query:"not-a-real-investor-xyz"}).matches,0);
   assert.equal(manifest.counts.organizationProgramPairs,1206);
 });
 test("historical evidence and submission restrictions stay distinct",()=>{
-  assert.equal(pitch({ledOnly:true}).matches,88);
-  assert.equal(pitch({ledOnly:true,historicalStage:"pre-seed"}).matches,70);
+  assert.equal(pitch({ledOnly:true}).matches,119);
+  assert.equal(pitch({ledOnly:true,historicalStage:"pre-seed"}).matches,85);
   const seedcamp=pitch({query:"Seedcamp",guideOnly:true}).results[0];
   assert.equal(seedcamp.history["pre-seed"].ledOrCoLed,28);
   assert.equal(seedcamp.guide.url,"https://creditable.vc/first-check/investors/seedcamp");
@@ -55,8 +55,42 @@ test("email pitches keep the official source without distributing addresses",()=
   const rows=all("find_pitch_routes");
   assert.doesNotMatch(JSON.stringify(rows),/mailto:|[\w.%+-]+@[\w.-]+\.[a-z]{2,}/i);
   const emails=rows.flatMap(r=>r.routes).filter(t=>t.via==="email instructions");
-  assert.equal(emails.length,26);
+  assert.equal(emails.length,39);
   for(const e of emails)assert.equal(e.open,e.source);
+});
+test("published channels are exhaustive, paginated and independent of file format",()=>{
+  const seen=new Set();
+  for(const [channel,count] of Object.entries({application:144,accelerator_application:12,pitch_email:39,direct_message:1})){
+    const rows=all("find_pitch_routes",{channel});
+    assert.equal(rows.flatMap(f=>f.routes).length,count);
+    for(const r of rows){
+      assert(r.routes.length);
+      for(const t of r.routes){
+        assert.equal(t.kind,channel);
+        seen.add([r.id,t.channel,t.open].join("|"));
+      }
+    }
+  }
+  assert.equal(seen.size,manifest.counts.routes);
+  const dm=pitch({channel:"direct_message",guideOnly:true}).results[0];
+  assert.equal(dm.id,"boldstart-ventures");
+  assert.equal(dm.routes[0].via,"direct message instructions");
+  assert.equal(dm.routes[0].open,dm.guide.sources[0]);
+  assert.equal(pitch({channel:"direct_message",format:"link"}).matches,0);
+  assert.equal(pitch({channel:"application",query:"Octopus Ventures"}).results[0].routes.length,2);
+  assert.equal(pitch({channel:"pitch_email",query:"Octopus Ventures"}).matches,0);
+  assert.throws(()=>pitch({channel:"phone"}));
+});
+test("guide and deck dates describe each individual source",()=>{
+  assert.equal(pitch({query:"Seedcamp"}).results[0].guide.checked,"2026-12-13");
+  const f=pitch({channel:"application",query:"Emergence Capital",format:"upload"}).results[0];
+  assert.equal(f.guide.checked,"2026-12-14");
+  assert.equal(f.deck.checked,"2026-12-14");
+  assert.equal(f.deck.file.maxMB,10);
+  assert(f.deck.formats.includes("link"));
+  const checked=all("find_pitch_routes").filter(f=>f.deck);
+  assert(checked.every(f=>/^2026-12-1[34]$/.test(f.deck.checked)));
+  assert.equal(checked.filter(f=>f.deck.criteria).length,27);
 });
 test("backer matching preserves the two YC cohorts and treats them as one provider",()=>{
   const found=lookup("find_backer_mentions",{organization:"YC",provider:"plivo"});
@@ -110,7 +144,7 @@ test("official SDK client reaches all four tools over stdio with networking bloc
       assert.equal(t.inputSchema.additionalProperties,false);
     }
     for(const [name,input] of [
-      ["find_pitch_routes",{query:"Seedcamp"}],["find_startup_credits",{query:"AWS"}],
+      ["find_pitch_routes",{query:"Seedcamp"}],["find_pitch_routes",{channel:"direct_message"}],["find_startup_credits",{query:"AWS"}],
       ["find_backer_mentions",{organization:"Antler",limit:2}],
       ["read_creditable_program",{}],
     ]){

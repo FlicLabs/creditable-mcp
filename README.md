@@ -2,6 +2,8 @@
 
 [![FlicLabs/creditable-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/creditable-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/creditable-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-creditable--mcp-111827)](https://skills.sh/fliclabs/creditable-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fcreditable-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=creditable) [![Validate Manifests & Skills](https://github.com/FlicLabs/creditable-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/creditable-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fliclabs-creditable-mcp-a3110ea0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fliclabs-creditable-mcp-a3110ea0)
+
 Find [pre-seed and seed pitch routes](https://creditable.vc/first-check), check [startup credits](https://creditable.vc/startup-credit-checker), or [apply to Creditable](https://creditable.vc/apply) with an app, agent skill, demo, repo, idea or deck. No API key or account is required. Only the `submit_project` tool saves an application, with the founder’s explicit permission.
 
 [Open in Claude](https://claude.ai/directory/creditable) for read-only research. The [Discovery connection](https://creditable.vc/agents#discovery) offers three tools at `https://creditable.vc/mcp/discovery`. It has no application, messaging or private file access. Keep decks and personal details out of research queries. See the [Discovery privacy policy](https://creditable.vc/agents#discovery-privacy).
